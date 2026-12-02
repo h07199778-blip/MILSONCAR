@@ -1,0 +1,1892 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MILSONCAR | Concessionária & Exportação de Veículos e Autopeças</title>
+  
+  <!-- Google Fonts: Montserrat & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome for crisp UI icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Montserrat', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0F1115',
+            carbon: '#161920',
+            steel: '#222732',
+            iceGray: '#E9ECEF',
+            iceCard: '#F8F9FA',
+            inkDark: '#14171D',
+            racingOrange: '#F05A28',
+            racingOrangeDark: '#D44819',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-obsidian: #0F1115;
+      --bg-carbon: #161920;
+      --bg-ice: #E9ECEF;
+      --accent-racing: #F05A28;
+      --text-primary: #F8FAFC;
+      --text-dark: #14171D;
+    }
+
+    body {
+      background-color: var(--bg-obsidian);
+      color: var(--text-primary);
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    @keyframes heroKenBurns {
+      0% { transform: scale(1.0) translate(0, 0); }
+      50% { transform: scale(1.07) translate(-1%, -1%); }
+      100% { transform: scale(1.0) translate(0, 0); }
+    }
+
+    .hero-bg-animate {
+      animation: heroKenBurns 22s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-fade-up {
+      animation: fadeInUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .delay-100 { animation-delay: 0.1s; }
+    .delay-200 { animation-delay: 0.2s; }
+    .delay-300 { animation-delay: 0.3s; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .media-zoom-container {
+      overflow: hidden;
+    }
+
+    .media-zoom-container img {
+      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1), filter 0.4s ease;
+    }
+
+    .group:hover .media-zoom-container img {
+      transform: scale(1.08);
+    }
+
+    .glass-nav {
+      background: rgba(15, 17, 21, 0.90);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0F1115;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2D3340;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #F05A28;
+    }
+
+    /* Print Styling for Official Export Contract */
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #printable-contract-area, #printable-contract-area * {
+        visibility: visible;
+      }
+      #printable-contract-area {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: #ffffff !important;
+        color: #000000 !important;
+        padding: 24px;
+        border: none !important;
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-racingOrange selection:text-white">
+
+  <!-- ==========================================================================
+       STICKY GLASSMORPHISM NAVBAR (60% DARK DOMINANT + 10% RACING ORANGE)
+       ========================================================================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-lg bg-[#F05A28] flex items-center justify-center shadow-lg shadow-[#F05A28]/30 group-hover:scale-105 transition-transform">
+            <i class="fa-solid fa-gauge-high text-white text-lg"></i>
+          </div>
+          <div>
+            <span class="font-display font-black text-xl tracking-wider text-white block leading-none">MILSON<span class="text-[#F05A28]">CAR</span></span>
+            <span class="text-[10px] uppercase tracking-[0.22em] text-slate-400 font-medium" data-i18n="brand_sub">Brasil • USA • China</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center gap-6 text-xs font-semibold uppercase tracking-wider text-slate-300">
+          <a href="#home" class="hover:text-white transition-colors" data-i18n="nav_home">Início</a>
+          <a href="#vehicles" class="hover:text-white transition-colors" data-i18n="nav_vehicles">Veículos</a>
+          <a href="#parts" class="hover:text-white transition-colors" data-i18n="nav_parts">Autopeças</a>
+          <a href="#dealerships" class="hover:text-white transition-colors" data-i18n="nav_dealerships">Concessionárias</a>
+          <a href="#reviews" class="hover:text-white transition-colors" data-i18n="nav_reviews">Avaliações</a>
+          <a href="#export-contract" class="hover:text-racingOrange text-racingOrange transition-colors flex items-center gap-1.5">
+            <i class="fa-solid fa-file-signature text-xs"></i>
+            <span data-i18n="nav_contract">Contrato Exportação</span>
+          </a>
+        </nav>
+
+        <!-- Actions: Language Switcher + Cart + Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          
+          <!-- Language Toggle Button (PT-BR / EN-US) -->
+          <button id="lang-toggle" onclick="toggleLanguage()" class="flex items-center gap-2 px-3.5 py-2 rounded-lg bg-steel/90 hover:bg-slate-700 border border-white/10 text-xs font-bold tracking-wide text-white transition-all shadow-sm active:scale-95" title="Mudar Idioma / Switch Language">
+            <span id="lang-flag" class="text-base leading-none">🇧🇷</span>
+            <span id="lang-label">PT</span>
+            <i class="fa-solid fa-globe text-slate-400 text-[11px]"></i>
+          </button>
+
+          <!-- Shopping Cart Button -->
+          <button onclick="toggleCartDrawer()" class="relative p-2.5 rounded-lg bg-steel/90 hover:bg-slate-700 border border-white/10 text-white transition-all active:scale-95" aria-label="Carrinho">
+            <i class="fa-solid fa-cart-shopping text-sm"></i>
+            <span id="cart-badge" class="absolute -top-1.5 -right-1.5 bg-racingOrange text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center shadow">0</span>
+          </button>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="xl:hidden p-2.5 rounded-lg bg-steel/90 text-white border border-white/10">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-carbon border-b border-white/10 px-4 pt-2 pb-5 space-y-2">
+      <a href="#home" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-steel" data-i18n="nav_home">Início</a>
+      <a href="#vehicles" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-steel" data-i18n="nav_vehicles">Veículos</a>
+      <a href="#parts" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-steel" data-i18n="nav_parts">Autopeças</a>
+      <a href="#dealerships" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-steel" data-i18n="nav_dealerships">Concessionárias</a>
+      <a href="#reviews" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-200 hover:bg-steel" data-i18n="nav_reviews">Avaliações</a>
+      <a href="#export-contract" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-racingOrange hover:bg-steel" data-i18n="nav_contract">Contrato Exportação</a>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION (60% DARK OVERLAY + REAL SUPERCAR PHOTO + 10% #F05A28 ACCENTS)
+       ========================================================================== -->
+  <section id="home" class="relative min-h-[92vh] flex items-center pt-20 overflow-hidden bg-obsidian">
+    <div class="absolute inset-0 z-0 overflow-hidden">
+      <img 
+        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1920&q=85" 
+        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=1920&q=85';"
+        alt="MILSONCAR Showroom Oficial" 
+        class="w-full h-full object-cover object-center hero-bg-animate"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/85 to-obsidian/30"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-obsidian/50"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 w-full">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-racingOrange/15 border border-racingOrange/40 text-racingOrange text-xs font-bold uppercase tracking-widest mb-6 animate-fade-up">
+          <span class="w-2 h-2 rounded-full bg-racingOrange animate-ping"></span>
+          <span data-i18n="hero_badge">Concessionária Nacional & Exportação Autorizada</span>
+        </div>
+
+        <h1 class="font-display font-black text-4xl sm:text-5xl lg:text-6xl text-white leading-[1.1] tracking-tight mb-6 animate-fade-up delay-100" data-i18n="hero_title">
+          Veículos & Autopeças Para o Brasil e o Mundo.
+        </h1>
+
+        <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8 max-w-xl animate-fade-up delay-200" data-i18n="hero_subtitle">
+          Showrooms estratégicos em 5 capitais do Brasil e unidades internacionais nos EUA (Miami) e China (Xangai). Preços diferenciados para compra nacional (R$) e exportação FOB (US$).
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 animate-fade-up delay-300">
+          <a href="#vehicles" class="px-7 py-4 rounded-xl bg-racingOrange hover:bg-racingOrangeDark text-white font-display font-bold text-sm uppercase tracking-wider shadow-lg shadow-racingOrange/30 transition-all hover:-translate-y-0.5 flex items-center gap-2.5">
+            <i class="fa-solid fa-car"></i>
+            <span data-i18n="hero_cta_cars">Comprar Veículos</span>
+          </a>
+          <a href="#parts" class="px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 backdrop-blur-md border border-white/15 text-white font-display font-bold text-sm uppercase tracking-wider transition-all hover:-translate-y-0.5 flex items-center gap-2.5">
+            <i class="fa-solid fa-gears text-racingOrange"></i>
+            <span data-i18n="hero_cta_parts">Loja de Autopeças</span>
+          </a>
+        </div>
+
+        <!-- Hero Trust Metrics -->
+        <div class="grid grid-cols-3 gap-6 mt-12 pt-8 border-t border-white/10 max-w-lg animate-fade-up delay-300">
+          <div>
+            <p class="font-display font-extrabold text-2xl sm:text-3xl text-white">7</p>
+            <p class="text-xs text-slate-400 mt-1" data-i18n="stat_units">Unidades (BR, EUA & China)</p>
+          </div>
+          <div>
+            <p class="font-display font-extrabold text-2xl sm:text-3xl text-white">4.9 ★</p>
+            <p class="text-xs text-slate-400 mt-1" data-i18n="stat_rating">Avaliação Verificada</p>
+          </div>
+          <div>
+            <p class="font-display font-extrabold text-2xl sm:text-3xl text-white">FOB/CIF</p>
+            <p class="text-xs text-slate-400 mt-1" data-i18n="stat_export">Exportação Licenciada</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FEATURED SHOWROOM BANNER STRIP (30% CINZA GELO #E9ECEF)
+       ========================================================================== -->
+  <section class="bg-[#E9ECEF] border-y border-slate-300 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Highlight Photo 1 -->
+        <a href="#vehicles" class="relative h-44 rounded-2xl overflow-hidden group border border-slate-300 shadow-md reveal block">
+          <img 
+            src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=900&q=80" 
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80';"
+            alt="Divisão de Veículos Nacionais e Exportação" 
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#0F1115]/95 via-[#0F1115]/45 to-transparent flex flex-col justify-end p-5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#F05A28]" data-i18n="strip_1_tag">Divisão 01 • Automóveis</span>
+            <h3 class="font-display font-bold text-white text-lg" data-i18n="strip_1_title">Carros Brasileiros & Importados</h3>
+          </div>
+        </a>
+
+        <!-- Highlight Photo 2 -->
+        <a href="#parts" class="relative h-44 rounded-2xl overflow-hidden group border border-slate-300 shadow-md reveal block">
+          <img 
+            src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80" 
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=900&q=80';"
+            alt="Divisão de Autopeças Críticas" 
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/95 via-obsidian/45 to-transparent flex flex-col justify-end p-5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-racingOrange" data-i18n="strip_2_tag">Divisão 02 • Autopeças OEM</span>
+            <h3 class="font-display font-bold text-white text-lg" data-i18n="strip_2_title">Peças de Alta Reposição & Câmbio</h3>
+          </div>
+        </a>
+
+        <!-- Highlight Photo 3 -->
+        <a href="#export-contract" class="relative h-44 rounded-2xl overflow-hidden group border border-slate-300 shadow-md reveal block">
+          <img 
+            src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80" 
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80';"
+            alt="Exportação Internacional Container e Ro-Ro" 
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/95 via-obsidian/45 to-transparent flex flex-col justify-end p-5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-racingOrange" data-i18n="strip_3_tag">Divisão 03 • Comércio Exterior</span>
+            <h3 class="font-display font-bold text-white text-lg" data-i18n="strip_3_title">Exportação Autorizada EUA & China</h3>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       DIVISION 1: VEHICLES FOR SALE (SEPARATED SECTION - 30% CINZA GELO #E9ECEF)
+       ========================================================================== -->
+  <section id="vehicles" class="py-20 md:py-28 bg-[#E9ECEF] text-[#14171D]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Division Badge & Header -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#0F1115] text-white text-[11px] font-bold uppercase tracking-widest mb-3">
+            <i class="fa-solid fa-car-side text-[#F05A28]"></i>
+            <span data-i18n="sec_cars_eyebrow">Divisão 01 • Showroom de Veículos</span>
+          </div>
+          <h2 class="font-display font-black text-3xl sm:text-4xl text-[#14171D]" data-i18n="sec_cars_title">Veículos Nacionais & Esportivos</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl" data-i18n="sec_cars_desc">
+            Catálogo exclusivo de automóveis. Cada modelo exibe o <strong>Preço Nacional (R$ com impostos)</strong> para retirada no Brasil e o <strong>Preço Exportação (US$ FOB)</strong> isento de tributos internos para envio internacional.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap gap-2" id="car-filters">
+          <button onclick="filterCars('all')" class="car-filter-btn active px-4 py-2.5 rounded-lg text-xs font-bold uppercase tracking-wider bg-[#F05A28] text-white transition-all shadow-sm" data-filter="all" data-i18n="filter_all">Todos os Modelos</button>
+          <button onclick="filterCars('brazil')" class="car-filter-btn px-4 py-2.5 rounded-lg text-xs font-bold uppercase tracking-wider bg-white hover:bg-slate-200 text-[#14171D] border border-slate-300 transition-all" data-filter="brazil" data-i18n="filter_brazil">Linha Brasil (Nacionais)</button>
+          <button onclick="filterCars('sport')" class="car-filter-btn px-4 py-2.5 rounded-lg text-xs font-bold uppercase tracking-wider bg-white hover:bg-slate-200 text-[#14171D] border border-slate-300 transition-all" data-filter="sport" data-i18n="filter_sport">Esportivos & Importados</button>
+        </div>
+      </div>
+
+      <!-- Vehicles Grid -->
+      <div id="cars-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Populated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       DIVISION 2: AUTO PARTS STORE (100% SEPARATED SECTION - HIGH-FAILURE OEM PARTS)
+       ========================================================================== -->
+  <section id="parts" class="py-20 md:py-28 bg-[#DFE4EA] text-[#14171D] border-t-4 border-[#F05A28]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#F05A28] text-white text-[11px] font-bold uppercase tracking-widest mb-3">
+            <i class="fa-solid fa-wrench"></i>
+            <span data-i18n="sec_parts_eyebrow">Divisão 02 • Centro de Distribuição de Autopeças</span>
+          </div>
+          <h2 class="font-display font-black text-3xl sm:text-4xl text-[#14171D]" data-i18n="sec_parts_title">Peças de Alta Demanda & Reposição Crítica</h2>
+          <p class="text-slate-700 text-sm sm:text-base mt-2 max-w-2xl" data-i18n="sec_parts_desc">
+            Seção dedicada exclusivamente à venda de autopeças. Focada nos componentes mecânicos e eletrônicos que mais apresentam desgaste nos veículos atuais, disponíveis para entrega no Brasil e exportação.
+          </p>
+        </div>
+
+        <button onclick="toggleCartDrawer()" class="self-start lg:self-auto px-6 py-3.5 rounded-xl bg-[#0F1115] hover:bg-[#F05A28] text-white text-xs font-bold uppercase tracking-wider flex items-center gap-2.5 transition-all shadow-lg">
+          <i class="fa-solid fa-cart-shopping text-[#F05A28]"></i>
+          <span data-i18n="view_cart_btn">Carrinho de Peças</span>
+          <span class="px-2 py-0.5 rounded-full bg-white/15 text-white" id="cart-count-inline">0</span>
+        </button>
+      </div>
+
+      <!-- Parts Grid -->
+      <div id="parts-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Populated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FEATURED SHOWROOM BANNER STRIP (30% CINZA GELO #E9ECEF)
+       ========================================================================== -->
+  <section class="bg-[#E9ECEF] border-y border-slate-300 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Highlight Photo 1 -->
+        <a href="#vehicles" class="relative h-44 rounded-2xl overflow-hidden group border border-slate-300 shadow-md reveal block">
+          <img 
+            src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=900&q=80" 
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80';"
+            alt="Divisão de Veículos Nacionais e Exportação" 
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#0F1115]/95 via-[#0F1115]/45 to-transparent flex flex-col justify-end p-5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#F05A28]" data-i18n="strip_1_tag">Divisão 01 • Automóveis</span>
+            <h3 class="font-display font-bold text-white text-lg" data-i18n="strip_1_title">Carros Brasileiros & Importados</h3>
+          </div>
+        </a>
+
+        <!-- Highlight Photo 2 -->
+        <a href="#parts" class="relative h-44 rounded-2xl overflow-hidden group border border-slate-300 shadow-md reveal block">
+          <img 
+            src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80" 
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=900&q=80';"
+            alt="Divisão de Autopeças Críticas" 
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/95 via-obsidian/45 to-transparent flex flex-col justify-end p-5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-racingOrange" data-i18n="strip_2_tag">Divisão 02 • Autopeças OEM</span>
+            <h3 class="font-display font-bold text-white text-lg" data-i18n="strip_2_title">Peças de Alta Reposição & Câmbio</h3>
+          </div>
+        </a>
+
+        <!-- Highlight Photo 3 -->
+        <a href="#export-contract" class="relative h-44 rounded-2xl overflow-hidden group border border-slate-300 shadow-md reveal block">
+          <img 
+            src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80" 
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80';"
+            alt="Exportação Internacional Container e Ro-Ro" 
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/95 via-obsidian/45 to-transparent flex flex-col justify-end p-5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-racingOrange" data-i18n="strip_3_tag">Divisão 03 • Comércio Exterior</span>
+            <h3 class="font-display font-bold text-white text-lg" data-i18n="strip_3_title">Exportação Autorizada EUA & China</h3>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       STRATEGIC DEALERSHIPS (5 IN BRAZIL + 1 IN USA + 1 IN CHINA)
+       ========================================================================== -->
+  <section id="dealerships" class="py-20 md:py-28 bg-obsidian text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-14 reveal">
+        <span class="text-racingOrange font-bold text-xs uppercase tracking-[0.2em]" data-i18n="sec_dealers_eyebrow">Presença Nacional & Global</span>
+        <h2 class="font-display font-black text-3xl sm:text-4xl text-white mt-2" data-i18n="sec_dealers_title">Temos Concessionárias também na china e nos EUA</h2>
+        <p class="text-slate-400 text-sm sm:text-base mt-3" data-i18n="sec_dealers_desc">
+          Operamos com 5 showrooms e centros logísticos estrategicamente posicionados nas principais regiões e portos do Brasil, além de 2 filiais internacionais próprias nos Estados Unidos e na China.
+        </p>
+      </div>
+
+      <!-- Group 1: Brazil Strategic Locations (5 Units) -->
+      <div class="mb-12 reveal">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="text-2xl">🇧🇷</span>
+          <h3 class="font-display font-extrabold text-xl text-white uppercase tracking-wide" data-i18n="dealers_br_heading">Unidades Estratégicas no Brasil (5 Capitais)</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Unit 1: São Paulo -->
+          <div class="bg-carbon border border-white/10 hover:border-racingOrange/60 rounded-2xl p-6 transition-all">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded bg-racingOrange/15 text-racingOrange text-[11px] font-bold uppercase" data-i18n="dealer_hq_tag">Matriz & Hub Santos</span>
+              <i class="fa-solid fa-building text-slate-400"></i>
+            </div>
+            <h4 class="font-display font-bold text-lg text-white">São Paulo — SP</h4>
+            <p class="text-slate-400 text-xs mt-2 leading-relaxed">Av. Europa, 1450 — Jardim Europa, São Paulo/SP. Conexão direta com o Porto de Santos para embarque Ro-Ro e contêineres.</p>
+            <div class="mt-4 pt-3 border-t border-white/10 text-xs text-slate-300 flex items-center justify-between">
+              <span><i class="fa-solid fa-phone text-racingOrange mr-1.5"></i>+55 (11) 3090-8800</span>
+              <span class="text-emerald-400 font-semibold">Showroom + Peças</span>
+            </div>
+          </div>
+
+          <!-- Unit 2: Curitiba -->
+          <div class="bg-carbon border border-white/10 hover:border-racingOrange/60 rounded-2xl p-6 transition-all">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded bg-white/10 text-slate-300 text-[11px] font-bold uppercase" data-i18n="dealer_south_tag">Hub Sul & Paranaguá</span>
+              <i class="fa-solid fa-warehouse text-slate-400"></i>
+            </div>
+            <h4 class="font-display font-bold text-lg text-white">Curitiba — PR</h4>
+            <p class="text-slate-400 text-xs mt-2 leading-relaxed">Av. Batel, 1890 — Batel, Curitiba/PR. Centro de distribuição de autopeças e corredor aduaneiro para o Porto de Paranaguá e Mercosul.</p>
+            <div class="mt-4 pt-3 border-t border-white/10 text-xs text-slate-300 flex items-center justify-between">
+              <span><i class="fa-solid fa-phone text-racingOrange mr-1.5"></i>+55 (41) 3240-7710</span>
+              <span class="text-emerald-400 font-semibold">Showroom + Peças</span>
+            </div>
+          </div>
+
+          <!-- Unit 3: Belo Horizonte -->
+          <div class="bg-carbon border border-white/10 hover:border-racingOrange/60 rounded-2xl p-6 transition-all">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded bg-white/10 text-slate-300 text-[11px] font-bold uppercase" data-i18n="dealer_se_tag">Polígono Industrial MG</span>
+              <i class="fa-solid fa-car text-slate-400"></i>
+            </div>
+            <h4 class="font-display font-bold text-lg text-white">Belo Horizonte — MG</h4>
+            <p class="text-slate-400 text-xs mt-2 leading-relaxed">Av. Raja Gabaglia, 3100 — Estoril, Belo Horizonte/MG. Polo de atendimento frotista, picapes 4x4 e distribuição nacional de peças.</p>
+            <div class="mt-4 pt-3 border-t border-white/10 text-xs text-slate-300 flex items-center justify-between">
+              <span><i class="fa-solid fa-phone text-racingOrange mr-1.5"></i>+55 (31) 3515-4420</span>
+              <span class="text-emerald-400 font-semibold">Showroom + Peças</span>
+            </div>
+          </div>
+
+          <!-- Unit 4: Brasília -->
+          <div class="bg-carbon border border-white/10 hover:border-racingOrange/60 rounded-2xl p-6 transition-all">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded bg-white/10 text-slate-300 text-[11px] font-bold uppercase" data-i18n="dealer_cw_tag">Centro-Oeste & Diplomático</span>
+              <i class="fa-solid fa-landmark text-slate-400"></i>
+            </div>
+            <h4 class="font-display font-bold text-lg text-white">Brasília — DF</h4>
+            <p class="text-slate-400 text-xs mt-2 leading-relaxed">SIA Trecho 2, Lote 1140 — Zona Industrial, Brasília/DF. Atendimento especializado a embaixadas, exportação diplomática e agronegócio.</p>
+            <div class="mt-4 pt-3 border-t border-white/10 text-xs text-slate-300 flex items-center justify-between">
+              <span><i class="fa-solid fa-phone text-racingOrange mr-1.5"></i>+55 (61) 3361-9900</span>
+              <span class="text-emerald-400 font-semibold">Showroom + Peças</span>
+            </div>
+          </div>
+
+          <!-- Unit 5: Recife -->
+          <div class="bg-carbon border border-white/10 hover:border-racingOrange/60 rounded-2xl p-6 transition-all">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded bg-white/10 text-slate-300 text-[11px] font-bold uppercase" data-i18n="dealer_ne_tag">Hub Nordeste & Porto Suape</span>
+              <i class="fa-solid fa-ship text-slate-400"></i>
+            </div>
+            <h4 class="font-display font-bold text-lg text-white">Recife — PE</h4>
+            <p class="text-slate-400 text-xs mt-2 leading-relaxed">Av. Eng. Domingos Ferreira, 4020 — Boa Viagem, Recife/PE. Saída marítima rápida via Porto de Suape para América do Norte e Europa.</p>
+            <div class="mt-4 pt-3 border-t border-white/10 text-xs text-slate-300 flex items-center justify-between">
+              <span><i class="fa-solid fa-phone text-racingOrange mr-1.5"></i>+55 (81) 3465-2280</span>
+              <span class="text-emerald-400 font-semibold">Showroom + Peças</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Group 2: International Subsidiaries (USA & China) -->
+      <div class="reveal">
+        <div class="flex items-center gap-3 mb-6">
+          <span class="text-2xl">🌎</span>
+          <h3 class="font-display font-extrabold text-xl text-white uppercase tracking-wide" data-i18n="dealers_intl_heading">Unidades Internacionais Oficiais (EUA & China)</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- International 1: USA -->
+          <div class="bg-gradient-to-br from-carbon to-steel/70 border-2 border-racingOrange/50 rounded-2xl p-7 shadow-xl">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2.5">
+                <span class="text-2xl">🇺🇸</span>
+                <span class="px-3 py-1 rounded bg-racingOrange text-white text-[11px] font-bold uppercase tracking-wider">MILSONCAR USA CORP.</span>
+              </div>
+              <span class="text-xs text-slate-300 font-semibold">North America Hub</span>
+            </div>
+            <h4 class="font-display font-black text-xl text-white">Miami, Flórida — Estados Unidos</h4>
+            <p class="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed">
+              8450 NW 36th Street, Doral, Miami, FL 33166 — USA. Operação alfandegada próxima ao PortMiami e Aeroporto Internacional de Miami para recepção de veículos, autopeças e vendas nos EUA.
+            </p>
+            <div class="mt-5 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-200">
+              <span><i class="fa-solid fa-phone text-racingOrange mr-1.5"></i>+1 (305) 555-0194</span>
+              <span><i class="fa-solid fa-certificate text-racingOrange mr-1.5"></i>Licensed Dealer & Exporter</span>
+            </div>
+          </div>
+
+          <!-- International 2: China -->
+          <div class="bg-gradient-to-br from-carbon to-steel/70 border-2 border-racingOrange/50 rounded-2xl p-7 shadow-xl">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2.5">
+                <span class="text-2xl">🇨🇳</span>
+                <span class="px-3 py-1 rounded bg-racingOrange text-white text-[11px] font-bold uppercase tracking-wider">MILSONCAR ASIA LTD.</span>
+              </div>
+              <span class="text-xs text-slate-300 font-semibold">Asia-Pacific Hub</span>
+            </div>
+            <h4 class="font-display font-black text-xl text-white">Xangai — República Popular da China</h4>
+            <p class="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed">
+              No. 888 Century Avenue, Pudong Free Trade Zone, Shanghai, China. Escritório de engenharia, controle de qualidade de autopeças OEM e despacho marítimo Ásia-Américas.
+            </p>
+            <div class="mt-5 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-200">
+              <span><i class="fa-solid fa-phone text-racingOrange mr-1.5"></i>+86 (21) 5888-7420</span>
+              <span><i class="fa-solid fa-certificate text-racingOrange mr-1.5"></i>Pudong FTZ Export License</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CUSTOMER REVIEWS (0 TO 5 STARS RATING SYSTEM + REALISTIC REVIEWS)
+       ========================================================================== -->
+  <section id="reviews" class="py-20 md:py-28 bg-[#E9ECEF] text-[#14171D]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+        <div>
+          <span class="text-[#F05A28] font-bold text-xs uppercase tracking-[0.2em]" data-i18n="sec_reviews_eyebrow">Reputação Internacional</span>
+          <h2 class="font-display font-black text-3xl sm:text-4xl text-[#14171D] mt-2" data-i18n="sec_reviews_title">Avaliações de Clientes (0 a 5 Estrelas)</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-xl" data-i18n="sec_reviews_desc">
+            Confira a experiência de compradores de veículos e importadores de autopeças no Brasil, Estados Unidos e China — ou deixe sua própria nota de 0 a 5 estrelas.
+          </p>
+        </div>
+
+        <!-- Overall Rating Summary Badge -->
+        <div class="bg-white border border-slate-300 rounded-2xl px-6 py-4 shadow-sm flex items-center gap-4">
+          <div class="text-center">
+            <span id="avg-rating-number" class="font-display font-black text-3xl text-[#14171D]">4.9</span>
+            <span class="text-xs text-slate-500 block font-semibold">/ 5.0</span>
+          </div>
+          <div>
+            <div class="flex items-center gap-1 text-[#F05A28] text-base">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-xs text-slate-600 font-medium mt-1"><span id="total-reviews-count">6</span> <span data-i18n="reviews_verified_label">avaliações verificadas</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Left 2 Columns: Reviews List -->
+        <div id="reviews-list" class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Right Column: Interactive 0 to 5 Star Rating Form -->
+        <div class="bg-white border border-slate-300 rounded-2xl p-6 sm:p-7 shadow-lg h-fit reveal">
+          <h3 class="font-display font-extrabold text-xl text-[#14171D] mb-2" data-i18n="review_form_title">Avalie a MILSONCAR</h3>
+          <p class="text-xs text-slate-600 mb-5" data-i18n="review_form_sub">Selecione uma nota de 0 a 5 estrelas e compartilhe sua experiência conosco.</p>
+
+          <form onsubmit="submitUserReview(event)" class="space-y-4">
+            <!-- Interactive 0 to 5 Star Selector -->
+            <div class="bg-[#E9ECEF] p-4 rounded-xl border border-slate-300">
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-slate-700" data-i18n="review_star_label">Sua Nota (0 a 5):</span>
+                <span id="selected-star-display" class="font-display font-black text-lg text-[#F05A28]">5.0 ★</span>
+              </div>
+              <div class="flex items-center gap-2" id="star-selector-buttons">
+                <button type="button" onclick="setReviewRating(0)" class="px-2.5 py-1 rounded bg-white border border-slate-300 text-xs font-bold text-slate-700 hover:border-[#F05A28]">0</button>
+                <button type="button" onclick="setReviewRating(1)" class="star-pick text-2xl text-[#F05A28] hover:scale-110 transition-transform" data-val="1"><i class="fa-solid fa-star"></i></button>
+                <button type="button" onclick="setReviewRating(2)" class="star-pick text-2xl text-[#F05A28] hover:scale-110 transition-transform" data-val="2"><i class="fa-solid fa-star"></i></button>
+                <button type="button" onclick="setReviewRating(3)" class="star-pick text-2xl text-[#F05A28] hover:scale-110 transition-transform" data-val="3"><i class="fa-solid fa-star"></i></button>
+                <button type="button" onclick="setReviewRating(4)" class="star-pick text-2xl text-[#F05A28] hover:scale-110 transition-transform" data-val="4"><i class="fa-solid fa-star"></i></button>
+                <button type="button" onclick="setReviewRating(5)" class="star-pick text-2xl text-[#F05A28] hover:scale-110 transition-transform" data-val="5"><i class="fa-solid fa-star"></i></button>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="review_name_label">Seu Nome Completo</label>
+              <input type="text" id="rev-name" required placeholder="Ex: Lucas Almeida" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F8F9FA] border border-slate-300 text-sm text-[#14171D] focus:outline-none focus:border-[#F05A28]" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="review_city_label">Cidade / País</label>
+                <input type="text" id="rev-location" required placeholder="São Paulo, BR" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F8F9FA] border border-slate-300 text-sm text-[#14171D] focus:outline-none focus:border-[#F05A28]" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="review_type_label">Compra</label>
+                <select id="rev-type" class="w-full px-3 py-2.5 rounded-xl bg-[#F8F9FA] border border-slate-300 text-sm text-[#14171D] focus:outline-none focus:border-[#F05A28]">
+                  <option value="Veículo">Veículo / Vehicle</option>
+                  <option value="Autopeças">Autopeças / Parts</option>
+                  <option value="Exportação">Exportação / Export</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="review_comment_label">Seu Depoimento</label>
+              <textarea id="rev-comment" rows="3" required placeholder="Conte como foi o atendimento, entrega ou qualidade..." class="w-full px-3.5 py-2.5 rounded-xl bg-[#F8F9FA] border border-slate-300 text-sm text-[#14171D] focus:outline-none focus:border-[#F05A28]"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-[#F05A28] hover:bg-[#D44819] text-white font-display font-bold text-xs uppercase tracking-wider shadow-md transition-all">
+              <i class="fa-solid fa-paper-plane mr-2"></i>
+              <span data-i18n="review_submit_btn">Publicar Avaliação</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       AUTHORIZED EXPORT CONTRACT SECTION (VEHICLES & AUTO PARTS)
+       ========================================================================== -->
+  <section id="export-contract" class="py-20 md:py-28 bg-obsidian text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12 reveal">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-racingOrange/15 border border-racingOrange/40 text-racingOrange text-xs font-bold uppercase tracking-wider mb-4">
+          <i class="fa-solid fa-stamp"></i>
+          <span data-i18n="contract_badge">Habilitação Aduaneira RADAR / Siscomex & INCOTERMS 2020</span>
+        </div>
+        <h2 class="font-display font-black text-3xl sm:text-4xl text-white" data-i18n="contract_title">Contrato Autorizado de Exportação de Carros e Autopeças</h2>
+        <p class="text-slate-400 text-sm sm:text-base mt-3" data-i18n="contract_desc">
+          A MILSONCAR possui autorização oficial para exportação direta de veículos automotores e autopeças novas/OEM para pessoa física ou jurídica no exterior. Preencha os dados abaixo para gerar a minuta oficial e imprimir.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left 4 Columns: Interactive Contract Generator Form -->
+        <div class="lg:col-span-4 bg-carbon border border-white/10 rounded-2xl p-6 space-y-4 reveal">
+          <h3 class="font-display font-bold text-lg text-white border-b border-white/10 pb-3" data-i18n="contract_form_title">Personalizar Contrato</h3>
+          
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1" data-i18n="contract_buyer_label">Nome do Importador / Empresa</label>
+            <input type="text" id="contract-buyer" oninput="updateContractPreview()" placeholder="Ex: Apex Motors LLC" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:outline-none focus:border-racingOrange" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1" data-i18n="contract_doc_label">Passaporte / EIN / Tax ID / CNPJ</label>
+            <input type="text" id="contract-doc" oninput="updateContractPreview()" placeholder="Ex: EIN 88-4920194" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:outline-none focus:border-racingOrange" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1" data-i18n="contract_country_label">País & Porto de Destino</label>
+            <input type="text" id="contract-country" oninput="updateContractPreview()" placeholder="Ex: PortMiami, USA / Shanghai, China" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:outline-none focus:border-racingOrange" />
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1" data-i18n="contract_scope_label">Objeto</label>
+              <select id="contract-scope" onchange="updateContractPreview()" class="w-full px-3 py-2.5 rounded-xl bg-obsidian border border-white/15 text-xs text-white focus:outline-none focus:border-racingOrange">
+                <option value="Veículos e Autopeças">Veículos + Autopeças</option>
+                <option value="Veículos Automotores">Somente Veículos</option>
+                <option value="Autopeças OEM">Somente Autopeças</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1">Incoterm</label>
+              <select id="contract-incoterm" onchange="updateContractPreview()" class="w-full px-3 py-2.5 rounded-xl bg-obsidian border border-white/15 text-xs text-white focus:outline-none focus:border-racingOrange">
+                <option value="FOB (Free On Board)">FOB (Santos/Suape)</option>
+                <option value="CIF (Cost, Insurance & Freight)">CIF (Porto Destino)</option>
+              </select>
+            </div>
+          </div>
+
+          <button onclick="printExportContract()" class="w-full py-3.5 rounded-xl bg-racingOrange hover:bg-racingOrangeDark text-white font-display font-bold text-xs uppercase tracking-wider shadow-lg shadow-racingOrange/25 transition-all flex items-center justify-center gap-2 mt-2">
+            <i class="fa-solid fa-print"></i>
+            <span data-i18n="contract_print_btn">Imprimir / Salvar Contrato PDF</span>
+          </button>
+        </div>
+
+        <!-- Right 8 Columns: Official Printable Export Contract Document -->
+        <div id="printable-contract-area" class="lg:col-span-8 bg-[#F8F9FA] text-[#14171D] rounded-2xl border-2 border-slate-300 p-6 sm:p-10 shadow-2xl reveal">
+          <!-- Contract Header -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b-2 border-[#14171D]">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-widest text-[#F05A28] block">INSTRUMENTO PARTICULAR INTERNACIONAL • REG. SISCOMEX/EXP-99412</span>
+              <h3 class="font-display font-black text-xl sm:text-2xl text-[#14171D] mt-1">CONTRATO AUTORIZADO DE EXPORTAÇÃO DE VEÍCULOS E AUTOPEÇAS</h3>
+            </div>
+            <div class="px-3.5 py-2 rounded-lg bg-[#0F1115] text-white text-right shrink-0">
+              <span class="font-display font-black text-sm tracking-wider block">MILSON<span class="text-[#F05A28]">CAR</span></span>
+              <span class="text-[10px] text-emerald-400 font-bold uppercase"><i class="fa-solid fa-circle-check mr-1"></i>EXPORTADOR AUTORIZADO</span>
+            </div>
+          </div>
+
+          <!-- Contract Parties -->
+          <div class="py-5 border-b border-slate-300 text-xs sm:text-sm space-y-2 leading-relaxed">
+            <p><strong>EXPORTADORA / VENDEDORA:</strong> <strong>MILSONCAR COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO DE VEÍCULOS E AUTOPEÇAS LTDA.</strong>, inscrita no CNPJ sob nº 48.912.340/0001-88, devidamente habilitada no RADAR/Siscomex da Receita Federal do Brasil para operações de comércio exterior, com sede na Av. Europa, 1450, São Paulo/SP e filiais internacionais em Miami/FL (EUA) e Xangai (China).</p>
+            <p><strong>IMPORTADORA / COMPRADORA:</strong> <span id="preview-buyer" class="font-bold text-[#F05A28] underline">[Nome do Comprador ou Empresa Importadora]</span>, documento/registro nº <span id="preview-doc" class="font-bold">[Passaporte / EIN / Tax ID]</span>, com destino final em <span id="preview-country" class="font-bold">[País e Porto de Destino]</span>.</p>
+          </div>
+
+          <!-- Contract Clauses -->
+          <div class="py-5 space-y-4 text-xs sm:text-sm leading-relaxed text-slate-800">
+            <div>
+              <h4 class="font-display font-bold text-[#14171D] uppercase text-xs tracking-wider mb-1">CLÁUSULA 1ª — DO OBJETO AUTORIZADO</h4>
+              <p>O presente contrato tem por objeto o fornecimento e a exportação internacional de <strong><span id="preview-scope" class="text-[#F05A28]">Veículos e Autopeças</span></strong> novos e/ou seminovos certificados, livres de quaisquer ônus judiciais, alienações fiduciárias ou restrições administrativas no país de origem.</p>
+            </div>
+
+            <div>
+              <h4 class="font-display font-bold text-[#14171D] uppercase text-xs tracking-wider mb-1">CLÁUSULA 2ª — MODALIDADE INCOTERMS 2020 E TRIBUTAÇÃO</h4>
+              <p>A operação será regida sob a condição <strong><span id="preview-incoterm" class="text-[#F05A28]">FOB (Free On Board)</span></strong>, gozando de imunidade/isenção de impostos internos brasileiros (IPI, ICMS, PIS/COFINS) destinados exclusivamente à exportação, com faturamento em Dólares Norte-Americanos (US$ USD).</p>
+            </div>
+
+            <div>
+              <h4 class="font-display font-bold text-[#14171D] uppercase text-xs tracking-wider mb-1">CLÁUSULA 3ª — DOCUMENTAÇÃO ADUANEIRA E EMBARQUE</h4>
+              <p>A <strong>MILSONCAR</strong> compromete-se a emitir e entregar integralmente: <em>Commercial Invoice</em>, <em>Packing List</em>, Declaração Única de Exportação (DU-E), Certificado de Origem, Laudo de Inspeção Pré-Embarque (Chassis/VIN e Numeração OEM) e Conhecimento de Embarque Marítimo (<em>Bill of Lading - B/L</em>) ou Aéreo (<em>AWB</em>).</p>
+            </div>
+
+            <div>
+              <h4 class="font-display font-bold text-[#14171D] uppercase text-xs tracking-wider mb-1">CLÁUSULA 4ª — GARANTIA TÉCNICA E RASTREABILIDADE</h4>
+              <p>Todos os veículos e componentes mecânicos exportados contam com certificado de procedência OEM, seguro de carga internacional opcional e suporte técnico através das unidades <strong>MILSONCAR USA (Miami)</strong> e <strong>MILSONCAR Asia (Xangai)</strong>.</p>
+            </div>
+          </div>
+
+          <!-- Signatures Block -->
+          <div class="pt-6 border-t border-slate-300 grid grid-cols-1 sm:grid-cols-2 gap-6 text-xs">
+            <div class="bg-white p-4 rounded-xl border border-slate-300">
+              <p class="font-bold text-[#14171D]">MILSONCAR EXPORT DIVISION</p>
+              <p class="text-slate-500 mt-0.5">Diretoria de Comércio Exterior • RADAR Ilimitado</p>
+              <div class="mt-4 pt-2 border-t border-dashed border-slate-400 text-[11px] text-emerald-700 font-bold">
+                <i class="fa-solid fa-signature mr-1"></i> Assinado Digitalmente — MILSONCAR BR/USA/CN
+              </div>
+            </div>
+
+            <div class="bg-white p-4 rounded-xl border border-slate-300">
+              <p class="font-bold text-[#14171D]">IMPORTADOR / COMPRADOR</p>
+              <p id="preview-buyer-sign" class="text-slate-500 mt-0.5">Aceite Eletrônico do Comprador</p>
+              <div class="mt-4 pt-2 border-t border-dashed border-slate-400 text-[11px] text-slate-500">
+                Data / Local: <span id="contract-date"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PROFESSIONAL FOOTER (60% ESCURO DOMINANTE #0F1115 - SEM "BAIXAR ZIP")
+       ========================================================================== -->
+  <footer class="bg-[#0F1115] border-t border-white/10 pt-14 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-9 h-9 rounded-lg bg-[#F05A28] flex items-center justify-center">
+              <i class="fa-solid fa-gauge-high text-white"></i>
+            </div>
+            <span class="font-display font-black text-xl tracking-wider text-white">MILSON<span class="text-[#F05A28]">CAR</span></span>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed" data-i18n="footer_about">
+            Concessionária e distribuidora autorizada de veículos nacionais, esportivos e autopeças de alta reposição, com 5 unidades estratégicas no Brasil e operações próprias nos EUA e China.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white uppercase text-xs tracking-widest mb-4" data-i18n="footer_links_title">Divisões & Serviços</h4>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li><a href="#vehicles" class="hover:text-white transition-colors" data-i18n="nav_vehicles">Veículos Nacionais & Exportação</a></li>
+            <li><a href="#parts" class="hover:text-white transition-colors" data-i18n="nav_parts">Autopeças de Alta Reposição</a></li>
+            <li><a href="#dealerships" class="hover:text-white transition-colors" data-i18n="nav_dealerships">Concessionárias (Brasil, EUA & China)</a></li>
+            <li><a href="#reviews" class="hover:text-white transition-colors" data-i18n="nav_reviews">Avaliações de Clientes</a></li>
+            <li><a href="#export-contract" class="hover:text-racingOrange transition-colors" data-i18n="nav_contract">Contrato Autorizado de Exportação</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white uppercase text-xs tracking-widest mb-4" data-i18n="footer_contact_title">Centrais Globais</h4>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li class="flex items-center gap-2.5"><i class="fa-solid fa-location-dot text-racingOrange"></i> Brasil: SP • PR • MG • DF • PE</li>
+            <li class="flex items-center gap-2.5"><i class="fa-solid fa-plane-departure text-racingOrange"></i> Internacional: Miami (USA) & Shanghai (China)</li>
+            <li class="flex items-center gap-2.5"><i class="fa-solid fa-phone text-racingOrange"></i> +55 (11) 3090-8800 | +1 (305) 555-0194</li>
+            <li class="flex items-center gap-2.5"><i class="fa-solid fa-clock text-racingOrange"></i> <span data-i18n="footer_hours">Seg - Sáb: 09:00 às 19:00</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© 2026 MILSONCAR INTERNATIONAL. <span data-i18n="footer_rights">Todos os direitos reservados.</span></p>
+        <div class="flex items-center gap-4">
+          <button onclick="toggleLanguage()" class="text-slate-400 hover:text-white underline" data-i18n="footer_switch_lang">Switch to English / Mudar para Português</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       VEHICLE DETAIL & PROPOSAL MODAL (DUAL PRICING: NACIONAL R$ + EXPORT US$)
+       ========================================================================== -->
+  <div id="vehicle-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+    <div class="bg-iceGray text-inkDark border border-slate-300 rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl animate-fade-up">
+      <div class="relative h-64 sm:h-72">
+        <img id="modal-car-img" src="" alt="Car Detail" class="w-full h-full object-cover" />
+        <button onclick="closeVehicleModal()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-obsidian/80 hover:bg-racingOrange text-white flex items-center justify-center transition-colors">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-obsidian via-obsidian/80 to-transparent p-6">
+          <span id="modal-car-badge" class="px-2.5 py-1 rounded bg-racingOrange text-white text-[10px] font-bold uppercase tracking-wider"></span>
+          <h3 id="modal-car-title" class="font-display font-black text-2xl sm:text-3xl text-white mt-1"></h3>
+        </div>
+      </div>
+
+      <div class="p-6 space-y-5">
+        <!-- Dual Price Box inside Modal -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pb-4 border-b border-slate-300">
+          <div class="bg-white p-3.5 rounded-xl border border-slate-300">
+            <span class="text-[11px] uppercase font-bold text-slate-500 block" data-i18n="label_national_price">🇧🇷 Preço Nacional (Brasil)</span>
+            <span id="modal-car-price-br" class="font-display font-black text-xl text-inkDark"></span>
+          </div>
+          <div class="bg-obsidian text-white p-3.5 rounded-xl border border-slate-700">
+            <span class="text-[11px] uppercase font-bold text-racingOrange block" data-i18n="label_export_price">🌎 Preço Exportação (US$ FOB)</span>
+            <span id="modal-car-price-exp" class="font-display font-black text-xl text-white"></span>
+          </div>
+        </div>
+
+        <div id="modal-car-specs" class="flex flex-wrap gap-2 text-xs text-inkDark font-semibold"></div>
+        <p id="modal-car-desc" class="text-slate-700 text-sm leading-relaxed"></p>
+
+        <!-- Quick Proposal Form -->
+        <form onsubmit="submitVehicleInquiry(event)" class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+          <input type="text" required id="inquiry-name" placeholder="Seu Nome / Name" class="px-3.5 py-3 rounded-xl bg-white border border-slate-300 text-sm text-inkDark placeholder-slate-400 focus:outline-none focus:border-racingOrange" />
+          <input type="tel" required id="inquiry-phone" placeholder="WhatsApp / Phone" class="px-3.5 py-3 rounded-xl bg-white border border-slate-300 text-sm text-inkDark placeholder-slate-400 focus:outline-none focus:border-racingOrange" />
+          <select id="inquiry-mode" class="px-3.5 py-3 rounded-xl bg-white border border-slate-300 text-sm text-inkDark focus:outline-none focus:border-racingOrange">
+            <option value="nacional">🇧🇷 Compra Nacional (R$)</option>
+            <option value="exportacao">🌎 Exportação (US$ FOB)</option>
+          </select>
+          <button type="submit" class="sm:col-span-3 py-3.5 rounded-xl bg-racingOrange hover:bg-racingOrangeDark text-white font-display font-bold text-xs uppercase tracking-wider shadow-md transition-all">
+            <i class="fa-solid fa-paper-plane mr-2 text-sm"></i>
+            <span data-i18n="modal_submit_btn">Solicitar Proposta & Reserva</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       SLIDE-OVER SHOPPING CART DRAWER (AUTO PARTS: NATIONAL R$ VS EXPORT US$ FOB)
+       ========================================================================== -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="toggleCartDrawer()" class="absolute inset-0 bg-black/75 backdrop-blur-xs"></div>
+    <div class="absolute top-0 right-0 bottom-0 w-full max-w-md bg-iceGray text-inkDark border-l border-slate-300 flex flex-col shadow-2xl">
+      <div class="p-5 bg-obsidian text-white border-b border-white/10">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="font-display font-bold text-lg text-white flex items-center gap-2">
+            <i class="fa-solid fa-cart-shopping text-racingOrange"></i>
+            <span data-i18n="cart_title">Carrinho de Autopeças</span>
+          </h3>
+          <button onclick="toggleCartDrawer()" class="p-2 rounded-lg hover:bg-steel text-slate-400 hover:text-white">
+            <i class="fa-solid fa-xmark text-lg"></i>
+          </button>
+        </div>
+
+        <!-- Cart Mode Toggle: Nacional (BRL) vs Exportação (USD FOB) -->
+        <div class="grid grid-cols-2 gap-2 bg-carbon p-1 rounded-xl border border-white/10">
+          <button type="button" id="cart-mode-br" onclick="setCartMode('br')" class="py-2 px-3 rounded-lg text-xs font-bold bg-racingOrange text-white transition-all">
+            🇧🇷 Nacional (R$)
+          </button>
+          <button type="button" id="cart-mode-exp" onclick="setCartMode('exp')" class="py-2 px-3 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-all">
+            🌎 Exportação (US$)
+          </button>
+        </div>
+      </div>
+
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="p-6 border-t border-slate-300 bg-white space-y-4">
+        <div class="flex items-center justify-between text-sm">
+          <span class="text-slate-600 font-medium" data-i18n="cart_total_label">Total Estimado:</span>
+          <span id="cart-total-value" class="font-display font-black text-xl text-inkDark">R$ 0</span>
+        </div>
+        <button onclick="checkoutCart()" class="w-full py-3.5 rounded-xl bg-racingOrange hover:bg-racingOrangeDark text-white font-display font-bold text-xs uppercase tracking-wider shadow-md transition-all">
+          <i class="fa-solid fa-check-circle mr-2"></i>
+          <span data-i18n="cart_checkout_btn">Finalizar Pedido de Autopeças</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       CUSTOM TOAST NOTIFICATION
+       ========================================================================== -->
+  <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-obsidian border border-white/15 text-white px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 text-sm font-medium">
+      <i id="toast-icon" class="fa-solid fa-circle-check text-racingOrange text-lg"></i>
+      <span id="toast-message">Ação concluída com sucesso!</span>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       APPLICATION LOGIC: DATA, BILINGUAL I18N, RENDERERS, REVIEWS & CONTRACT
+       ========================================================================== -->
+  <script>
+    // 1. CURRENT LANGUAGE ('pt' or 'en') & CART PRICING MODE ('br' or 'exp')
+    let currentLang = 'pt';
+    let cartPricingMode = 'br';
+    let selectedStarRating = 5;
+
+    // 2. BILINGUAL DICTIONARY (PORTUGUÊS / ENGLISH)
+    const i18n = {
+      pt: {
+        brand_sub: "Brasil • USA • China",
+        nav_home: "Início",
+        nav_vehicles: "Veículos",
+        nav_parts: "Autopeças",
+        nav_dealerships: "Concessionárias",
+        nav_reviews: "Avaliações",
+        nav_contract: "Contrato Exportação",
+        hero_badge: "Concessionária Nacional & Exportação Autorizada",
+        hero_title: "Veículos & Autopeças Para o Brasil e o Mundo.",
+        hero_subtitle: "Showrooms estratégicos em 5 capitais do Brasil e unidades internacionais nos EUA (Miami) e China (Xangai). Preços diferenciados para compra nacional (R$) e exportação FOB (US$).",
+        hero_cta_cars: "Comprar Veículos",
+        hero_cta_parts: "Loja de Autopeças",
+        stat_units: "Unidades (BR, EUA & China)",
+        stat_rating: "Avaliação Verificada",
+        stat_export: "Exportação Licenciada",
+        strip_1_tag: "Divisão 01 • Automóveis",
+        strip_1_title: "Carros Brasileiros & Importados",
+        strip_2_tag: "Divisão 02 • Autopeças OEM",
+        strip_2_title: "Peças de Alta Reposição & Câmbio",
+        strip_3_tag: "Divisão 03 • Comércio Exterior",
+        strip_3_title: "Exportação Autorizada EUA & China",
+        sec_cars_eyebrow: "Divisão 01 • Showroom de Veículos",
+        sec_cars_title: "Veículos Nacionais & Esportivos",
+        sec_cars_desc: "Catálogo exclusivo de automóveis. Cada modelo exibe o Preço Nacional (R$ com impostos) para retirada no Brasil e o Preço Exportação (US$ FOB) isento de tributos internos para envio internacional.",
+        filter_all: "Todos os Modelos",
+        filter_brazil: "Linha Brasil (Nacionais)",
+        filter_sport: "Esportivos & Importados",
+        btn_details: "Proposta & Detalhes",
+        label_national_price: "🇧🇷 Preço Nacional",
+        label_export_price: "🌎 Exportação FOB",
+        sec_parts_eyebrow: "Divisão 02 • Centro de Distribuição de Autopeças",
+        sec_parts_title: "Peças de Alta Demanda & Reposição Crítica",
+        sec_parts_desc: "Seção dedicada exclusivamente à venda de autopeças. Focada nos componentes mecânicos e eletrônicos que mais apresentam desgaste nos veículos atuais, disponíveis para entrega no Brasil e exportação.",
+        view_cart_btn: "Carrinho de Peças",
+        btn_add_cart: "Adicionar",
+        sec_dealers_eyebrow: "Presença Nacional & Global",
+        sec_dealers_title: "Temos Concessionárias também na china e nos EUA",
+        sec_dealers_desc: "Operamos com 5 showrooms e centros logísticos estrategicamente posicionados nas principais regiões e portos do Brasil, além de 2 filiais internacionais próprias nos Estados Unidos e na China.",
+        dealers_br_heading: "Unidades Estratégicas no Brasil (5 Capitais)",
+        dealer_hq_tag: "Matriz & Hub Santos",
+        dealer_south_tag: "Hub Sul & Paranaguá",
+        dealer_se_tag: "Polígono Industrial MG",
+        dealer_cw_tag: "Centro-Oeste & Diplomático",
+        dealer_ne_tag: "Hub Nordeste & Porto Suape",
+        dealers_intl_heading: "Unidades Internacionais Oficiais (EUA & China)",
+        sec_reviews_eyebrow: "Reputação Internacional",
+        sec_reviews_title: "Avaliações de Clientes (0 a 5 Estrelas)",
+        sec_reviews_desc: "Confira a experiência de compradores de veículos e importadores de autopeças no Brasil, Estados Unidos e China — ou deixe sua própria nota de 0 a 5 estrelas.",
+        reviews_verified_label: "avaliações verificadas",
+        review_form_title: "Avalie a MILSONCAR",
+        review_form_sub: "Selecione uma nota de 0 a 5 estrelas e compartilhe sua experiência conosco.",
+        review_star_label: "Sua Nota (0 a 5):",
+        review_name_label: "Seu Nome Completo",
+        review_city_label: "Cidade / País",
+        review_type_label: "Compra",
+        review_comment_label: "Seu Depoimento",
+        review_submit_btn: "Publicar Avaliação",
+        contract_badge: "Habilitação Aduaneira RADAR / Siscomex & INCOTERMS 2020",
+        contract_title: "Contrato Autorizado de Exportação de Carros e Autopeças",
+        contract_desc: "A MILSONCAR possui autorização oficial para exportação direta de veículos automotores e autopeças novas/OEM para pessoa física ou jurídica no exterior. Preencha os dados abaixo para gerar a minuta oficial e imprimir.",
+        contract_form_title: "Personalizar Contrato",
+        contract_buyer_label: "Nome do Importador / Empresa",
+        contract_doc_label: "Passaporte / EIN / Tax ID / CNPJ",
+        contract_country_label: "País & Porto de Destino",
+        contract_scope_label: "Objeto",
+        contract_print_btn: "Imprimir / Salvar Contrato PDF",
+        footer_about: "Concessionária e distribuidora autorizada de veículos nacionais, esportivos e autopeças de alta reposição, com 5 unidades estratégicas no Brasil e operações próprias nos EUA e China.",
+        footer_links_title: "Divisões & Serviços",
+        footer_contact_title: "Centrais Globais",
+        footer_hours: "Seg - Sáb: 09:00 às 19:00",
+        footer_rights: "Todos os direitos reservados.",
+        footer_switch_lang: "Switch to English",
+        modal_submit_btn: "Solicitar Proposta & Reserva",
+        cart_title: "Carrinho de Autopeças",
+        cart_empty: "Seu carrinho de autopeças está vazio.",
+        cart_total_label: "Total Estimado:",
+        cart_checkout_btn: "Finalizar Pedido de Autopeças",
+        toast_added: "Autopeça adicionada ao carrinho!",
+        toast_inquiry: "Solicitação enviada! Um consultor nacional/exportação entrará em contato.",
+        toast_checkout: "Pedido de autopeças registrado! Nossa equipe enviará a fatura/invoice.",
+        toast_review: "Obrigado! Sua avaliação foi publicada com sucesso."
+      },
+      en: {
+        brand_sub: "Brazil • USA • China",
+        nav_home: "Home",
+        nav_vehicles: "Vehicles",
+        nav_parts: "Auto Parts",
+        nav_dealerships: "Dealerships",
+        nav_reviews: "Reviews",
+        nav_contract: "Export Contract",
+        hero_badge: "Domestic Dealership & Authorized Exporter",
+        hero_title: "Vehicles & Auto Parts For Brazil and Worldwide.",
+        hero_subtitle: "Strategic showrooms across 5 major Brazilian hubs plus wholly-owned international branches in the USA (Miami) and China (Shanghai). Dual pricing for Domestic (BRL) and FOB Export (USD).",
+        hero_cta_cars: "Shop Vehicles",
+        hero_cta_parts: "Auto Parts Store",
+        stat_units: "Locations (BR, USA & China)",
+        stat_rating: "Verified Rating",
+        stat_export: "Licensed Exporter",
+        strip_1_tag: "Division 01 • Automobiles",
+        strip_1_title: "Brazilian & Imported Cars",
+        strip_2_tag: "Division 02 • OEM Auto Parts",
+        strip_2_title: "High-Demand Replacement Parts",
+        strip_3_tag: "Division 03 • Global Trade",
+        strip_3_title: "Authorized Export to USA & China",
+        sec_cars_eyebrow: "Division 01 • Vehicle Showroom",
+        sec_cars_title: "Brazilian Line & Sports Vehicles",
+        sec_cars_desc: "Dedicated vehicle catalog. Every car displays both the Brazilian Domestic Price (BRL tax-included) and the International Export Price (USD FOB tax-exempt for overseas shipping).",
+        filter_all: "All Models",
+        filter_brazil: "Brazilian Line (Domestic)",
+        filter_sport: "Sports & Imports",
+        btn_details: "Quote & Details",
+        label_national_price: "🇧🇷 Domestic Price",
+        label_export_price: "🌎 Export FOB",
+        sec_parts_eyebrow: "Division 02 • Auto Parts Distribution Hub",
+        sec_parts_title: "High-Demand & Critical Failure Auto Parts",
+        sec_parts_desc: "100% separated auto parts catalog focused on the mechanical and electronic components that fail most frequently in modern cars, ready for domestic delivery or global export.",
+        view_cart_btn: "Parts Cart",
+        btn_add_cart: "Add to Cart",
+        sec_dealers_eyebrow: "National & Global Footprint",
+        sec_dealers_title: "We Also Have Dealerships in China and the USA",
+        sec_dealers_desc: "We operate 5 strategic showrooms and logistics centers across key Brazilian ports and regions, alongside 2 official international branches in the United States and China.",
+        dealers_br_heading: "Strategic Units in Brazil (5 Capitals)",
+        dealer_hq_tag: "HQ & Santos Port Hub",
+        dealer_south_tag: "South Hub & Paranaguá",
+        dealer_se_tag: "Industrial Hub MG",
+        dealer_cw_tag: "Central-West & Diplomatic",
+        dealer_ne_tag: "Northeast Hub & Suape Port",
+        dealers_intl_heading: "Official International Branches (USA & China)",
+        sec_reviews_eyebrow: "Global Reputation",
+        sec_reviews_title: "Customer Reviews (0 to 5 Stars)",
+        sec_reviews_desc: "Read verified experiences from vehicle buyers and auto parts importers across Brazil, USA, and China — or submit your own 0 to 5 star rating.",
+        reviews_verified_label: "verified reviews",
+        review_form_title: "Rate MILSONCAR",
+        review_form_sub: "Select a score from 0 to 5 stars and share your experience with us.",
+        review_star_label: "Your Rating (0 to 5):",
+        review_name_label: "Your Full Name",
+        review_city_label: "City / Country",
+        review_type_label: "Purchase Type",
+        review_comment_label: "Your Review",
+        review_submit_btn: "Publish Review",
+        contract_badge: "Customs Licensed RADAR / Siscomex & INCOTERMS 2020",
+        contract_title: "Authorized Export Contract for Vehicles & Auto Parts",
+        contract_desc: "MILSONCAR holds official customs authorization for direct export of motor vehicles and OEM auto parts to international buyers. Fill in your details below to generate and print the official contract.",
+        contract_form_title: "Customize Contract",
+        contract_buyer_label: "Importer / Company Name",
+        contract_doc_label: "Passport / EIN / Tax ID / CNPJ",
+        contract_country_label: "Destination Country & Port",
+        contract_scope_label: "Export Scope",
+        contract_print_btn: "Print / Save Contract PDF",
+        footer_about: "Authorized dealership and distributor of Brazilian vehicles, sports cars, and high-demand auto parts, with 5 strategic units in Brazil and branches in the USA and China.",
+        footer_links_title: "Divisions & Services",
+        footer_contact_title: "Global Hubs",
+        footer_hours: "Mon - Sat: 09:00 AM - 07:00 PM",
+        footer_rights: "All rights reserved.",
+        footer_switch_lang: "Mudar para Português",
+        modal_submit_btn: "Request Quote & Reserve",
+        cart_title: "Auto Parts Cart",
+        cart_empty: "Your auto parts cart is currently empty.",
+        cart_total_label: "Estimated Total:",
+        cart_checkout_btn: "Complete Auto Parts Order",
+        toast_added: "Auto part added to cart!",
+        toast_inquiry: "Request submitted! A domestic/export specialist will contact you.",
+        toast_checkout: "Parts order placed! Our team will send your invoice shortly.",
+        toast_review: "Thank you! Your rating has been published."
+      }
+    };
+
+    // 3. VEHICLES INVENTORY (BRAZILIAN LINE + SPORTS CARS WITH REAL PHOTOGRAPHY & DUAL PRICING)
+    const carsInventory = [
+      {
+        id: "vw-golf-gti-br",
+        category: "brazil",
+        name: "Volkswagen Golf GTI 350 TSI",
+        year: "2024",
+        mileage: "0 km (Novo)",
+        power: "245 cv • 2.0 Turbo",
+        transmission: "DSG 7-Speed",
+        priceBRL: "R$ 289.900",
+        priceUSD: "US$ 38,500",
+        badgePT: "Linha Brasil • Pronta Entrega",
+        badgeEN: "Brazil Line • In Stock",
+        image: "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=1000&q=85",
+        descPT: "Hatch esportivo referência no mercado brasileiro. Motor 2.0 TSI EA888, câmbio DSG banhado a óleo, painel Active Info Display e pacote completo para uso no Brasil ou exportação.",
+        descEN: "Benchmark sport hatchback in the Brazilian market. 2.0 TSI EA888 engine, wet-clutch DSG gearbox, digital cockpit, ready for Brazil delivery or FOB export."
+      },
+      {
+        id: "toyota-hilux-grs",
+        category: "brazil",
+        name: "Toyota Hilux GR-Sport 4x4 Diesel",
+        year: "2025",
+        mileage: "0 km (Novo)",
+        power: "224 cv • 2.8 Turbo Diesel",
+        transmission: "Auto 6-Speed 4x4",
+        priceBRL: "R$ 372.000",
+        priceUSD: "US$ 49,200",
+        badgePT: "Líder Brasil & Exportação",
+        badgeEN: "Top BR & Export Pickup",
+        image: "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1000&q=85",
+        descPT: "Picape média mais desejada do Brasil e líder em exportação para Américas. Suspensão monotubo Gazoo Racing, tração 4x4 com reduzida e bloqueio de diferencial traseiro.",
+        descEN: "Brazil's most sought-after midsize pickup and export leader. Gazoo Racing monotube suspension, 4x4 low-range transfer case, and rear diff lock."
+      },
+      {
+        id: "honda-civic-type-r",
+        category: "brazil",
+        name: "Honda Civic Type R / Touring",
+        year: "2024",
+        mileage: "1.200 km",
+        power: "297 cv • 2.0 VTEC Turbo",
+        transmission: "Manual 6-Speed",
+        priceBRL: "R$ 429.900",
+        priceUSD: "US$ 54,800",
+        badgePT: "Sucesso no Brasil",
+        badgeEN: "Brazil Edition",
+        image: "https://images.unsplash.com/photo-1606611013016-969c19ba27bb?auto=format&fit=crop&w=1000&q=85",
+        descPT: "Sedã/Hatch esportivo de altíssima procura nas concessionárias brasileiras, equipado com freios Brembo, telemetria LogR e acabamento interno exclusivo.",
+        descEN: "High-demand performance sedan/hatch across Brazilian showrooms, equipped with Brembo brakes, LogR telemetry, and exclusive sport interior."
+      },
+      {
+        id: "jeep-commander-overland",
+        category: "brazil",
+        name: "Jeep Commander Overland 7 Lugares",
+        year: "2025",
+        mileage: "0 km (Novo)",
+        power: "272 cv • 2.0 Hurricane Turbo",
+        transmission: "Auto 9-Speed 4x4",
+        priceBRL: "R$ 318.500",
+        priceUSD: "US$ 42,900",
+        badgePT: "SUV Produzido no Brasil",
+        badgeEN: "Made in Brazil SUV",
+        image: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1000&q=85",
+        descPT: "SUV de 7 lugares projetado e produzido no polo automotivo brasileiro (Goiana-PE), motor 2.0 Hurricane de 272 cv, som Harman Kardon e teto solar panorâmico.",
+        descEN: "7-seater SUV engineered and manufactured in Brazil (Goiana-PE plant), 272 HP 2.0 Hurricane Turbo engine, Harman Kardon audio, and panoramic sunroof."
+      },
+      {
+        id: "chevrolet-camaro-ss",
+        category: "sport",
+        name: "Chevrolet Camaro SS V8 Coupé",
+        year: "2024",
+        mileage: "2.400 km",
+        power: "461 cv • 6.2L V8",
+        transmission: "Auto 10-Speed",
+        priceBRL: "R$ 545.000",
+        priceUSD: "US$ 64,000",
+        badgePT: "V8 Brasil / Hub Miami",
+        badgeEN: "V8 Brazil / Miami Hub",
+        image: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1000&q=85",
+        descPT: "Muscle car V8 icônico disponível tanto no showroom de São Paulo quanto na unidade MILSONCAR USA em Miami com documentação pronta.",
+        descEN: "Iconic V8 muscle car available both in our São Paulo showroom and our MILSONCAR USA Miami branch with export title ready."
+      },
+      {
+        id: "porsche-911-gt3",
+        category: "sport",
+        name: "Porsche 911 GT3 (992)",
+        year: "2024",
+        mileage: "1.850 km",
+        power: "510 cv • 4.0L Flat-6",
+        transmission: "PDK 7-Speed",
+        priceBRL: "R$ 1.890.000",
+        priceUSD: "US$ 245,000",
+        badgePT: "Superesportivo",
+        badgeEN: "Supercar",
+        image: "https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=1000&q=85",
+        descPT: "Porsche 911 GT3 com pacote Weissach, freios de cerâmica PCCB, bancos concha em fibra de carbono e laudo cautelar aprovado.",
+        descEN: "Porsche 911 GT3 with Weissach Package, PCCB carbon-ceramic brakes, full carbon bucket seats, and certified inspection."
+      },
+      {
+        id: "bmw-m4-competition",
+        category: "sport",
+        name: "BMW M4 Competition Coupé",
+        year: "2024",
+        mileage: "3.200 km",
+        power: "510 cv • 3.0 Twin-Turbo",
+        transmission: "M Steptronic 8-Speed",
+        priceBRL: "R$ 849.000",
+        priceUSD: "US$ 94,500",
+        badgePT: "Esportivo Alemão",
+        badgeEN: "German Performance",
+        image: "https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1000&q=85",
+        descPT: "BMW M4 Competition com teto em fibra de carbono, diferencial ativo M e interior em couro Merino bicolor.",
+        descEN: "BMW M4 Competition with exposed carbon fiber roof, Active M Differential, and two-tone Merino leather."
+      },
+      {
+        id: "ford-mustang-gt",
+        category: "sport",
+        name: "Ford Mustang GT V8 Performance",
+        year: "2024",
+        mileage: "1.100 km",
+        power: "488 cv • 5.0L Coyote V8",
+        transmission: "Auto 10-Speed",
+        priceBRL: "R$ 529.000",
+        priceUSD: "US$ 58,900",
+        badgePT: "Pronta Entrega",
+        badgeEN: "In Stock",
+        image: "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=1000&q=85",
+        descPT: "Motor Coyote 5.0 V8 aspirado, escapamento com válvula ativa e freios Brembo de 6 pistões.",
+        descEN: "Naturally aspirated 5.0L Coyote V8, active valve exhaust, and 6-piston Brembo brakes."
+      }
+    ];
+
+    // 4. HIGH-FAILURE / CRITICAL REPLACEMENT AUTO PARTS CATALOG (NATIONAL BRL + EXPORT USD FOB)
+    const partsInventory = [
+      {
+        id: "part-dsg-clutch",
+        oemCode: "OEM 0AM-198-140L",
+        namePT: "Kit Embreagem Dupla (DSG / Powershift) + Volante Bimassa",
+        nameEN: "Dual-Clutch Kit (DSG / Powershift) + Dual-Mass Flywheel",
+        brand: "LuK / Sachs OEM",
+        priceBRL: 7850,
+        priceUSD: 1120,
+        image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=80",
+        specPT: "Item #1 em manutenção de câmbios automatizados (VW, Audi, Ford)",
+        specEN: "#1 replacement item for automated dual-clutch transmissions"
+      },
+      {
+        id: "part-gdi-fuel-pump",
+        oemCode: "OEM 06L-127-025T",
+        namePT: "Bomba de Combustível Alta Pressão & 4 Bicos Injetores GDI",
+        nameEN: "High-Pressure Fuel Pump & 4 GDI Fuel Injectors",
+        brand: "Bosch Original",
+        priceBRL: 5490,
+        priceUSD: 790,
+        image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&q=80",
+        specPT: "Solução definitiva para falhas de injeção direta em motores Turbo",
+        specEN: "Complete solution for direct-injection failures on Turbo engines"
+      },
+      {
+        id: "part-turbo-assembly",
+        oemCode: "OEM 06K-145-874F",
+        namePT: "Conjunto Turbocompressor Completo c/ Atuador Eletrônico",
+        nameEN: "Complete Turbocharger Assembly w/ Electronic Actuator",
+        brand: "Garrett / IHI OEM",
+        priceBRL: 9200,
+        priceUSD: 1340,
+        image: "https://images.unsplash.com/photo-1707414902345-4697ba724477?auto=format&fit=crop&w=800&q=80",
+        specPT: "Reposição crítica para perda de pressão de turbo e falha Wastegate",
+        specEN: "Critical replacement for boost loss & electronic wastegate failure"
+      },
+      {
+        id: "part-abs-module",
+        oemCode: "OEM 1K0-907-379AD",
+        namePT: "Módulo Hidráulico ABS / Controle de Estabilidade ESP",
+        nameEN: "ABS Hydraulic Control Module & ESP Pump Unit",
+        brand: "ATE / Continental",
+        priceBRL: 6150,
+        priceUSD: 880,
+        image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80",
+        specPT: "Alta recorrência de defeito eletrônico • Inclui sensores de roda",
+        specEN: "High-demand electronic brake unit • Includes wheel speed sensors"
+      },
+      {
+        id: "part-alternator-starter",
+        oemCode: "OEM 03L-903-023F",
+        namePT: "Alternador Inteligente 180A & Motor de Partida Start-Stop",
+        nameEN: "180A Smart Alternator & Heavy-Duty Start-Stop Starter",
+        brand: "Valeo / Denso",
+        priceBRL: 4390,
+        priceUSD: 620,
+        image: "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=800&q=80",
+        specPT: "Desgaste severo em trânsito urbano e sistemas Start-Stop",
+        specEN: "High-wear electrical pack for urban traffic & Start-Stop vehicles"
+      },
+      {
+        id: "part-timing-chain",
+        oemCode: "OEM 06K-109-158AD",
+        namePT: "Kit Corrente de Comando, Guias e Tensor Hidráulico",
+        nameEN: "Timing Chain Kit, Guides & Hydraulic Tensioner",
+        brand: "INA / Febi Bilstein",
+        priceBRL: 3290,
+        priceUSD: 470,
+        image: "https://images.unsplash.com/photo-1593142927747-8c1b758967a6?auto=format&fit=crop&w=800&q=80",
+        specPT: "Previne folga de sincronismo e danos graves ao cabeçote",
+        specEN: "Prevents timing stretch and catastrophic cylinder head damage"
+      },
+      {
+        id: "part-ignition-coils",
+        oemCode: "OEM 06J-905-110K",
+        namePT: "Jogo 4 Bobinas de Ignição Individuais + Velas Irídio",
+        nameEN: "Set of 4 Individual Ignition Coils + Iridium Spark Plugs",
+        brand: "NGK / Eldor",
+        priceBRL: 1890,
+        priceUSD: 265,
+        image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1000&q=85",
+        fallbackImage: "https://placehold.co/800x500/0F1115/F05A28?text=4x+Bobinas+Ignicao+%2B+4x+Velas+Iridio",
+        kitVisualType: "ignition",
+        kitDetailPT: "Códigos: SILZKFR8G7S • DILKAR8L8D • SILZKBR8E8S",
+        kitDetailEN: "Codes: SILZKFR8G7S • DILKAR8L8D • SILZKBR8E8S",
+        specPT: "Elimina falhas de ignição (misfire) e engasgos em aceleração",
+        specEN: "Eliminates ignition misfires and hesitation under acceleration"
+      },
+      {
+        id: "part-suspension-kit",
+        oemCode: "OEM 48510-0K390",
+        namePT: "Kit Suspensão Pesada: 4 Amortecedores + Bandejas/Bieletas",
+        nameEN: "Heavy-Duty Suspension Kit: 4 Shocks + Control Arms/Links",
+        brand: "Bilstein / KYB",
+        priceBRL: 5890,
+        priceUSD: 790,
+        image: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1000&q=85",
+        fallbackImage: "https://placehold.co/800x500/0F1115/F05A28?text=HG33037+GP30314+HG31129+NBJ6010DP+NBJ6010EP+N99258+TKC18103",
+        kitVisualType: "suspension",
+        kitDetailPT: "HG 33037 / GP30314 • HG 31129 • NBJ6010DP / BJC18010M • NBJ6010EP • N99258 / BTC18107 • TKC18103",
+        kitDetailEN: "HG 33037 / GP30314 • HG 31129 • NBJ6010DP / BJC18010M • NBJ6010EP • N99258 / BTC18107 • TKC18103",
+        specPT: "Projetado para vias irregulares no Brasil e exportação Off-Road",
+        specEN: "Engineered for rough Brazilian roads & off-road export"
+      }
+    ];
+
+    // 5. INITIAL CUSTOMER REVIEWS (0 TO 5 STARS)
+    let reviewsData = [
+      {
+        name: "Carlos Eduardo Mendes",
+        location: "São Paulo, Brasil 🇧🇷",
+        type: "Veículo (Hilux GR-Sport)",
+        rating: 5.0,
+        comment: "Comprei minha Hilux GR-Sport na matriz da Av. Europa em São Paulo. Atendimento impecável, entrega rápida e transparência total na negociação."
+      },
+      {
+        name: "Michael Vance",
+        location: "Miami, FL — USA 🇺🇸",
+        type: "Exportação (Veículos & Peças)",
+        rating: 5.0,
+        comment: "MILSONCAR exported two vehicles and a pallet of OEM Bosch injectors from Santos Port straight to our Doral warehouse in Miami. Flawless customs paperwork."
+      },
+      {
+        name: "Wei Zhang",
+        location: "Shanghai — China 🇨🇳",
+        type: "Autopeças OEM (Exportação)",
+        rating: 5.0,
+        comment: "Excelente parceria entre nossa equipe em Pudong (Xangai) e a MILSONCAR Brasil. Todos os kits de embreagem DSG e módulos ABS chegaram certificados."
+      },
+      {
+        name: "Fernanda Albuquerque",
+        location: "Curitiba, PR — Brasil 🇧🇷",
+        type: "Autopeças (Bomba Alta Pressão)",
+        rating: 4.5,
+        comment: "Meu carro estava falhando na injeção direta e não achava a bomba Bosch original. Retirei no mesmo dia na unidade de Curitiba com garantia."
+      },
+      {
+        name: "Roberto Vasconcelos",
+        location: "Belo Horizonte, MG — Brasil 🇧🇷",
+        type: "Veículo (Golf GTI)",
+        rating: 5.0,
+        comment: "Showroom de altíssimo nível em BH. O Golf GTI veio com laudo cautelar completo e revisão feita na hora."
+      },
+      {
+        name: "David Miller",
+        location: "Orlando, FL — USA 🇺🇸",
+        type: "Autopeças (Kit Suspensão)",
+        rating: 5.0,
+        comment: "Great FOB export prices! Ordered heavy-duty suspension kits and ignition coils through the Miami hub. Fast shipping and 100% genuine parts."
+      }
+    ];
+
+    // 6. SHOPPING CART STATE
+    let cart = [];
+
+    // 7. RENDER VEHICLES (DUAL PRICING: NACIONAL R$ + EXPORTAÇÃO US$ FOB)
+    function renderCars(filter = 'all') {
+      const grid = document.getElementById('cars-grid');
+      if (!grid) return;
+
+      const filtered = filter === 'all' 
+        ? carsInventory 
+        : carsInventory.filter(car => car.category === filter);
+
+      grid.innerHTML = filtered.map(car => {
+        const badge = currentLang === 'pt' ? car.badgePT : car.badgeEN;
+        const btnText = i18n[currentLang].btn_details;
+        const natLabel = i18n[currentLang].label_national_price;
+        const expLabel = i18n[currentLang].label_export_price;
+
+        return `
+          <article class="group bg-white rounded-2xl border border-slate-300 overflow-hidden hover:border-[#F05A28] transition-all duration-300 shadow-lg hover:shadow-xl flex flex-col">
+            <!-- Real Specific Car Model Photograph -->
+            <div class="relative h-56 media-zoom-container bg-[#0F1115]">
+              <img 
+                src="${car.image}" 
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80';"
+                alt="${car.name}" 
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/25"></div>
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-md bg-[#F05A28] text-white text-[11px] font-bold uppercase tracking-wider shadow">
+                ${badge}
+              </span>
+              <span class="absolute top-3.5 right-3.5 px-2.5 py-1 rounded-md bg-[#0F1115]/85 backdrop-blur-xs text-white text-xs font-semibold border border-white/10">
+                ${car.year}
+              </span>
+            </div>
+
+            <!-- Vehicle Specs & Dual Pricing -->
+            <div class="p-5 flex-1 flex flex-col justify-between bg-white">
+              <div>
+                <h3 class="font-display font-bold text-lg text-[#14171D] group-hover:text-[#F05A28] transition-colors">
+                  ${car.name}
+                </h3>
+                
+                <div class="grid grid-cols-2 gap-2 my-3.5 text-xs text-slate-700 font-medium">
+                  <div class="flex items-center gap-2 bg-[#E9ECEF] px-2.5 py-1.5 rounded-lg border border-slate-300/70">
+                    <i class="fa-solid fa-horse-head text-[#F05A28]"></i>
+                    <span class="truncate">${car.power}</span>
+                  </div>
+                  <div class="flex items-center gap-2 bg-[#E9ECEF] px-2.5 py-1.5 rounded-lg border border-slate-300/70">
+                    <i class="fa-solid fa-road text-[#F05A28]"></i>
+                    <span class="truncate">${car.mileage}</span>
+                  </div>
+                </div>
+
+                <!-- Dual Pricing Box: Nacional (R$) & Exportação (US$ FOB) -->
+                <div class="grid grid-cols-2 gap-2 my-3">
+                  <div class="bg-[#E9ECEF] p-2.5 rounded-xl border border-slate-300">
+                    <span class="text-[10px] font-bold uppercase text-slate-600 block">${natLabel}</span>
+                    <span class="font-display font-black text-sm sm:text-base text-[#14171D]">${car.priceBRL}</span>
+                  </div>
+                  <div class="bg-[#0F1115] p-2.5 rounded-xl border border-slate-800">
+                    <span class="text-[10px] font-bold uppercase text-[#F05A28] block">${expLabel}</span>
+                    <span class="font-display font-black text-sm sm:text-base text-white">${car.priceUSD}</span>
+                  </div>
+                </div>
+              </div>
+
+              <button onclick="openVehicleModal('${car.id}')" class="w-full mt-2 py-3 rounded-xl bg-[#0F1115] hover:bg-[#F05A28] text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-sm">
+                <span>${btnText}</span>
+                <i class="fa-solid fa-chevron-right text-[10px]"></i>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // 8. FILTER CARS BY CATEGORY
+    function filterCars(category) {
+      document.querySelectorAll('.car-filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.classList.remove('bg-white', 'text-inkDark', 'border', 'border-slate-300');
+          btn.classList.add('bg-racingOrange', 'text-white', 'shadow-sm');
+        } else {
+          btn.classList.add('bg-white', 'text-inkDark', 'border', 'border-slate-300');
+          btn.classList.remove('bg-racingOrange', 'text-white', 'shadow-sm');
+        }
+      });
+      renderCars(category);
+    }
+
+    // 9. RENDER AUTO PARTS GRID (HIGH-FAILURE PARTS WITH DUAL PRICING)
+    function renderParts() {
+      const grid = document.getElementById('parts-grid');
+      if (!grid) return;
+
+      const natLabel = i18n[currentLang].label_national_price;
+      const expLabel = i18n[currentLang].label_export_price;
+
+      grid.innerHTML = partsInventory.map(part => {
+        const name = currentLang === 'pt' ? part.namePT : part.nameEN;
+        const spec = currentLang === 'pt' ? part.specPT : part.specEN;
+        const backupImg = part.fallbackImage || 'https://placehold.co/800x500/0F1115/F05A28?text=MILSONCAR+OEM+Part';
+        const formattedBRL = `R$ ${part.priceBRL.toLocaleString('pt-BR')}`;
+        const formattedUSD = `US$ ${part.priceUSD.toLocaleString('en-US')}`;
+
+        return `
+          <div class="group bg-white rounded-2xl border border-slate-300 overflow-hidden hover:border-[#F05A28] transition-all duration-300 shadow-md hover:shadow-xl flex flex-col">
+            <!-- Real Auto Part Photograph -->
+            <div class="relative h-44 media-zoom-container bg-[#0F1115]">
+              <img 
+                src="${part.image}" 
+                onerror="this.onerror=null;this.src='${backupImg}';"
+                alt="${name}" 
+                class="w-full h-full object-cover block"
+              />
+              <span class="absolute top-2.5 left-2.5 z-10 px-2.5 py-1 rounded bg-[#0F1115]/90 text-[#F05A28] text-[10px] font-bold uppercase tracking-wider border border-white/10">
+                ${part.brand}
+              </span>
+              <span class="absolute top-2.5 right-2.5 z-10 px-2 py-0.5 rounded bg-black/80 text-slate-200 text-[10px] font-mono">
+                ${part.oemCode}
+              </span>
+            </div>
+
+            <div class="p-4 flex-1 flex flex-col justify-between bg-white">
+              <div>
+                <h3 class="font-display font-bold text-sm text-[#14171D] leading-snug mb-1.5">
+                  ${name}
+                </h3>
+                <p class="text-[11px] text-slate-600 mb-3 leading-relaxed">${spec}</p>
+              </div>
+
+              <div>
+                <!-- Dual Price for Parts: Nacional (R$) & Exportação (US$) -->
+                <div class="grid grid-cols-2 gap-1.5 mb-3">
+                  <div class="bg-[#E9ECEF] p-2 rounded-lg border border-slate-300">
+                    <span class="text-[9px] font-bold uppercase text-slate-600 block">${natLabel}</span>
+                    <span class="font-display font-black text-xs text-[#14171D]">${formattedBRL}</span>
+                  </div>
+                  <div class="bg-[#0F1115] p-2 rounded-lg">
+                    <span class="text-[9px] font-bold uppercase text-[#F05A28] block">${expLabel}</span>
+                    <span class="font-display font-black text-xs text-white">${formattedUSD}</span>
+                  </div>
+                </div>
+
+                <button onclick="addToCart('${part.id}')" class="w-full py-2.5 rounded-xl bg-[#F05A28] hover:bg-[#d94a1b] text-white font-bold text-xs uppercase tracking-wider transition-all active:scale-95 flex items-center justify-center gap-1.5 shadow-sm">
+                  <i class="fa-solid fa-cart-plus"></i>
+                  <span>${i18n[currentLang].btn_add_cart}</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 10. RENDER REVIEWS & 0 TO 5 STAR RATING SYSTEM
+    function renderStarsHTML(score) {
+      let starsHtml = '';
+      for (let i = 1; i <= 5; i++) {
+        if (score >= i) {
+          starsHtml += '<i class="fa-solid fa-star text-[#F05A28]"></i>';
+        } else if (score >= i - 0.5) {
+          starsHtml += '<i class="fa-solid fa-star-half-stroke text-[#F05A28]"></i>';
+        } else {
+          starsHtml += '<i class="fa-regular fa-star text-slate-400"></i>';
+        }
+      }
+      return starsHtml;
+    }
+
+    function renderReviews() {
+      const container = document.getElementById('reviews-list');
+      if (!container) return;
+
+      // Update average & count
+      const total = reviewsData.length;
+      const sum = reviewsData.reduce((acc, r) => acc + r.rating, 0);
+      const avg = total > 0 ? (sum / total).toFixed(1) : '5.0';
+      document.getElementById('avg-rating-number').textContent = avg;
+      document.getElementById('total-reviews-count').textContent = total;
+
+      container.innerHTML = reviewsData.map(rev => `
+        <div class="bg-white border border-slate-300 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <div class="flex items-center gap-1 text-sm">
+                ${renderStarsHTML(rev.rating)}
+                <span class="ml-1.5 font-display font-bold text-xs text-[#14171D]">${rev.rating.toFixed(1)}</span>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-[#E9ECEF] text-[10px] font-bold text-slate-700 border border-slate-300">
+                ${rev.type}
+              </span>
+            </div>
+            <p class="text-slate-700 text-xs sm:text-sm leading-relaxed italic">"${rev.comment}"</p>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between">
+            <div>
+              <p class="font-display font-bold text-xs text-[#14171D]">${rev.name}</p>
+              <p class="text-[11px] text-slate-500">${rev.location}</p>
+            </div>
+            <span class="text-[10px] font-bold text-emerald-600"><i class="fa-solid fa-circle-check mr-1"></i>Verificado</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function setReviewRating(val) {
+      selectedStarRating = val;
+      document.getElementById('selected-star-display').textContent = `${val.toFixed(1)} ★`;
+      document.querySelectorAll('.star-pick').forEach(btn => {
+        const starVal = Number(btn.dataset.val);
+        if (starVal <= val) {
+          btn.classList.remove('text-slate-400');
+          btn.classList.add('text-[#F05A28]');
+        } else {
+          btn.classList.add('text-slate-400');
+          btn.classList.remove('text-[#F05A28]');
+        }
+      });
+    }
+
+    function submitUserReview(e) {
+      e.preventDefault();
+      const name = document.getElementById('rev-name').value.trim();
+      const location = document.getElementById('rev-location').value.trim();
+      const type = document.getElementById('rev-type').value;
+      const comment = document.getElementById('rev-comment').value.trim();
+
+      if (!name || !comment) return;
+
+      reviewsData.unshift({
+        name,
+        location,
+        type,
+        rating: selectedStarRating,
+        comment
+      });
+
+      renderReviews();
+      e.target.reset();
+      setReviewRating(5);
+      showToast(i18n[currentLang].toast_review);
+    }
+
+    // 11. AUTHORIZED EXPORT CONTRACT LIVE PREVIEW & PRINT
+    function updateContractPreview() {
+      const buyer = document.getElementById('contract-buyer').value.trim() || '[Nome do Comprador ou Empresa Importadora]';
+      const doc = document.getElementById('contract-doc').value.trim() || '[Passaporte / EIN / Tax ID]';
+      const country = document.getElementById('contract-country').value.trim() || '[País e Porto de Destino]';
+      const scope = document.getElementById('contract-scope').value;
+      const incoterm = document.getElementById('contract-incoterm').value;
+
+      document.getElementById('preview-buyer').textContent = buyer;
+      document.getElementById('preview-doc').textContent = doc;
+      document.getElementById('preview-country').textContent = country;
+      document.getElementById('preview-scope').textContent = scope;
+      document.getElementById('preview-incoterm').textContent = incoterm;
+      document.getElementById('preview-buyer-sign').textContent = buyer;
+    }
+
+    function printExportContract() {
+      window.print();
+    }
+
+    // 12. BILINGUAL SWITCHER LOGIC (PT-BR <-> EN-US)
+    function toggleLanguage() {
+      currentLang = currentLang === 'pt' ? 'en' : 'pt';
+      document.documentElement.lang = currentLang === 'pt' ? 'pt-BR' : 'en-US';
+
+      document.getElementById('lang-flag').textContent = currentLang === 'pt' ? '🇧🇷' : '🇺🇸';
+      document.getElementById('lang-label').textContent = currentLang === 'pt' ? 'PT' : 'EN';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[currentLang][key]) {
+          el.textContent = i18n[currentLang][key];
+        }
+      });
+
+      const activeFilterBtn = document.querySelector('.car-filter-btn.bg-racingOrange');
+      const currentFilter = activeFilterBtn ? activeFilterBtn.dataset.filter : 'all';
+      renderCars(currentFilter);
+      renderParts();
+      renderReviews();
+      updateCartUI();
+    }
+
+    // 13. VEHICLE MODAL CONTROLS
+    function openVehicleModal(carId) {
+      const car = carsInventory.find(c => c.id === carId);
+      if (!car) return;
+
+      document.getElementById('modal-car-img').src = car.image;
+      document.getElementById('modal-car-badge').textContent = currentLang === 'pt' ? car.badgePT : car.badgeEN;
+      document.getElementById('modal-car-title').textContent = car.name;
+      document.getElementById('modal-car-price-br').textContent = car.priceBRL;
+      document.getElementById('modal-car-price-exp').textContent = car.priceUSD;
+      document.getElementById('modal-car-desc').textContent = currentLang === 'pt' ? car.descPT : car.descEN;
+      document.getElementById('modal-car-specs').innerHTML = `
+        <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-300">${car.year}</span>
+        <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-300">${car.power}</span>
+        <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-300">${car.mileage}</span>
+        <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-300">${car.transmission}</span>
+      `;
+
+      const modal = document.getElementById('vehicle-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeVehicleModal() {
+      const modal = document.getElementById('vehicle-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function submitVehicleInquiry(e) {
+      e.preventDefault();
+      closeVehicleModal();
+      showToast(i18n[currentLang].toast_inquiry);
+      e.target.reset();
+    }
+
+    // 14. CART MANAGEMENT LOGIC (WITH NATIONAL BRL / EXPORT USD TOGGLE)
+    function setCartMode(mode) {
+      cartPricingMode = mode;
+      const btnBr = document.getElementById('cart-mode-br');
+      const btnExp = document.getElementById('cart-mode-exp');
+
+      if (mode === 'br') {
+        btnBr.classList.add('bg-racingOrange', 'text-white');
+        btnBr.classList.remove('text-slate-300');
+        btnExp.classList.remove('bg-racingOrange', 'text-white');
+        btnExp.classList.add('text-slate-300');
+      } else {
+        btnExp.classList.add('bg-racingOrange', 'text-white');
+        btnExp.classList.remove('text-slate-300');
+        btnBr.classList.remove('bg-racingOrange', 'text-white');
+        btnBr.classList.add('text-slate-300');
+      }
+      updateCartUI();
+    }
+
+    function addToCart(partId) {
+      const part = partsInventory.find(p => p.id === partId);
+      if (!part) return;
+
+      const existing = cart.find(item => item.id === partId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...part, qty: 1 });
+      }
+      updateCartUI();
+      showToast(i18n[currentLang].toast_added);
+    }
+
+    function removeFromCart(partId) {
+      cart = cart.filter(item => item.id !== partId);
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalItems = cart.reduce((acc, item) => acc + item.qty, 0);
+      document.getElementById('cart-badge').textContent = totalItems;
+      document.getElementById('cart-count-inline').textContent = totalItems;
+
+      const container = document.getElementById('cart-items-container');
+      const totalEl = document.getElementById('cart-total-value');
+
+      if (cart.length === 0) {
+        container.innerHTML = `<p class="text-slate-500 text-sm text-center py-12">${i18n[currentLang].cart_empty}</p>`;
+        totalEl.textContent = cartPricingMode === 'br' ? 'R$ 0' : 'US$ 0';
+        return;
+      }
+
+      let sum = 0;
+      container.innerHTML = cart.map(item => {
+        const name = currentLang === 'pt' ? item.namePT : item.nameEN;
+        const unitPrice = cartPricingMode === 'br' ? item.priceBRL : item.priceUSD;
+        sum += unitPrice * item.qty;
+        const formattedUnit = cartPricingMode === 'br' 
+          ? `R$ ${unitPrice.toLocaleString('pt-BR')}` 
+          : `US$ ${unitPrice.toLocaleString('en-US')}`;
+
+        return `
+          <div class="flex items-center gap-3.5 bg-white p-3 rounded-xl border border-slate-300 shadow-xs">
+            <img src="${item.image}" alt="${name}" class="w-16 h-16 rounded-lg object-cover shrink-0" />
+            <div class="flex-1 min-w-0">
+              <h4 class="text-inkDark text-xs font-bold truncate">${name}</h4>
+              <span class="text-[10px] font-mono text-slate-500 block">${item.oemCode}</span>
+              <p class="text-racingOrange text-xs font-bold mt-0.5">${item.qty}x ${formattedUnit}</p>
+            </div>
+            <button onclick="removeFromCart('${item.id}')" class="text-slate-400 hover:text-racingOrange p-2">
+              <i class="fa-solid fa-trash-can text-xs"></i>
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      totalEl.textContent = cartPricingMode === 'br' 
+        ? `R$ ${sum.toLocaleString('pt-BR')}` 
+        : `US$ ${sum.toLocaleString('en-US')} FOB`;
+    }
+
+    function toggleCartDrawer() {
+      document.getElementById('cart-drawer').classList.toggle('hidden');
+    }
+
+    function checkoutCart() {
+      if (cart.length === 0) return;
+      cart = [];
+      updateCartUI();
+      toggleCartDrawer();
+      showToast(i18n[currentLang].toast_checkout);
+    }
+
+    // 15. MOBILE MENU & TOAST HELPER
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast-notification');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+      }, 3600);
+    }
+
+    // 16. INITIALIZATION
+    window.addEventListener('DOMContentLoaded', () => {
+      renderCars('all');
+      renderParts();
+      renderReviews();
+      updateCartUI();
+
+      // Set current date on Export Contract
+      const today = new Date();
+      const dateEl = document.getElementById('contract-date');
+      if (dateEl) {
+        dateEl.textContent = today.toLocaleDateString('pt-BR');
+      }
+
+      // Scroll Reveal Observer
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>

@@ -1,7 +1,0 @@
-PACOTE ZIP MILSONCAR
-====================
-1. Extraia o conteúdo deste arquivo ZIP para uma pasta.
-2. Caso tenha salvo as imagens personalizadas das peças, coloque-as na mesma pasta com os nomes:
-   - image_55b17e.jpg (Kit Suspensão Pesada)
-   - image_561aba.jpg (Jogo 4 Bobinas de Ignição + Velas Irídio)
-3. Abra o arquivo "index.html" no seu navegador.

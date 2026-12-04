@@ -51,7 +51,7 @@
       </div>
 
       <div class="grid-cards">
-        <!-- Volkswagen Fusca 2.0 TSI -->
+        <!-- Volkswagen Fusca 2.0 TSI (Foto principal fusca-tsi.jpg + galeria/fallback com foto real) -->
         <article class="card">
           <div class="card-media">
             <span class="tag-pill orange">2.0 TSI 16V</span>
@@ -82,6 +82,37 @@
           </div>
         </article>
 
+        <!-- Volkswagen Fusca Clássico / TSI (Foto real + fallback fusca-classico-tsi.jpg) -->
+        <article class="card">
+          <div class="card-media">
+            <span class="tag-pill orange">CLÁSSICO / TSI</span>
+            <span class="tag-pill dark">2015</span>
+            <img
+              src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=900&q=80"
+              alt="Volkswagen Fusca Clássico / TSI"
+              class="card-img"
+              onerror="this.onerror=null; this.src='fusca-classico-tsi.jpg';"
+            />
+          </div>
+          <div class="card-body">
+            <h3>Volkswagen Fusca Clássico / TSI</h3>
+            <p class="specs" data-i18n="fusca_classic_specs">Estilo clássico icônico • Motorização TSI • Vistoria completa • NCM 8703.23.10</p>
+            <div class="price-row">
+              <div class="price-box light">
+                <small data-i18n="label_national">NACIONAL</small>
+                <strong>R$ 94.900</strong>
+              </div>
+              <div class="price-box dark">
+                <small data-i18n="label_export">EXPORTAÇÃO FOB</small>
+                <strong>US$ 14,200</strong>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="btn-primary" onclick="openVehicleModal('fusca_classic')" data-i18n="btn_buy">COMPRAR</button>
+            </div>
+          </div>
+        </article>
+
         <!-- Esportivo Turbo -->
         <article class="card">
           <div class="card-media">
@@ -91,6 +122,7 @@
               src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80"
               alt="Cupê Esportivo 2.0 Turbo"
               class="card-img"
+              onerror="this.onerror=null; this.src='esportivo-turbo.jpg';"
             />
           </div>
           <div class="card-body">
@@ -401,6 +433,12 @@
         br: "R$ 138.900",
         usd: "US$ 21,800"
       },
+      fusca_classic: {
+        title: "Volkswagen Fusca Clássico / TSI",
+        desc: "Modelo clássico com motorização TSI, revisão completa e documentação pronta para venda nacional ou exportação FOB.",
+        br: "R$ 94.900",
+        usd: "US$ 14,200"
+      },
       sport: {
         title: "Cupê Esportivo 2.0 Turbo Automático",
         desc: "258 cv, tração traseira, revisão completa em concessionária e documentação pronta para embarque internacional.",
@@ -436,6 +474,7 @@
         sec_cars_title: "Carros Brasileiros & Esportivos",
         sec_cars_sub: "Veículos periciados com valores para venda nacional e exportação FOB/CIF.",
         fusca_specs: "211 cv • Câmbio DSG 6 Marchas • 2 Portas • Periciado • NCM 8703.23.10",
+        fusca_classic_specs: "Estilo clássico icônico • Motorização TSI • Vistoria completa • NCM 8703.23.10",
         car2_title: "Cupê Esportivo 2.0 Turbo Automático",
         car2_specs: "258 cv • Tração Traseira • Pacote Exportação • NCM 8703.23.10",
         label_national: "NACIONAL",
@@ -495,6 +534,7 @@
         sec_cars_title: "Brazilian & Sports Cars",
         sec_cars_sub: "Inspected vehicles with domestic and FOB/CIF international export pricing.",
         fusca_specs: "211 hp • 6-Speed DSG • 2 Doors • Certified Inspection • HS Code 8703.23.10",
+        fusca_classic_specs: "Iconic classic styling • TSI engine • Full inspection • HS Code 8703.23.10",
         car2_title: "2.0 Turbo Automatic Sports Coupe",
         car2_specs: "258 hp • Rear-Wheel Drive • Export Ready • HS Code 8703.23.10",
         label_national: "DOMESTIC (BRL)",

@@ -40,7 +40,6 @@
       <p data-i18n="hero_desc">Compra nacional em Reais (BRL) ou exportação autorizada FOB/CIF (USD), atendimento em Português, Inglês e Língua Brasileira de Sinais (Libras).</p>
       <div class="hero-actions">
         <a href="#veiculos" class="btn-primary" data-i18n="hero_cta">VER CATÁLOGO COMPLETO</a>
-        <button type="button" class="btn-outline" onclick="speakInLibras('hero')" data-i18n="hero_libras">🤟 OUVIR / VER EM LIBRAS</button>
       </div>
     </section>
 
@@ -58,10 +57,10 @@
             <span class="tag-pill orange">2.0 TSI 16V</span>
             <span class="tag-pill dark">2016</span>
             <img
-              src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=900&q=80"
+              src="fusca-tsi.jpg"
               alt="Volkswagen Fusca 2.0 TSI 16V Gasolina 2P Automático"
               class="card-img"
-              onerror="this.onerror=null; this.src='fusca-tsi.jpg';"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=900&q=80';"
             />
           </div>
           <div class="card-body">
@@ -79,7 +78,6 @@
             </div>
             <div class="card-actions">
               <button type="button" class="btn-primary" onclick="openVehicleModal('fusca')" data-i18n="btn_buy">COMPRAR</button>
-              <button type="button" class="btn-sign" onclick="speakInLibras('fusca')">🤟 Libras</button>
             </div>
           </div>
         </article>
@@ -110,7 +108,6 @@
             </div>
             <div class="card-actions">
               <button type="button" class="btn-primary" onclick="openVehicleModal('sport')" data-i18n="btn_buy">COMPRAR</button>
-              <button type="button" class="btn-sign" onclick="speakInLibras('sport')">🤟 Libras</button>
             </div>
           </div>
         </article>
@@ -129,10 +126,10 @@
           <div class="card-media compact">
             <span class="tag-pill orange" data-i18n="tag_ignition">IGNIÇÃO</span>
             <img
-              src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80"
+              src="bobinas-velas-iridio.jpg"
               alt="Jogo 4 Bobinas de Ignição Individuais + Velas Irídio"
               class="card-img"
-              onerror="this.onerror=null; this.src='bobinas-velas-iridio.jpg';"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80';"
             />
           </div>
           <div class="card-body">
@@ -150,7 +147,6 @@
             </div>
             <div class="card-actions">
               <button type="button" class="btn-secondary" onclick="openVehicleModal('bobinas')" data-i18n="btn_quote">COMPRAR PEÇA</button>
-              <button type="button" class="btn-sign" onclick="speakInLibras('bobinas')">🤟 Libras</button>
             </div>
           </div>
         </article>
@@ -159,10 +155,10 @@
           <div class="card-media compact">
             <span class="tag-pill orange" data-i18n="tag_suspension">SUSPENSÃO</span>
             <img
-              src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=900&q=80"
+              src="kit-suspensao-pesada.jpg"
               alt="Kit Suspensão Pesada: 4 Amortecedores + Bandejas/Bieletas"
               class="card-img"
-              onerror="this.onerror=null; this.src='kit-suspensao-pesada.jpg';"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=900&q=80';"
             />
           </div>
           <div class="card-body">
@@ -180,7 +176,6 @@
             </div>
             <div class="card-actions">
               <button type="button" class="btn-secondary" onclick="openVehicleModal('suspensao')" data-i18n="btn_quote">COMPRAR PEÇA</button>
-              <button type="button" class="btn-sign" onclick="speakInLibras('suspensao')">🤟 Libras</button>
             </div>
           </div>
         </article>
@@ -197,7 +192,6 @@
           </div>
           <div class="banner-btns">
             <button type="button" class="btn-banner" onclick="togglePanel('dealersDetails', this)" data-i18n="btn_open_dealers">VER UNIDADES E ENDEREÇOS</button>
-            <button type="button" class="btn-sign light-sign" onclick="speakInLibras('concessionarias')">🤟 Libras</button>
           </div>
         </div>
 
@@ -231,7 +225,6 @@
           </div>
           <div class="banner-btns">
             <button type="button" class="btn-banner dark-btn" onclick="togglePanel('reviewsDetails', this)" data-i18n="btn_open_reviews">AVALIAR AGORA (0 A 5 ⭐)</button>
-            <button type="button" class="btn-sign" onclick="speakInLibras('avaliacoes')">🤟 Libras</button>
           </div>
         </div>
 
@@ -279,7 +272,6 @@
           </div>
           <div class="banner-btns">
             <button type="button" class="btn-banner" onclick="togglePanel('exportDetails', this)" data-i18n="btn_open_contract">ABRIR CONTRATO &amp; SIMULAR</button>
-            <button type="button" class="btn-sign light-sign" onclick="speakInLibras('exportacao')">🤟 Libras</button>
           </div>
         </div>
 
@@ -310,6 +302,31 @@
       </div>
     </section>
   </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <a href="#topo" class="brand">MILSON<span>CAR</span></a>
+        <p data-i18n="footer_about">Concessionária internacional de veículos periciados, autopeças de alta performance e exportação autorizada FOB/CIF.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_nav_title">Navegação</h4>
+        <ul>
+          <li><a href="#veiculos" data-i18n="nav_vehicles">VEÍCULOS</a></li>
+          <li><a href="#autopecas" data-i18n="nav_parts">AUTOPEÇAS</a></li>
+          <li><a href="#concessionarias" data-i18n="nav_dealers">CONCESSIONÁRIAS</a></li>
+          <li><a href="#avaliacoes" data-i18n="nav_reviews">AVALIAÇÕES</a></li>
+          <li><a href="#exportacao" data-i18n="nav_export">CONTRATO EXPORTAÇÃO</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_units_title">Unidades Globais</h4>
+        <p data-i18n="footer_units">Brasil (SP, PR, MG, DF, PE) • EUA (Miami, FL) • China (Xangai)</p>
+        <p class="footer-legal" data-i18n="footer_copy">© 2026 MILSONCAR — Todos os direitos reservados • Habilitação RADAR/Siscomex.</p>
+      </div>
+    </div>
+  </footer>
 
   <!-- MODAL DE COMPRA / DETALHES -->
   <div id="orderModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -352,7 +369,7 @@
         <div class="sign-word" id="signGloss">OLÁ • MILSONCAR</div>
       </div>
       <p class="libras-caption" id="librasCaption">
-        Clique em qualquer botão "Libras" na barra superior ou nos cartões para ver a sinalização e glosa em Libras.
+        Use o botão Libras no topo ou o ícone lateral do VLibras para acompanhar a sinalização em Língua Brasileira de Sinais.
       </p>
     </div>
 
@@ -364,7 +381,7 @@
     </div>
   </aside>
 
-  <!-- VLIBRAS OFICIAL -->
+  <!-- VLIBRAS OFICIAL (ÍCONE LATERAL) -->
   <div vw class="enabled">
     <div vw-access-button class="active"></div>
     <div vw-plugin-wrapper>
@@ -416,7 +433,6 @@
         hero_title: "MILSONCAR — Concessionária Internacional & Autopeças",
         hero_desc: "Compra nacional em Reais (BRL) ou exportação autorizada FOB/CIF (USD), atendimento em Português, Inglês e Língua Brasileira de Sinais (Libras).",
         hero_cta: "VER CATÁLOGO COMPLETO",
-        hero_libras: "🤟 OUVIR / VER EM LIBRAS",
         sec_cars_title: "Carros Brasileiros & Esportivos",
         sec_cars_sub: "Veículos periciados com valores para venda nacional e exportação FOB/CIF.",
         fusca_specs: "211 cv • Câmbio DSG 6 Marchas • 2 Portas • Periciado • NCM 8703.23.10",
@@ -458,7 +474,12 @@
         contract_sign_title: "Solicitar Minuta / Autorização de Exportação",
         btn_sign_contract: "GERAR PROTOCOLO DE EXPORTAÇÃO",
         modal_go_contract: "IR PARA CONTRATO DE EXPORTAÇÃO",
-        modal_close: "FECHAR"
+        modal_close: "FECHAR",
+        footer_about: "Concessionária internacional de veículos periciados, autopeças de alta performance e exportação autorizada FOB/CIF.",
+        footer_nav_title: "Navegação",
+        footer_units_title: "Unidades Globais",
+        footer_units: "Brasil (SP, PR, MG, DF, PE) • EUA (Miami, FL) • China (Xangai)",
+        footer_copy: "© 2026 MILSONCAR — Todos os direitos reservados • Habilitação RADAR/Siscomex."
       },
       en: {
         nav_vehicles: "VEHICLES",
@@ -471,7 +492,6 @@
         hero_title: "MILSONCAR — International Dealership & Auto Parts",
         hero_desc: "Domestic purchase in BRL or authorized FOB/CIF export in USD, available in Portuguese, English, and Brazilian Sign Language (Libras).",
         hero_cta: "VIEW FULL CATALOG",
-        hero_libras: "🤟 VIEW IN LIBRAS",
         sec_cars_title: "Brazilian & Sports Cars",
         sec_cars_sub: "Inspected vehicles with domestic and FOB/CIF international export pricing.",
         fusca_specs: "211 hp • 6-Speed DSG • 2 Doors • Certified Inspection • HS Code 8703.23.10",
@@ -513,7 +533,12 @@
         contract_sign_title: "Request Export Draft / Authorization",
         btn_sign_contract: "GENERATE EXPORT PROTOCOL",
         modal_go_contract: "GO TO EXPORT CONTRACT",
-        modal_close: "CLOSE"
+        modal_close: "CLOSE",
+        footer_about: "International dealership of inspected vehicles, high-performance auto parts, and authorized FOB/CIF export.",
+        footer_nav_title: "Navigation",
+        footer_units_title: "Global Locations",
+        footer_units: "Brazil (SP, PR, MG, DF, PE) • USA (Miami, FL) • China (Shanghai)",
+        footer_copy: "© 2026 MILSONCAR — All rights reserved • RADAR/Siscomex Certified."
       }
     };
 
@@ -532,34 +557,10 @@
           { hand: "💲", gloss: "PREÇO BRASIL E EXPORTAÇÃO", text: "Nacional R$ 138.900 ou Exportação FOB US$ 21.800." }
         ]
       },
-      sport: {
-        topic: "Cupê Esportivo 2.0 Turbo",
-        steps: [
-          { hand: "🏎️", gloss: "CARRO ESPORTIVO TURBO", text: "Cupê Esportivo 2.0 Turbo Automático: R$ 249.000 ou US$ 39.500 FOB." }
-        ]
-      },
-      bobinas: {
-        topic: "Bobinas + Velas Irídio",
-        steps: [
-          { hand: "⚡", gloss: "AUTOPEÇA • IGNIÇÃO", text: "Jogo 4 bobinas individuais + velas de irídio: R$ 1.490 ou US$ 245 FOB." }
-        ]
-      },
-      suspensao: {
-        topic: "Kit Suspensão Pesada",
-        steps: [
-          { hand: "🛠️", gloss: "AUTOPEÇA • SUSPENSÃO", text: "Kit 4 amortecedores reforçados + bandejas e bieletas: R$ 3.290 ou US$ 540 FOB." }
-        ]
-      },
       concessionarias: {
         topic: "Concessionárias Globais",
         steps: [
           { hand: "🏢", gloss: "LOJAS • BRASIL, EUA, CHINA", text: "São Paulo, Curitiba, Belo Horizonte, Brasília, Recife, Miami e Xangai." }
-        ]
-      },
-      avaliacoes: {
-        topic: "Avaliações 0 a 5 Estrelas",
-        steps: [
-          { hand: "⭐", gloss: "MÉDIA 4.9 DE 5 ESTRELAS", text: "Você pode avaliar de 0 a 5 estrelas diretamente no formulário da página." }
         ]
       },
       exportacao: {

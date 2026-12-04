@@ -550,6 +550,58 @@ body {
   color: #15803d !important;
 }
 
+/* Rodapé */
+.site-footer {
+  background: var(--graphite);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 40px 24px;
+  margin-top: 20px;
+}
+
+.footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1.2fr;
+  gap: 28px;
+}
+
+.footer-col h4 {
+  font-size: 0.92rem;
+  color: var(--white);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.footer-col p {
+  color: var(--silver);
+  font-size: 0.88rem;
+  margin-top: 8px;
+}
+
+.footer-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-col ul a {
+  color: var(--silver);
+  text-decoration: none;
+  font-size: 0.84rem;
+}
+
+.footer-col ul a:hover {
+  color: var(--racing-orange);
+}
+
+.footer-legal {
+  font-size: 0.8rem !important;
+  opacity: 0.85;
+}
+
 /* Modal */
 .modal-backdrop {
   position: fixed;
@@ -717,7 +769,8 @@ body {
 
 @media (max-width: 780px) {
   .reviews-layout,
-  .contract-box {
+  .contract-box,
+  .footer-inner {
     grid-template-columns: 1fr;
   }
 }

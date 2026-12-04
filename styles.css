@@ -757,3 +757,204 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Ajustes solicitados: cartões de veículos em 3 colunas e autopeças em 4. */
+.grid-cards {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.grid-cards.two-cols {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.card {
+  border-radius: 16px;
+  box-shadow: 0 8px 22px rgba(12, 14, 17, 0.08);
+}
+
+.card-media {
+  height: 176px;
+  background: #111827;
+}
+
+.card-media.compact {
+  height: 126px;
+}
+
+.card-img {
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 16px 20px 20px;
+  gap: 8px;
+}
+
+.card-body h3 {
+  font-size: 1rem;
+  line-height: 1.32;
+  min-height: 2.64em;
+}
+
+.card .specs {
+  display: none;
+}
+
+.price-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.price-box {
+  padding: 0;
+  border-radius: 0;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.price-box.light,
+.price-box.dark {
+  background: transparent;
+  color: #4b5563;
+}
+
+.price-box small {
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  opacity: 1;
+}
+
+.price-box.dark small,
+.price-box.dark strong {
+  color: #d85b32;
+}
+
+.price-box strong {
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.card-actions {
+  margin-top: auto;
+  padding-top: 3px;
+}
+
+.card .btn-primary,
+.card .btn-secondary {
+  min-height: 40px;
+  width: 100%;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  padding: 10px 14px;
+}
+
+.card .btn-primary {
+  background: #101114;
+  color: #fff;
+}
+
+.card .btn-primary:hover {
+  background: #2b2d31;
+}
+
+.card .btn-secondary {
+  background: var(--racing-orange);
+  color: #fff;
+}
+
+.card .btn-secondary:hover {
+  filter: brightness(1.08);
+}
+
+/* Botão de login no cabeçalho */
+.login-toggle {
+  border: 0;
+  border-radius: 10px;
+  padding: 7px 14px;
+  background: var(--racing-orange);
+  color: var(--white);
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.login-toggle:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+.login-card {
+  max-width: 440px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login-form label {
+  color: #374151;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.login-form input:focus {
+  outline: 2px solid rgba(240, 90, 40, 0.22);
+  border-color: var(--racing-orange);
+}
+
+.login-note {
+  color: #64748b;
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 1000px) {
+  .grid-cards.two-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 780px) {
+  .grid-cards,
+  .grid-cards.two-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .grid-cards,
+  .grid-cards.two-cols {
+    grid-template-columns: 1fr;
+  }
+
+  .card-media {
+    height: 190px;
+  }
+
+  .card-media.compact {
+    height: 170px;
+  }
+
+  .nav-controls {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

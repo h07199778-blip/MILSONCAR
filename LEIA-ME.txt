@@ -1,0 +1,18 @@
+MILSONCAR — arquivos atualizados
+
+1. Mantenha a pasta assets junto com index.html e styles.css.
+2. Abra index.html no navegador para visualizar o site.
+3. Para publicar, envie todos os arquivos mantendo a mesma estrutura de pastas.
+
+O que foi ajustado nesta versão:
+- Catálogo de veículos com 6 cartões em grade de 3 colunas no desktop.
+- Catálogo de autopeças com 8 cartões em grade de 4 colunas no desktop.
+- Imagens locais incluídas na pasta assets para os cartões dos catálogos.
+- Botão ENTRAR/SIGN IN no cabeçalho e janela de login.
+- O restante das seções e recursos existentes foi mantido.
+
+Observação sobre o login:
+A janela e o formulário são a interface visual. A autenticação real de usuários ainda precisa ser conectada a um backend ou serviço de login. Nenhuma senha é armazenada por esta página.
+
+Observação sobre imagens:
+As imagens dos cartões foram recortadas dos dois prints enviados. A foto do Fusca usa uma imagem externa e depende de conexão com a internet.

@@ -20,6 +20,7 @@
       </nav>
 
       <div class="nav-controls">
+        <button type="button" class="login-toggle" onclick="toggleLogin(true)" data-i18n="btn_login">ENTRAR</button>
         <div class="lang-switch" role="group" aria-label="Idioma / Language">
           <button type="button" class="lang-btn active" data-lang="pt" onclick="setLanguage('pt')">PT-BR</button>
           <button type="button" class="lang-btn" data-lang="en" onclick="setLanguage('en')">EN</button>
@@ -50,97 +51,80 @@
         <p data-i18n="sec_cars_sub">Veículos periciados com valores para venda nacional e exportação FOB/CIF.</p>
       </div>
 
-      <div class="grid-cards">
-        <!-- Volkswagen Fusca 2.0 TSI (Foto principal fusca-tsi.jpg + galeria/fallback com foto real) -->
+      <div class="grid-cards vehicle-grid">
         <article class="card">
           <div class="card-media">
-            <span class="tag-pill orange">2.0 TSI 16V</span>
-            <span class="tag-pill dark">2016</span>
-            <img
-              src="fusca-tsi.jpg"
-              alt="Volkswagen Fusca 2.0 TSI 16V Gasolina 2P Automático"
-              class="card-img"
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=900&q=80';"
-            />
-          </div>
-          <div class="card-body">
-            <h3>Volkswagen Fusca 2.0 TSI 16V GASOLINA 2P AUTOMÁTICO</h3>
-            <p class="specs" data-i18n="fusca_specs">211 cv • Câmbio DSG 6 Marchas • 2 Portas • Periciado • NCM 8703.23.10</p>
-            <div class="price-row">
-              <div class="price-box light">
-                <small data-i18n="label_national">NACIONAL</small>
-                <strong>R$ 138.900</strong>
-              </div>
-              <div class="price-box dark">
-                <small data-i18n="label_export">EXPORTAÇÃO FOB</small>
-                <strong>US$ 21,800</strong>
-              </div>
-            </div>
-            <div class="card-actions">
-              <button type="button" class="btn-primary" onclick="openVehicleModal('fusca')" data-i18n="btn_buy">COMPRAR</button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Volkswagen Fusca Clássico / TSI (Foto real + fallback fusca-classico-tsi.jpg) -->
-        <article class="card">
-          <div class="card-media">
-            <span class="tag-pill orange">CLÁSSICO / TSI</span>
-            <span class="tag-pill dark">2015</span>
-            <img
-              src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=900&q=80"
-              alt="Volkswagen Fusca Clássico / TSI"
-              class="card-img"
-              onerror="this.onerror=null; this.src='fusca-classico-tsi.jpg';"
-            />
+            <img src="https://midias.vrum.com.br/_midias/jpg/2024/01/19/800x600/1_dia_nacional_do_fusca-34422394.jpg"
+              alt="Volkswagen Fusca clássico" class="card-img" loading="lazy" decoding="async"
+              onerror="this.onerror=null; this.src='https://www.4troxoi.gr/files/images/articles/images/2019/12/VW%20Beetle_01.JPG';" />
           </div>
           <div class="card-body">
             <h3>Volkswagen Fusca Clássico / TSI</h3>
-            <p class="specs" data-i18n="fusca_classic_specs">Estilo clássico icônico • Motorização TSI • Vistoria completa • NCM 8703.23.10</p>
             <div class="price-row">
-              <div class="price-box light">
-                <small data-i18n="label_national">NACIONAL</small>
-                <strong>R$ 94.900</strong>
-              </div>
-              <div class="price-box dark">
-                <small data-i18n="label_export">EXPORTAÇÃO FOB</small>
-                <strong>US$ 14,200</strong>
-              </div>
+              <div class="price-box light"><small>Nacional:</small><strong>R$ 94.900</strong></div>
+              <div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 14,200</strong></div>
             </div>
-            <div class="card-actions">
-              <button type="button" class="btn-primary" onclick="openVehicleModal('fusca_classic')" data-i18n="btn_buy">COMPRAR</button>
-            </div>
+            <div class="card-actions"><button type="button" class="btn-primary" onclick="openVehicleModal('fusca_classic')" data-i18n="btn_buy">COMPRAR</button></div>
           </div>
         </article>
 
-        <!-- Esportivo Turbo -->
         <article class="card">
-          <div class="card-media">
-            <span class="tag-pill orange">TURBO SPORT</span>
-            <span class="tag-pill dark">2022</span>
-            <img
-              src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80"
-              alt="Cupê Esportivo 2.0 Turbo"
-              class="card-img"
-              onerror="this.onerror=null; this.src='esportivo-turbo.jpg';"
-            />
-          </div>
+          <div class="card-media"><img src="assets/vehicles/gol-gts.jpg" alt="Volkswagen Gol azul" class="card-img" loading="lazy" decoding="async" /></div>
           <div class="card-body">
-            <h3 data-i18n="car2_title">Cupê Esportivo 2.0 Turbo Automático</h3>
-            <p class="specs" data-i18n="car2_specs">258 cv • Tração Traseira • Pacote Exportação • NCM 8703.23.10</p>
+            <h3>Volkswagen Gol / Gol GTS</h3>
             <div class="price-row">
-              <div class="price-box light">
-                <small data-i18n="label_national">NACIONAL</small>
-                <strong>R$ 249.000</strong>
-              </div>
-              <div class="price-box dark">
-                <small data-i18n="label_export">EXPORTAÇÃO FOB</small>
-                <strong>US$ 39,500</strong>
-              </div>
+              <div class="price-box light"><small>Nacional:</small><strong>R$ 76.500</strong></div>
+              <div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 11,400</strong></div>
             </div>
-            <div class="card-actions">
-              <button type="button" class="btn-primary" onclick="openVehicleModal('sport')" data-i18n="btn_buy">COMPRAR</button>
+            <div class="card-actions"><button type="button" class="btn-primary" onclick="openVehicleModal('gol')" data-i18n="btn_buy">COMPRAR</button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media"><img src="assets/vehicles/onix-prisma.jpg" alt="Chevrolet Onix vermelho" class="card-img" loading="lazy" decoding="async" /></div>
+          <div class="card-body">
+            <h3>Chevrolet Onix / Prisma LTZ Turbo</h3>
+            <div class="price-row">
+              <div class="price-box light"><small>Nacional:</small><strong>R$ 108.900</strong></div>
+              <div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 15,900</strong></div>
             </div>
+            <div class="card-actions"><button type="button" class="btn-primary" onclick="openVehicleModal('onix')" data-i18n="btn_buy">COMPRAR</button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media"><img src="assets/vehicles/hb20.jpg" alt="Hyundai HB20 vermelho em uma rua arborizada" class="card-img" loading="lazy" decoding="async" /></div>
+          <div class="card-body">
+            <h3>Hyundai HB20 Platinum TGDI</h3>
+            <div class="price-row">
+              <div class="price-box light"><small>Nacional:</small><strong>R$ 114.900</strong></div>
+              <div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 16,800</strong></div>
+            </div>
+            <div class="card-actions"><button type="button" class="btn-primary" onclick="openVehicleModal('hb20')" data-i18n="btn_buy">COMPRAR</button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media"><img src="assets/vehicles/uno-palio.jpg" alt="Automóvel azul em vista lateral" class="card-img" loading="lazy" decoding="async" /></div>
+          <div class="card-body">
+            <h3>Fiat Uno Vivace / Novo Palio Attractive</h3>
+            <div class="price-row">
+              <div class="price-box light"><small>Nacional:</small><strong>R$ 58.900</strong></div>
+              <div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 8,900</strong></div>
+            </div>
+            <div class="card-actions"><button type="button" class="btn-primary" onclick="openVehicleModal('uno')" data-i18n="btn_buy">COMPRAR</button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media"><img src="assets/vehicles/hilux.jpg" alt="Toyota Hilux clara em uma estrada de terra" class="card-img" loading="lazy" decoding="async" /></div>
+          <div class="card-body">
+            <h3>Toyota Hilux GR-Sport 4x4 Diesel</h3>
+            <div class="price-row">
+              <div class="price-box light"><small>Nacional:</small><strong>R$ 372.000</strong></div>
+              <div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 49,200</strong></div>
+            </div>
+            <div class="card-actions"><button type="button" class="btn-primary" onclick="openVehicleModal('hilux')" data-i18n="btn_buy">COMPRAR</button></div>
           </div>
         </article>
       </div>
@@ -153,62 +137,76 @@
         <p data-i18n="sec_parts_sub">Peças de ignição, suspensão reforçada e manutenção com envio para Brasil, EUA e China.</p>
       </div>
 
-      <div class="grid-cards two-cols">
+      <div class="grid-cards two-cols parts-grid">
         <article class="card">
-          <div class="card-media compact">
-            <span class="tag-pill orange" data-i18n="tag_ignition">IGNIÇÃO</span>
-            <img
-              src="bobinas-velas-iridio.jpg"
-              alt="Jogo 4 Bobinas de Ignição Individuais + Velas Irídio"
-              class="card-img"
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=80';"
-            />
-          </div>
+          <div class="card-media compact"><img src="assets/parts/embreagem-volante.jpg" alt="Conjunto de componentes de embreagem e volante" class="card-img" loading="lazy" decoding="async" /></div>
           <div class="card-body">
-            <h3 data-i18n="part1_title">Jogo 4 Bobinas de Ignição Individuais + Velas Irídio</h3>
-            <p class="specs" data-i18n="part1_specs">Alta eficiência de centelha, eletrodo de irídio e rastreabilidade NCM 8511.30.20.</p>
-            <div class="price-row">
-              <div class="price-box light">
-                <small data-i18n="label_national">NACIONAL</small>
-                <strong>R$ 1.490</strong>
-              </div>
-              <div class="price-box dark">
-                <small data-i18n="label_export">EXPORTAÇÃO FOB</small>
-                <strong>US$ 245</strong>
-              </div>
-            </div>
-            <div class="card-actions">
-              <button type="button" class="btn-secondary" onclick="openVehicleModal('bobinas')" data-i18n="btn_quote">COMPRAR PEÇA</button>
-            </div>
+            <h3>Kit Embreagem Dupla + Volante Bimassa</h3>
+            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 7.850</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 1,120</strong></div></div>
+            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('embreagem')">COMPRAR PEÇA</button></div>
           </div>
         </article>
 
         <article class="card">
-          <div class="card-media compact">
-            <span class="tag-pill orange" data-i18n="tag_suspension">SUSPENSÃO</span>
-            <img
-              src="kit-suspensao-pesada.jpg"
-              alt="Kit Suspensão Pesada: 4 Amortecedores + Bandejas/Bieletas"
-              class="card-img"
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=900&q=80';"
-            />
-          </div>
+          <div class="card-media compact"><img src="assets/parts/bomba-alta-pressao.jpg" alt="Mecânico trabalhando em componente do sistema de combustível" class="card-img" loading="lazy" decoding="async" /></div>
           <div class="card-body">
-            <h3 data-i18n="part2_title">Kit Suspensão Pesada: 4 Amortecedores + Bandejas/Bieletas</h3>
-            <p class="specs" data-i18n="part2_specs">Conjunto reforçado dianteiro e traseiro para máxima estabilidade • NCM 8708.80.00.</p>
-            <div class="price-row">
-              <div class="price-box light">
-                <small data-i18n="label_national">NACIONAL</small>
-                <strong>R$ 3.290</strong>
-              </div>
-              <div class="price-box dark">
-                <small data-i18n="label_export">EXPORTAÇÃO FOB</small>
-                <strong>US$ 540</strong>
-              </div>
-            </div>
-            <div class="card-actions">
-              <button type="button" class="btn-secondary" onclick="openVehicleModal('suspensao')" data-i18n="btn_quote">COMPRAR PEÇA</button>
-            </div>
+            <h3>Bomba de Combustível Alta Pressão &amp; 4 Bicos GDI</h3>
+            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 5.490</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 790</strong></div></div>
+            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('bomba')">COMPRAR PEÇA</button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media compact"><img src="assets/parts/turbocompressor.jpg" alt="Componente de admissão e turbocompressor de motor" class="card-img" loading="lazy" decoding="async" /></div>
+          <div class="card-body">
+            <h3>Conjunto Turbocompressor Completo</h3>
+            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 9.200</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 1,340</strong></div></div>
+            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('turbo')">COMPRAR PEÇA</button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media compact"><img src="assets/parts/modulo-abs.jpg" alt="Mecânico inspecionando componente automotivo" class="card-img" loading="lazy" decoding="async" /></div>
+          <div class="card-body">
+            <h3>Módulo Hidráulico ABS / ESP</h3>
+            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 6.150</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 880</strong></div></div>
+            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('abs')">COMPRAR PEÇA</button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media compact"><img src="assets/parts/alternador-partida.jpg" alt="Conjunto de peças mecânicas para alternador e motor de partida" class="card-img" loading="lazy" decoding="async" /></div>
+          <div class="card-body">
+            <h3>Alternador Inteligente 180A &amp; Motor de Partida</h3>
+            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 4.390</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 620</strong></div></div>
+            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('alternador')">COMPRAR PEÇA</button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media compact"><img src="assets/parts/corrente-comando.jpg" alt="Motor automotivo com componentes internos expostos" class="card-img" loading="lazy" decoding="async" /></div>
+          <div class="card-body">
+            <h3>Kit Corrente de Comando &amp; Tensor</h3>
+            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 3.290</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 470</strong></div></div>
+            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('corrente')">COMPRAR PEÇA</button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media compact"><img src="assets/parts/bobinas-iridio.jpg" alt="Mecânico trabalhando no compartimento do motor" class="card-img" loading="lazy" decoding="async" /></div>
+          <div class="card-body">
+            <h3>Jogo 4 Bobinas de Ignição + Velas Irídio</h3>
+            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 1.890</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 265</strong></div></div>
+            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('bobinas')" data-i18n="btn_quote">COMPRAR PEÇA</button></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media compact"><img src="assets/parts/kit-suspensao.jpg" alt="Mecânico examinando conjunto de suspensão automotiva" class="card-img" loading="lazy" decoding="async" /></div>
+          <div class="card-body">
+            <h3>Kit Suspensão Pesada: 4 Amortecedores + Bandejas/Bieletas</h3>
+            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 5.890</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 790</strong></div></div>
+            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('suspensao')" data-i18n="btn_quote">COMPRAR PEÇA</button></div>
           </div>
         </article>
       </div>
@@ -385,6 +383,25 @@
     </div>
   </div>
 
+  <!-- MODAL DE LOGIN -->
+  <div id="loginModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="modal-card login-card">
+      <div class="modal-head">
+        <h3 id="loginTitle">Acesse sua conta</h3>
+        <button type="button" class="close-libras" onclick="toggleLogin(false)" aria-label="Fechar login">✕</button>
+      </div>
+      <p class="modal-desc">Entre para acompanhar suas solicitações e compras na MILSONCAR.</p>
+      <form class="login-form" onsubmit="submitLogin(event)">
+        <label for="loginEmail">E-mail</label>
+        <input type="email" id="loginEmail" name="email" autocomplete="email" placeholder="seuemail@exemplo.com" required />
+        <label for="loginPassword">Senha</label>
+        <input type="password" id="loginPassword" name="password" autocomplete="current-password" placeholder="Digite sua senha" required />
+        <button type="submit" class="btn-primary">ENTRAR</button>
+        <p id="loginFeedback" class="login-note" role="status">A autenticação da conta precisa ser conectada ao sistema da loja.</p>
+      </form>
+    </div>
+  </div>
+
   <!-- JANELA DE INTÉRPRETE EM LIBRAS -->
   <aside id="librasWidget" class="libras-widget" aria-label="Intérprete Virtual em Libras">
     <div class="libras-header">
@@ -439,6 +456,17 @@
         br: "R$ 94.900",
         usd: "US$ 14,200"
       },
+      gol: { title: "Volkswagen Gol / Gol GTS", desc: "Hatch Volkswagen para venda nacional ou exportação FOB.", br: "R$ 76.500", usd: "US$ 11,400" },
+      onix: { title: "Chevrolet Onix / Prisma LTZ Turbo", desc: "Modelo turbo para venda nacional ou exportação FOB.", br: "R$ 108.900", usd: "US$ 15,900" },
+      hb20: { title: "Hyundai HB20 Platinum TGDI", desc: "Modelo TGDI para venda nacional ou exportação FOB.", br: "R$ 114.900", usd: "US$ 16,800" },
+      uno: { title: "Fiat Uno Vivace / Novo Palio Attractive", desc: "Veículo compacto para venda nacional ou exportação FOB.", br: "R$ 58.900", usd: "US$ 8,900" },
+      hilux: { title: "Toyota Hilux GR-Sport 4x4 Diesel", desc: "Picape 4x4 a diesel para venda nacional ou exportação FOB.", br: "R$ 372.000", usd: "US$ 49,200" },
+      embreagem: { title: "Kit Embreagem Dupla + Volante Bimassa", desc: "Conjunto de embreagem e volante bimassa para manutenção do sistema de transmissão.", br: "R$ 7.850", usd: "US$ 1,120" },
+      bomba: { title: "Bomba de Combustível Alta Pressão & 4 Bicos GDI", desc: "Conjunto de alimentação de combustível de alta pressão com quatro bicos GDI.", br: "R$ 5.490", usd: "US$ 790" },
+      turbo: { title: "Conjunto Turbocompressor Completo", desc: "Conjunto de turbocompressor para aplicação automotiva.", br: "R$ 9.200", usd: "US$ 1,340" },
+      abs: { title: "Módulo Hidráulico ABS / ESP", desc: "Módulo hidráulico do sistema de freios ABS e controle de estabilidade ESP.", br: "R$ 6.150", usd: "US$ 880" },
+      alternador: { title: "Alternador Inteligente 180A & Motor de Partida", desc: "Componentes elétricos para geração e partida do motor.", br: "R$ 4.390", usd: "US$ 620" },
+      corrente: { title: "Kit Corrente de Comando & Tensor", desc: "Kit de sincronismo do motor com corrente de comando e tensor.", br: "R$ 3.290", usd: "US$ 470" },
       sport: {
         title: "Cupê Esportivo 2.0 Turbo Automático",
         desc: "258 cv, tração traseira, revisão completa em concessionária e documentação pronta para embarque internacional.",
@@ -448,14 +476,14 @@
       bobinas: {
         title: "Jogo 4 Bobinas de Ignição Individuais + Velas Irídio",
         desc: "Kit de ignição de alta performance com NCM 8511.30.20 e envio nacional ou internacional.",
-        br: "R$ 1.490",
-        usd: "US$ 245"
+        br: "R$ 1.890",
+        usd: "US$ 265"
       },
       suspensao: {
         title: "Kit Suspensão Pesada: 4 Amortecedores + Bandejas/Bieletas",
         desc: "Conjunto completo dianteiro e traseiro reforçado com NCM 8708.80.00.",
-        br: "R$ 3.290",
-        usd: "US$ 540"
+        br: "R$ 5.890",
+        usd: "US$ 790"
       }
     };
 
@@ -466,6 +494,7 @@
         nav_dealers: "CONCESSIONÁRIAS",
         nav_reviews: "AVALIAÇÕES",
         nav_export: "CONTRATO EXPORTAÇÃO",
+        btn_login: "ENTRAR",
         btn_libras: "Libras",
         hero_badge: "BRASIL • EUA • CHINA • RADAR/SISCOMEX • LIBRAS",
         hero_title: "MILSONCAR — Concessionária Internacional & Autopeças",
@@ -526,6 +555,7 @@
         nav_dealers: "DEALERSHIPS",
         nav_reviews: "REVIEWS",
         nav_export: "EXPORT CONTRACT",
+        btn_login: "SIGN IN",
         btn_libras: "Libras (Sign)",
         hero_badge: "BRAZIL • USA • CHINA • RADAR/SISCOMEX • LIBRAS",
         hero_title: "MILSONCAR — International Dealership & Auto Parts",
@@ -638,6 +668,21 @@
       }
     }
 
+    function toggleLogin(forceOpen) {
+      const modal = document.getElementById("loginModal");
+      const shouldOpen = typeof forceOpen === "boolean" ? forceOpen : !modal.classList.contains("open");
+      modal.classList.toggle("open", shouldOpen);
+      if (shouldOpen) {
+        window.setTimeout(() => document.getElementById("loginEmail").focus(), 40);
+      }
+    }
+
+    function submitLogin(event) {
+      event.preventDefault();
+      document.getElementById("loginFeedback").textContent =
+        "A tela de login está pronta. Para validar o acesso, é necessário conectar um serviço de autenticação ao site.";
+    }
+
     function openVehicleModal(key) {
       const item = catalogItems[key] || catalogItems.fusca;
       document.getElementById("modalTitle").textContent = item.title;
@@ -724,6 +769,13 @@
     document.addEventListener("DOMContentLoaded", () => {
       const savedLang = localStorage.getItem("milsoncar_lang") || "pt";
       setLanguage(savedLang);
+
+      document.getElementById("loginModal").addEventListener("click", (event) => {
+        if (event.target.id === "loginModal") toggleLogin(false);
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") toggleLogin(false);
+      });
     });
   </script>
 </body>

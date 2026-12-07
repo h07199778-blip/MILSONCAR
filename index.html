@@ -1,782 +1,175 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MILSONCAR | Concessionária Global, Autopeças &amp; Exportação</title>
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Milsoncar — veículos, autopeças e soluções para o mercado nacional e internacional.">
+<title>Milsoncar | Veículos & Autopeças</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="glass-nav">
-    <div class="nav-inner">
-      <a href="#topo" class="brand">MILSON<span>CAR</span></a>
-
-      <nav class="nav-links" aria-label="Navegação principal">
-        <a href="#veiculos" data-i18n="nav_vehicles">VEÍCULOS</a>
-        <a href="#autopecas" data-i18n="nav_parts">AUTOPEÇAS</a>
-        <a href="#concessionarias" data-i18n="nav_dealers">CONCESSIONÁRIAS</a>
-        <a href="#avaliacoes" data-i18n="nav_reviews">AVALIAÇÕES</a>
-        <a href="#exportacao" data-i18n="nav_export">CONTRATO EXPORTAÇÃO</a>
-      </nav>
-
-      <div class="nav-controls">
-        <button type="button" class="login-toggle" onclick="toggleLogin(true)" data-i18n="btn_login">ENTRAR</button>
-        <div class="lang-switch" role="group" aria-label="Idioma / Language">
-          <button type="button" class="lang-btn active" data-lang="pt" onclick="setLanguage('pt')">PT-BR</button>
-          <button type="button" class="lang-btn" data-lang="en" onclick="setLanguage('en')">EN</button>
-        </div>
-
-        <button type="button" class="libras-toggle" id="librasBtn" onclick="toggleLibras()" aria-expanded="false">
-          <span aria-hidden="true">🤟</span>
-          <span data-i18n="btn_libras">Libras</span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main id="topo" class="container">
-    <section class="hero-panel">
-      <span class="badge" data-i18n="hero_badge">BRASIL • EUA • CHINA • RADAR/SISCOMEX • LIBRAS</span>
-      <h1 data-i18n="hero_title">MILSONCAR — Concessionária Internacional &amp; Autopeças</h1>
-      <p data-i18n="hero_desc">Compra nacional em Reais (BRL) ou exportação autorizada FOB/CIF (USD), atendimento em Português, Inglês e Língua Brasileira de Sinais (Libras).</p>
-      <div class="hero-actions">
-        <a href="#veiculos" class="btn-primary" data-i18n="hero_cta">VER CATÁLOGO COMPLETO</a>
-      </div>
-    </section>
-
-    <!-- VEÍCULOS -->
-    <section id="veiculos" class="section-block">
-      <div class="section-header">
-        <h2 data-i18n="sec_cars_title">Carros Brasileiros &amp; Esportivos</h2>
-        <p data-i18n="sec_cars_sub">Veículos periciados com valores para venda nacional e exportação FOB/CIF.</p>
-      </div>
-
-      <div class="grid-cards vehicle-grid">
-        <article class="card">
-          <div class="card-media">
-            <img src="https://midias.vrum.com.br/_midias/jpg/2024/01/19/800x600/1_dia_nacional_do_fusca-34422394.jpg"
-              alt="Volkswagen Fusca clássico" class="card-img" loading="lazy" decoding="async"
-              onerror="this.onerror=null; this.src='https://www.4troxoi.gr/files/images/articles/images/2019/12/VW%20Beetle_01.JPG';" />
-          </div>
-          <div class="card-body">
-            <h3>Volkswagen Fusca Clássico / TSI</h3>
-            <div class="price-row">
-              <div class="price-box light"><small>Nacional:</small><strong>R$ 94.900</strong></div>
-              <div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 14,200</strong></div>
-            </div>
-            <div class="card-actions"><button type="button" class="btn-primary" onclick="openVehicleModal('fusca_classic')" data-i18n="btn_buy">COMPRAR</button></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-media"><img src="assets/vehicles/gol-gts.jpg" alt="Volkswagen Gol azul" class="card-img" loading="lazy" decoding="async" /></div>
-          <div class="card-body">
-            <h3>Volkswagen Gol / Gol GTS</h3>
-            <div class="price-row">
-              <div class="price-box light"><small>Nacional:</small><strong>R$ 76.500</strong></div>
-              <div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 11,400</strong></div>
-            </div>
-            <div class="card-actions"><button type="button" class="btn-primary" onclick="openVehicleModal('gol')" data-i18n="btn_buy">COMPRAR</button></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-media"><img src="assets/vehicles/onix-prisma.jpg" alt="Chevrolet Onix vermelho" class="card-img" loading="lazy" decoding="async" /></div>
-          <div class="card-body">
-            <h3>Chevrolet Onix / Prisma LTZ Turbo</h3>
-            <div class="price-row">
-              <div class="price-box light"><small>Nacional:</small><strong>R$ 108.900</strong></div>
-              <div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 15,900</strong></div>
-            </div>
-            <div class="card-actions"><button type="button" class="btn-primary" onclick="openVehicleModal('onix')" data-i18n="btn_buy">COMPRAR</button></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-media"><img src="assets/vehicles/hb20.jpg" alt="Hyundai HB20 vermelho em uma rua arborizada" class="card-img" loading="lazy" decoding="async" /></div>
-          <div class="card-body">
-            <h3>Hyundai HB20 Platinum TGDI</h3>
-            <div class="price-row">
-              <div class="price-box light"><small>Nacional:</small><strong>R$ 114.900</strong></div>
-              <div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 16,800</strong></div>
-            </div>
-            <div class="card-actions"><button type="button" class="btn-primary" onclick="openVehicleModal('hb20')" data-i18n="btn_buy">COMPRAR</button></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-media"><img src="assets/vehicles/uno-palio.jpg" alt="Automóvel azul em vista lateral" class="card-img" loading="lazy" decoding="async" /></div>
-          <div class="card-body">
-            <h3>Fiat Uno Vivace / Novo Palio Attractive</h3>
-            <div class="price-row">
-              <div class="price-box light"><small>Nacional:</small><strong>R$ 58.900</strong></div>
-              <div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 8,900</strong></div>
-            </div>
-            <div class="card-actions"><button type="button" class="btn-primary" onclick="openVehicleModal('uno')" data-i18n="btn_buy">COMPRAR</button></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-media"><img src="assets/vehicles/hilux.jpg" alt="Toyota Hilux clara em uma estrada de terra" class="card-img" loading="lazy" decoding="async" /></div>
-          <div class="card-body">
-            <h3>Toyota Hilux GR-Sport 4x4 Diesel</h3>
-            <div class="price-row">
-              <div class="price-box light"><small>Nacional:</small><strong>R$ 372.000</strong></div>
-              <div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 49,200</strong></div>
-            </div>
-            <div class="card-actions"><button type="button" class="btn-primary" onclick="openVehicleModal('hilux')" data-i18n="btn_buy">COMPRAR</button></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- AUTOPEÇAS -->
-    <section id="autopecas" class="section-block">
-      <div class="section-header">
-        <h2 data-i18n="sec_parts_title">Autopeças &amp; Conjuntos Mecânicos</h2>
-        <p data-i18n="sec_parts_sub">Peças de ignição, suspensão reforçada e manutenção com envio para Brasil, EUA e China.</p>
-      </div>
-
-      <div class="grid-cards two-cols parts-grid">
-        <article class="card">
-          <div class="card-media compact"><img src="assets/parts/embreagem-volante.jpg" alt="Conjunto de componentes de embreagem e volante" class="card-img" loading="lazy" decoding="async" /></div>
-          <div class="card-body">
-            <h3>Kit Embreagem Dupla + Volante Bimassa</h3>
-            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 7.850</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 1,120</strong></div></div>
-            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('embreagem')">COMPRAR PEÇA</button></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-media compact"><img src="assets/parts/bomba-alta-pressao.jpg" alt="Mecânico trabalhando em componente do sistema de combustível" class="card-img" loading="lazy" decoding="async" /></div>
-          <div class="card-body">
-            <h3>Bomba de Combustível Alta Pressão &amp; 4 Bicos GDI</h3>
-            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 5.490</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 790</strong></div></div>
-            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('bomba')">COMPRAR PEÇA</button></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-media compact"><img src="assets/parts/turbocompressor.jpg" alt="Componente de admissão e turbocompressor de motor" class="card-img" loading="lazy" decoding="async" /></div>
-          <div class="card-body">
-            <h3>Conjunto Turbocompressor Completo</h3>
-            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 9.200</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 1,340</strong></div></div>
-            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('turbo')">COMPRAR PEÇA</button></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-media compact"><img src="assets/parts/modulo-abs.jpg" alt="Mecânico inspecionando componente automotivo" class="card-img" loading="lazy" decoding="async" /></div>
-          <div class="card-body">
-            <h3>Módulo Hidráulico ABS / ESP</h3>
-            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 6.150</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 880</strong></div></div>
-            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('abs')">COMPRAR PEÇA</button></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-media compact"><img src="assets/parts/alternador-partida.jpg" alt="Conjunto de peças mecânicas para alternador e motor de partida" class="card-img" loading="lazy" decoding="async" /></div>
-          <div class="card-body">
-            <h3>Alternador Inteligente 180A &amp; Motor de Partida</h3>
-            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 4.390</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 620</strong></div></div>
-            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('alternador')">COMPRAR PEÇA</button></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-media compact"><img src="assets/parts/corrente-comando.jpg" alt="Motor automotivo com componentes internos expostos" class="card-img" loading="lazy" decoding="async" /></div>
-          <div class="card-body">
-            <h3>Kit Corrente de Comando &amp; Tensor</h3>
-            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 3.290</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 470</strong></div></div>
-            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('corrente')">COMPRAR PEÇA</button></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-media compact"><img src="assets/parts/bobinas-iridio.jpg" alt="Mecânico trabalhando no compartimento do motor" class="card-img" loading="lazy" decoding="async" /></div>
-          <div class="card-body">
-            <h3>Jogo 4 Bobinas de Ignição + Velas Irídio</h3>
-            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 1.890</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 265</strong></div></div>
-            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('bobinas')" data-i18n="btn_quote">COMPRAR PEÇA</button></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-media compact"><img src="assets/parts/kit-suspensao.jpg" alt="Mecânico examinando conjunto de suspensão automotiva" class="card-img" loading="lazy" decoding="async" /></div>
-          <div class="card-body">
-            <h3>Kit Suspensão Pesada: 4 Amortecedores + Bandejas/Bieletas</h3>
-            <div class="price-row"><div class="price-box light"><small>Nacional:</small><strong>R$ 5.890</strong></div><div class="price-box dark"><small>Exportação FOB:</small><strong>US$ 790</strong></div></div>
-            <div class="card-actions"><button type="button" class="btn-secondary" onclick="openVehicleModal('suspensao')" data-i18n="btn_quote">COMPRAR PEÇA</button></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- CONCESSIONÁRIAS (EXPANDÍVEL / INTERATIVA) -->
-    <section id="concessionarias" class="info-stack">
-      <div class="info-banner dark-banner">
-        <div class="banner-top">
-          <div>
-            <h3 data-i18n="dealers_title">Temos Concessionárias também na China e nos EUA</h3>
-            <p data-i18n="dealers_desc">Brasil: São Paulo, Curitiba, Belo Horizonte, Brasília e Recife • Internacional: Miami (EUA) e Xangai (China).</p>
-          </div>
-          <div class="banner-btns">
-            <button type="button" class="btn-banner" onclick="togglePanel('dealersDetails', this)" data-i18n="btn_open_dealers">VER UNIDADES E ENDEREÇOS</button>
-          </div>
-        </div>
-
-        <div id="dealersDetails" class="expand-panel open">
-          <div class="dealers-grid">
-            <div class="dealer-card">
-              <span class="country-tag">🇧🇷 BRASIL</span>
-              <h4>São Paulo • Curitiba • Belo Horizonte • Brasília • Recife</h4>
-              <p data-i18n="dealer_br_info">Showrooms completos, oficina especializada e pátio de despacho aduaneiro.</p>
-            </div>
-            <div class="dealer-card">
-              <span class="country-tag">🇺🇸 ESTADOS UNIDOS</span>
-              <h4>Miami, FL — MILSONCAR USA</h4>
-              <p data-i18n="dealer_us_info">Importação direta FOB/CIF, desembaraço portuário e entrega em todo o território americano.</p>
-            </div>
-            <div class="dealer-card">
-              <span class="country-tag">🇨🇳 CHINA</span>
-              <h4>Xangai — MILSONCAR ASIA</h4>
-              <p data-i18n="dealer_cn_info">Centro logístico de autopeças e veículos especiais com inspeção pré-embarque.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- AVALIAÇÕES (0 A 5 ESTRELAS INTERATIVA) -->
-      <div id="avaliacoes" class="info-banner light-banner">
-        <div class="banner-top">
-          <div>
-            <h3 data-i18n="reviews_title">Avaliações (0 a 5 Estrelas)</h3>
-            <p data-i18n="reviews_desc">Média atual: 4.9 / 5.0 estrelas — Clientes no Brasil, EUA e China.</p>
-          </div>
-          <div class="banner-btns">
-            <button type="button" class="btn-banner dark-btn" onclick="togglePanel('reviewsDetails', this)" data-i18n="btn_open_reviews">AVALIAR AGORA (0 A 5 ⭐)</button>
-          </div>
-        </div>
-
-        <div id="reviewsDetails" class="expand-panel open">
-          <div class="reviews-layout">
-            <div class="review-list" id="reviewList">
-              <div class="review-item">
-                <strong>Carlos M. — São Paulo, BR ★★★★★ (5.0)</strong>
-                <p data-i18n="rev1_text">Comprei o Fusca 2.0 TSI com laudo completo e entrega rápida. Atendimento impecável.</p>
-              </div>
-              <div class="review-item">
-                <strong>Michael R. — Miami, USA ★★★★★ (5.0)</strong>
-                <p data-i18n="rev2_text">Exportação FOB chegou no prazo combinado em Miami com toda documentação aduaneira pronta.</p>
-              </div>
-              <div class="review-item">
-                <strong>Wei L. — Xangai, CN ★★★★★ (4.8)</strong>
-                <p data-i18n="rev3_text">Kits de suspensão pesada e bobinas com excelente qualidade para nossa frota.</p>
-              </div>
-            </div>
-
-            <form class="review-form" onsubmit="submitReview(event)">
-              <h4 data-i18n="form_rev_title">Deixe sua avaliação (0 a 5 estrelas)</h4>
-              <input type="text" id="revName" placeholder="Seu nome e cidade (ex: João - SP)" required />
-              <select id="revStars" aria-label="Nota de 0 a 5 estrelas">
-                <option value="5">★★★★★ — 5 Estrelas (Excelente)</option>
-                <option value="4">★★★★☆ — 4 Estrelas (Muito Bom)</option>
-                <option value="3">★★★☆☆ — 3 Estrelas (Bom)</option>
-                <option value="2">★★☆☆☆ — 2 Estrelas (Regular)</option>
-                <option value="1">★☆☆☆☆ — 1 Estrela (Ruim)</option>
-                <option value="0">☆☆☆☆☆ — 0 Estrelas</option>
-              </select>
-              <textarea id="revComment" rows="2" placeholder="Escreva seu comentário sobre o veículo ou atendimento..." required></textarea>
-              <button type="submit" class="btn-primary" data-i18n="btn_send_rev">PUBLICAR AVALIAÇÃO</button>
-            </form>
-          </div>
-        </div>
-      </div>
-
-      <!-- CONTRATO AUTORIZADO DE EXPORTAÇÃO (INTERATIVO) -->
-      <div id="exportacao" class="info-banner dark-banner">
-        <div class="banner-top">
-          <div>
-            <h3 data-i18n="export_title">Contrato Autorizado de Exportação</h3>
-            <p data-i18n="export_desc">MILSONCAR habilitada no RADAR/Siscomex para exportação de veículos e autopeças (INCOTERMS FOB/CIF).</p>
-          </div>
-          <div class="banner-btns">
-            <button type="button" class="btn-banner" onclick="togglePanel('exportDetails', this)" data-i18n="btn_open_contract">ABRIR CONTRATO &amp; SIMULAR</button>
-          </div>
-        </div>
-
-        <div id="exportDetails" class="expand-panel open">
-          <div class="contract-box">
-            <div class="contract-terms">
-              <h4 data-i18n="contract_heading">Cláusulas Oficiais de Exportação Internacional — MILSONCAR</h4>
-              <ul>
-                <li data-i18n="contract_li1"><strong>Habilitação Aduaneira:</strong> Registro ativo no RADAR/Siscomex com emissão de DU-E, Invoice Comercial, Packing List e Certificado de Origem.</li>
-                <li data-i18n="contract_li2"><strong>Modalidades INCOTERMS:</strong> Operação FOB (Porto de Santos/Paranaguá) ou CIF (entrega segurada até Miami, Xangai ou porto de destino).</li>
-                <li data-i18n="contract_li3"><strong>Garantia &amp; Inspeção:</strong> Laudo cautelar pré-embarque, número de chassi (VIN) conferido e rastreamento marítimo em tempo real.</li>
-              </ul>
-            </div>
-
-            <form class="contract-form" onsubmit="signExportContract(event)">
-              <h4 data-i18n="contract_sign_title">Solicitar Minuta / Autorização de Exportação</h4>
-              <input type="text" id="expClient" placeholder="Nome / Empresa Importadora" required />
-              <select id="expDestination">
-                <option value="Miami (EUA) - FOB">Destino: Miami (EUA) — FOB</option>
-                <option value="Xangai (China) - CIF">Destino: Xangai (China) — CIF</option>
-                <option value="Retirada Nacional Brasil">Retirada Nacional — Brasil (BRL)</option>
-              </select>
-              <button type="submit" class="btn-primary" data-i18n="btn_sign_contract">GERAR PROTOCOLO DE EXPORTAÇÃO</button>
-              <p id="contractFeedback" class="feedback-msg" role="status"></p>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- RODAPÉ -->
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-col">
-        <a href="#topo" class="brand">MILSON<span>CAR</span></a>
-        <p data-i18n="footer_about">Concessionária internacional de veículos periciados, autopeças de alta performance e exportação autorizada FOB/CIF.</p>
-      </div>
-      <div class="footer-col">
-        <h4 data-i18n="footer_nav_title">Navegação</h4>
-        <ul>
-          <li><a href="#veiculos" data-i18n="nav_vehicles">VEÍCULOS</a></li>
-          <li><a href="#autopecas" data-i18n="nav_parts">AUTOPEÇAS</a></li>
-          <li><a href="#concessionarias" data-i18n="nav_dealers">CONCESSIONÁRIAS</a></li>
-          <li><a href="#avaliacoes" data-i18n="nav_reviews">AVALIAÇÕES</a></li>
-          <li><a href="#exportacao" data-i18n="nav_export">CONTRATO EXPORTAÇÃO</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4 data-i18n="footer_units_title">Unidades Globais</h4>
-        <p data-i18n="footer_units">Brasil (SP, PR, MG, DF, PE) • EUA (Miami, FL) • China (Xangai)</p>
-        <p class="footer-legal" data-i18n="footer_copy">© 2026 MILSONCAR — Todos os direitos reservados • Habilitação RADAR/Siscomex.</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- MODAL DE COMPRA / DETALHES -->
-  <div id="orderModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-card">
-      <div class="modal-head">
-        <h3 id="modalTitle">Detalhes do Pedido</h3>
-        <button type="button" class="close-libras" onclick="closeVehicleModal()" aria-label="Fechar">✕</button>
-      </div>
-      <p id="modalDesc" class="modal-desc"></p>
-      <div class="modal-prices">
-        <div>
-          <small>BRASIL</small>
-          <strong id="modalBrPrice">R$ 138.900</strong>
-        </div>
-        <div>
-          <small>EXPORTAÇÃO FOB</small>
-          <strong id="modalUsdPrice">US$ 21,800</strong>
-        </div>
-      </div>
-      <div class="modal-actions">
-        <a href="#exportacao" class="btn-primary" onclick="closeVehicleModal()" data-i18n="modal_go_contract">IR PARA CONTRATO DE EXPORTAÇÃO</a>
-        <button type="button" class="btn-secondary" onclick="closeVehicleModal()" data-i18n="modal_close">FECHAR</button>
-      </div>
-    </div>
+<header>
+ <nav class="nav">
+  <a class="brand" href="#inicio">MILSON<span>CAR</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+  <div class="navlinks" id="navlinks">
+   <a href="#inicio">Início</a><a href="#veiculos">Veículos</a><a href="#pecas">Autopeças</a><a href="#empresa">A empresa</a><a href="#exportacao">Exportação</a><a href="#avaliacoes">Avaliações</a>
   </div>
+  <div class="nav-tools"><div class="language-switch" role="group" aria-label="Language"><button type="button" class="lang-btn active" data-lang="pt">PT</button><button type="button" class="lang-btn" data-lang="en">EN</button></div><a class="btn" href="#contato">Fale com a equipe</a></div>
+ </nav>
+</header>
 
-  <!-- MODAL DE LOGIN -->
-  <div id="loginModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
-    <div class="modal-card login-card">
-      <div class="modal-head">
-        <h3 id="loginTitle">Acesse sua conta</h3>
-        <button type="button" class="close-libras" onclick="toggleLogin(false)" aria-label="Fechar login">✕</button>
-      </div>
-      <p class="modal-desc">Entre para acompanhar suas solicitações e compras na MILSONCAR.</p>
-      <form class="login-form" onsubmit="submitLogin(event)">
-        <label for="loginEmail">E-mail</label>
-        <input type="email" id="loginEmail" name="email" autocomplete="email" placeholder="seuemail@exemplo.com" required />
-        <label for="loginPassword">Senha</label>
-        <input type="password" id="loginPassword" name="password" autocomplete="current-password" placeholder="Digite sua senha" required />
-        <button type="submit" class="btn-primary">ENTRAR</button>
-        <p id="loginFeedback" class="login-note" role="status">A autenticação da conta precisa ser conectada ao sistema da loja.</p>
-      </form>
-    </div>
+<main>
+<section class="hero" id="inicio">
+ <div class="hero-inner">
+  <div class="eyebrow">Mobilidade • confiança • conexão global</div>
+  <h1>Seu próximo destino começa aqui.</h1>
+  <p>Veículos selecionados e autopeças para quem exige qualidade. Conectamos oportunidades no mercado brasileiro a soluções para clientes internacionais.</p>
+  <div class="hero-actions"><a class="btn" href="#veiculos">Explorar veículos</a><a class="btn outline" href="#exportacao">Solicitar cotação internacional</a></div>
+  <div class="stats"><div class="stat"><strong>Veículos</strong><span>Novos e seminovos</span></div><div class="stat"><strong>Autopeças</strong><span>Marcas e referências</span></div><div class="stat"><strong>Brasil + Mundo</strong><span>Atendimento sob consulta</span></div></div>
+ </div>
+</section>
+
+<section id="veiculos">
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow">Seleção Milsoncar</div><h2>Encontre seu próximo carro</h2></div><p>Consulte disponibilidade, versão, documentação e condições comerciais. Valores nacionais são referências públicas e podem variar conforme ano, estado e condição.</p></div>
+  <div class="filters"><input id="catalogSearch" aria-label="Buscar veículos" placeholder="Buscar modelo ou versão..." style="min-width:min(100%,280px);padding:10px 15px;border:1px solid #cbd1d7;border-radius:999px;background:white">
+   <button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="picape">Picapes</button><button class="filter" data-filter="hatch">Hatches</button><button class="filter" data-filter="suv">SUVs</button><button class="filter" data-filter="hibrido">Híbridos</button>
   </div>
-
-  <!-- JANELA DE INTÉRPRETE EM LIBRAS -->
-  <aside id="librasWidget" class="libras-widget" aria-label="Intérprete Virtual em Libras">
-    <div class="libras-header">
-      <div>
-        <strong>🤟 Intérprete Libras</strong>
-        <small id="librasTopic">Língua Brasileira de Sinais</small>
-      </div>
-      <button type="button" class="close-libras" onclick="toggleLibras()" aria-label="Fechar Libras">✕</button>
-    </div>
-
-    <div class="libras-stage">
-      <div class="avatar-box">
-        <div class="sign-hand-badge" id="signGesture">🤟</div>
-        <div class="sign-word" id="signGloss">OLÁ • MILSONCAR</div>
-      </div>
-      <p class="libras-caption" id="librasCaption">
-        Use o botão Libras no topo ou o ícone lateral do VLibras para acompanhar a sinalização em Língua Brasileira de Sinais.
-      </p>
-    </div>
-
-    <div class="libras-topics">
-      <button type="button" onclick="speakInLibras('hero')">Início</button>
-      <button type="button" onclick="speakInLibras('fusca')">Fusca TSI</button>
-      <button type="button" onclick="speakInLibras('concessionarias')">Lojas</button>
-      <button type="button" onclick="speakInLibras('exportacao')">Exportar</button>
-    </div>
-  </aside>
-
-  <!-- VLIBRAS OFICIAL (ÍCONE LATERAL) -->
-  <div vw class="enabled">
-    <div vw-access-button class="active"></div>
-    <div vw-plugin-wrapper>
-      <div class="vw-plugin-top-wrapper"></div>
-    </div>
+  <div class="grid" id="carGrid">
+   <article class="product-card" data-category="picape"><img loading="eager" fetchpriority="high" decoding="async" src="https://www.autocerto.com/fotos/3547/4257397/1_123639.jpg" alt="Fotografia de uma Fiat Strada 2024"><div class="product-info"><span class="tag">PICAPE • FLEX</span><h3>Fiat Strada Volcano 1.3 CD CVT</h3><div class="meta">Motor 1.3 Flex • cabine dupla<br>NCM 8704.31.90 • SH 8704.31<br>FIPE de referência: 001549-0 (2026)</div><div class="price">R$ 123.782*</div><div class="usd">Exportação: cotação individual em USD</div><div class="product-actions"><button class="btn" onclick="interest('Fiat Strada Volcano 1.3')">Tenho interesse</button><button class="btn dark" onclick="showDetails('Strada: valor de referência FIPE para Volcano 1.3 CD CVT 2026. O código FIPE varia por ano e transmissão; confirmar versão, peso bruto total e enquadramento fiscal antes da operação.')">Detalhes</button></div></div></article>
+   <article class="product-card" data-category="hatch"><img loading="lazy" decoding="async" src="https://www.autocerto.com/fotos/914/3132426/1_093037.jpg" alt="Fotografia de um Hyundai HB20"><div class="product-info"><span class="tag">HATCH • FLEX</span><h3>Hyundai HB20 Comfort 1.0</h3><div class="meta">Motor 1.0 Flex • até 1.000 cm³<br>NCM 8703.21.00 • SH 8703.21<br>FIPE informado: 015214-5</div><div class="price">R$ 96.510*</div><div class="usd">Exportação: cotação individual em USD</div><div class="product-actions"><button class="btn" onclick="interest('Hyundai HB20 Comfort 1.0')">Tenho interesse</button><button class="btn dark" onclick="showDetails('HB20: referência de preço público para Comfort Plus 1.0 manual ano-modelo 2025; confirme a versão exata antes de anunciar.')">Detalhes</button></div></div></article>
+   <article class="product-card" data-category="hatch"><img loading="lazy" decoding="async" src="https://dhzc82x38ceu.cloudfront.net/Prod/Stock_Item__c/a1pP2000003N25pIAC/Image/1776241131402_0.jpeg" alt="Fotografia de um Volkswagen Polo VI 2023"><div class="product-info"><span class="tag">HATCH • TURBO</span><h3>Volkswagen Polo Comfortline 1.0 TSI</h3><div class="meta">Motor 999 cm³ turbo<br>NCM 8703.21.00 • SH 8703.21<br>FIPE: 005535-2</div><div class="price">R$ 95.740*</div><div class="usd">Exportação: cotação individual em USD</div><div class="product-actions"><button class="btn" onclick="interest('Volkswagen Polo Comfortline 1.0 TSI')">Tenho interesse</button><button class="btn dark" onclick="showDetails('Polo: valor de referência FIPE encontrado para ano-modelo 2025; consultar preço e disponibilidade atualizados.')">Detalhes</button></div></div></article>
+   <article class="product-card" data-category="suv"><img loading="lazy" decoding="async" src="https://www.autocerto.com/fotos/1644/5076407/1_073254.jpg" alt="Fotografia de um Jeep Compass"><div class="product-info"><span class="tag">SUV • TURBO FLEX</span><h3>Jeep Compass Longitude T270 1.3</h3><div class="meta">Motor 1.3 Turbo Flex<br>NCM 8703.22.10 • SH 8703.22<br>FIPE Longitude: 017071-2 (o código 017072-0 informado corresponde a outra versão)</div><div class="price">R$ 138.930*</div><div class="usd">Exportação: cotação individual em USD</div><div class="product-actions"><button class="btn" onclick="interest('Jeep Compass Longitude T270 1.3')">Tenho interesse</button><button class="btn dark" onclick="showDetails('Compass Longitude 2025: código FIPE de referência 017071-2. O código 017072-0 corresponde à versão Sport T270; validar ano e versão antes de publicar proposta.')">Detalhes</button></div></div></article>
+   <article class="product-card" data-category="hibrido"><img loading="lazy" decoding="async" src="https://images.turo.com/media/vehicle/images/udMoczS5RP-9gN2ylbBaog.1200x630.jpg" alt="Fotografia de um Toyota Corolla Hybrid 2025"><div class="product-info"><span class="tag">HÍBRIDO • FLEX</span><h3>Toyota Corolla Altis Hybrid 1.8</h3><div class="meta">Motor híbrido 1.8 Flex<br>NCM 8703.40.00 • SH 8703.40<br>FIPE informado: 002182-2</div><div class="price">R$ 199.990*</div><div class="usd">Exportação: cotação individual em USD</div><div class="product-actions"><button class="btn" onclick="interest('Toyota Corolla Altis Hybrid 1.8')">Tenho interesse</button><button class="btn dark" onclick="showDetails('Corolla Altis Hybrid: preço público de referência divulgado pela Toyota em dezembro/2025; confirme versão, ano e disponibilidade.')">Detalhes</button></div></div></article>
+   <article class="product-card" data-category="hatch"><img loading="lazy" decoding="async" src="https://images.usadosbr.com/manipulatedImages/media/gallery/59/72/5d/fiat-argo-1-0-504-2023-sao-paulo-sp-9a0f5169-qv-image-760x570-crop.webp" alt="Fotografia de um Fiat Argo"><div class="product-info"><span class="tag">HATCH • FLEX</span><h3>Compactos sob encomenda</h3><div class="meta">Polo • Argo • Onix • HB20 • Mobi • Kwid<br>NCM conforme motorização e categoria<br>Consulte versões disponíveis</div><div class="price">Sob consulta</div><div class="usd">Brasil e mercados internacionais</div><div class="product-actions"><button class="btn" onclick="interest('Catálogo de hatches compactos')">Consultar modelos</button><button class="btn dark" onclick="showDetails('Informe modelo, ano, motorização e país de destino para receber uma cotação adequada.')">Detalhes</button></div></div></article>
   </div>
-  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
-  <script>
-    if (window.VLibras) {
-      new window.VLibras.Widget('https://vlibras.gov.br/app');
-    }
+  <p class="meta" style="margin-top:18px">*Preços de referência consultados em fontes públicas em dezembro/2026 ou em tabela pública indicada; não representam estoque confirmado nem proposta vinculante. O código FIPE e o NCM devem ser validados para a versão exata. Valores internacionais são fornecidos mediante cotação formal, considerando Incoterm, frete, seguro, tributos e homologação do país de destino.</p>
+ </div>
+</section>
 
-    const catalogItems = {
-      fusca: {
-        title: "Volkswagen Fusca 2.0 TSI 16V GASOLINA 2P AUTOMÁTICO",
-        desc: "Motor 2.0 TSI 211 cv, câmbio automático DSG de 6 marchas, laudo cautelar aprovado e habilitação completa para exportação FOB/CIF.",
-        br: "R$ 138.900",
-        usd: "US$ 21,800"
-      },
-      fusca_classic: {
-        title: "Volkswagen Fusca Clássico / TSI",
-        desc: "Modelo clássico com motorização TSI, revisão completa e documentação pronta para venda nacional ou exportação FOB.",
-        br: "R$ 94.900",
-        usd: "US$ 14,200"
-      },
-      gol: { title: "Volkswagen Gol / Gol GTS", desc: "Hatch Volkswagen para venda nacional ou exportação FOB.", br: "R$ 76.500", usd: "US$ 11,400" },
-      onix: { title: "Chevrolet Onix / Prisma LTZ Turbo", desc: "Modelo turbo para venda nacional ou exportação FOB.", br: "R$ 108.900", usd: "US$ 15,900" },
-      hb20: { title: "Hyundai HB20 Platinum TGDI", desc: "Modelo TGDI para venda nacional ou exportação FOB.", br: "R$ 114.900", usd: "US$ 16,800" },
-      uno: { title: "Fiat Uno Vivace / Novo Palio Attractive", desc: "Veículo compacto para venda nacional ou exportação FOB.", br: "R$ 58.900", usd: "US$ 8,900" },
-      hilux: { title: "Toyota Hilux GR-Sport 4x4 Diesel", desc: "Picape 4x4 a diesel para venda nacional ou exportação FOB.", br: "R$ 372.000", usd: "US$ 49,200" },
-      embreagem: { title: "Kit Embreagem Dupla + Volante Bimassa", desc: "Conjunto de embreagem e volante bimassa para manutenção do sistema de transmissão.", br: "R$ 7.850", usd: "US$ 1,120" },
-      bomba: { title: "Bomba de Combustível Alta Pressão & 4 Bicos GDI", desc: "Conjunto de alimentação de combustível de alta pressão com quatro bicos GDI.", br: "R$ 5.490", usd: "US$ 790" },
-      turbo: { title: "Conjunto Turbocompressor Completo", desc: "Conjunto de turbocompressor para aplicação automotiva.", br: "R$ 9.200", usd: "US$ 1,340" },
-      abs: { title: "Módulo Hidráulico ABS / ESP", desc: "Módulo hidráulico do sistema de freios ABS e controle de estabilidade ESP.", br: "R$ 6.150", usd: "US$ 880" },
-      alternador: { title: "Alternador Inteligente 180A & Motor de Partida", desc: "Componentes elétricos para geração e partida do motor.", br: "R$ 4.390", usd: "US$ 620" },
-      corrente: { title: "Kit Corrente de Comando & Tensor", desc: "Kit de sincronismo do motor com corrente de comando e tensor.", br: "R$ 3.290", usd: "US$ 470" },
-      sport: {
-        title: "Cupê Esportivo 2.0 Turbo Automático",
-        desc: "258 cv, tração traseira, revisão completa em concessionária e documentação pronta para embarque internacional.",
-        br: "R$ 249.000",
-        usd: "US$ 39,500"
-      },
-      bobinas: {
-        title: "Jogo 4 Bobinas de Ignição Individuais + Velas Irídio",
-        desc: "Kit de ignição de alta performance com NCM 8511.30.20 e envio nacional ou internacional.",
-        br: "R$ 1.890",
-        usd: "US$ 265"
-      },
-      suspensao: {
-        title: "Kit Suspensão Pesada: 4 Amortecedores + Bandejas/Bieletas",
-        desc: "Conjunto completo dianteiro e traseiro reforçado com NCM 8708.80.00.",
-        br: "R$ 5.890",
-        usd: "US$ 790"
-      }
-    };
+<section class="parts" id="pecas">
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow">Componentes e manutenção</div><h2>Autopeças em destaque</h2></div><p>Referências técnicas para facilitar a identificação. A compatibilidade depende do veículo, ano, motor e aplicação da peça.</p></div>
+  <div class="grid">
+   <article class="part-card"><img class="part-photo" loading="lazy" decoding="async" src="https://bulloleo.com.br/rails/active_storage/disk/eyJfcmFpbHMiOnsiZGF0YSI6eyJrZXkiOiI5M203NXd2Nzg5ZnhvZ245MWs5YjMzZ2VvcnIwIiwiZGlzcG9zaXRpb24iOiJpbmxpbmU7IGZpbGVuYW1lPVwiMTAwOTU4LmpwZ1wiOyBmaWxlbmFtZSo9VVRGLTgnJzEwMDk1OC5qcGciLCJjb250ZW50X3R5cGUiOiJpbWFnZS9qcGVnIiwic2VydmljZV9uYW1lIjoibG9jYWwifSwicHVyIjoiYmxvYl9rZXkifX0%3D--cb2da8192b0340a52eebed30892778e1a9b61ff2/100958.jpg" alt="Filtro de óleo automotivo fotografado"><div><h3>Filtro de óleo Tecfil PSL146</h3><div class="meta">NCM 8421.23.00 • CEST 01.037.00<br>Ref. OEM/aftermarket: PSL146</div><div class="price">R$ 23,99*</div><button class="btn" onclick="interest('Filtro de óleo Tecfil PSL146')">Consultar peça</button></div></article>
+   <article class="part-card"><img class="part-photo" loading="lazy" decoding="async" src="https://exhibitorsearch.messefrankfurt.com/images/original/product_pictures/10000007202401/374124/1721705158819_2860351406.jpg" alt="Pastilhas e componentes de freio automotivo"><div><h3>Pastilha de freio Cobreq</h3><div class="meta">NCM 8708.30.19 • CEST 01.075.00<br>Referência exemplo: N-250</div><div class="price">Sob consulta</div><button class="btn" onclick="interest('Pastilha de freio Cobreq')">Consultar peça</button></div></article>
+   <article class="part-card"><img class="part-photo" loading="lazy" decoding="async" src="https://automotivesuperstore.com.au/media/catalog/product/cache/c557fb480fd02c4b12711c1a8ccc4ca4/_/3/_3_4_341398_03.jpg" alt="Amortecedor e componentes de suspensão automotiva"><div><h3>Amortecedor Monroe</h3><div class="meta">NCM 8708.80.00 • CEST 01.075.00<br>Referência exemplo: GP33202</div><div class="price">Sob consulta</div><button class="btn" onclick="interest('Amortecedor Monroe GP33202')">Consultar peça</button></div></article>
+   <article class="part-card"><img class="part-photo" loading="lazy" decoding="async" src="https://cdn.autodoc.de/thumb?id=635183&lng=en&m=0&n=0&rev=94078010" alt="Velas de ignição fotografadas"><div><h3>Vela de ignição NGK</h3><div class="meta">NCM 8511.10.00 • CEST 01.054.00<br>Referência exemplo: BKR6E</div><div class="price">R$ 129,20*</div><button class="btn" onclick="interest('Vela de ignição NGK')">Consultar peça</button></div></article>
+   <article class="part-card"><img class="part-photo" loading="lazy" decoding="async" src="https://www.mercadoforte.com.br/_next/image?q=75&url=%2Fproducts%2Fbateria-moura-60ah.png&w=640" alt="Bateria automotiva fotografada"><div><h3>Bateria Moura 60Ah</h3><div class="meta">NCM 8507.10.90 • CEST 01.053.00<br>Referência exemplo: M60GD</div><div class="price">R$ 494,95*</div><button class="btn" onclick="interest('Bateria Moura 60Ah M60GD')">Consultar peça</button></div></article>
+   <article class="part-card"><img class="part-photo" loading="lazy" decoding="async" src="https://brtsparesltd.com/cdn/shop/files/a-high-resolution-wide-format-banner-image-showing-neatly-arranged-car-and-truck-spare-parts-such-as-brake-pads-compressors-filters-and-rotors-on-a-clean-workshop-surface-bright-light.png?v=1755982266&width=3840" alt="Conjunto de autopeças fotografado"><div><h3>Peças sob encomenda</h3><div class="meta">Filtros • freios • suspensão • elétrica<br>Consulte aplicação e disponibilidade</div><div class="price">Solicite cotação</div><button class="btn" onclick="interest('Catálogo completo de autopeças')">Consultar catálogo</button></div></article>
+  </div>
+  <p class="meta" style="margin-top:18px">*Preço encontrado em oferta pública de varejo para produto/referência equivalente; pode variar por aplicação, embalagem, vendedor e frete. Alguns anúncios encontrados correspondem a aplicação diferente da descrita, portanto confirme o código e a compatibilidade antes da compra.</p>
+ </div>
+</section>
 
-    const translations = {
-      pt: {
-        nav_vehicles: "VEÍCULOS",
-        nav_parts: "AUTOPEÇAS",
-        nav_dealers: "CONCESSIONÁRIAS",
-        nav_reviews: "AVALIAÇÕES",
-        nav_export: "CONTRATO EXPORTAÇÃO",
-        btn_login: "ENTRAR",
-        btn_libras: "Libras",
-        hero_badge: "BRASIL • EUA • CHINA • RADAR/SISCOMEX • LIBRAS",
-        hero_title: "MILSONCAR — Concessionária Internacional & Autopeças",
-        hero_desc: "Compra nacional em Reais (BRL) ou exportação autorizada FOB/CIF (USD), atendimento em Português, Inglês e Língua Brasileira de Sinais (Libras).",
-        hero_cta: "VER CATÁLOGO COMPLETO",
-        sec_cars_title: "Carros Brasileiros & Esportivos",
-        sec_cars_sub: "Veículos periciados com valores para venda nacional e exportação FOB/CIF.",
-        fusca_specs: "211 cv • Câmbio DSG 6 Marchas • 2 Portas • Periciado • NCM 8703.23.10",
-        fusca_classic_specs: "Estilo clássico icônico • Motorização TSI • Vistoria completa • NCM 8703.23.10",
-        car2_title: "Cupê Esportivo 2.0 Turbo Automático",
-        car2_specs: "258 cv • Tração Traseira • Pacote Exportação • NCM 8703.23.10",
-        label_national: "NACIONAL",
-        label_export: "EXPORTAÇÃO FOB",
-        btn_buy: "COMPRAR",
-        sec_parts_title: "Autopeças & Conjuntos Mecânicos",
-        sec_parts_sub: "Peças de ignição, suspensão reforçada e manutenção com envio para Brasil, EUA e China.",
-        tag_ignition: "IGNIÇÃO",
-        tag_suspension: "SUSPENSÃO",
-        part1_title: "Jogo 4 Bobinas de Ignição Individuais + Velas Irídio",
-        part1_specs: "Alta eficiência de centelha, eletrodo de irídio e rastreabilidade NCM 8511.30.20.",
-        part2_title: "Kit Suspensão Pesada: 4 Amortecedores + Bandejas/Bieletas",
-        part2_specs: "Conjunto reforçado dianteiro e traseiro para máxima estabilidade • NCM 8708.80.00.",
-        btn_quote: "COMPRAR PEÇA",
-        dealers_title: "Temos Concessionárias também na China e nos EUA",
-        dealers_desc: "Brasil: São Paulo, Curitiba, Belo Horizonte, Brasília e Recife • Internacional: Miami (EUA) e Xangai (China).",
-        btn_open_dealers: "VER UNIDADES E ENDEREÇOS",
-        dealer_br_info: "Showrooms completos, oficina especializada e pátio de despacho aduaneiro.",
-        dealer_us_info: "Importação direta FOB/CIF, desembaraço portuário e entrega em todo o território americano.",
-        dealer_cn_info: "Centro logístico de autopeças e veículos especiais com inspeção pré-embarque.",
-        reviews_title: "Avaliações (0 a 5 Estrelas)",
-        reviews_desc: "Média atual: 4.9 / 5.0 estrelas — Clientes no Brasil, EUA e China.",
-        btn_open_reviews: "AVALIAR AGORA (0 A 5 ⭐)",
-        rev1_text: "Comprei o Fusca 2.0 TSI com laudo completo e entrega rápida. Atendimento impecável.",
-        rev2_text: "Exportação FOB chegou no prazo combinado em Miami com toda documentação aduaneira pronta.",
-        rev3_text: "Kits de suspensão pesada e bobinas com excelente qualidade para nossa frota.",
-        form_rev_title: "Deixe sua avaliação (0 a 5 estrelas)",
-        btn_send_rev: "PUBLICAR AVALIAÇÃO",
-        export_title: "Contrato Autorizado de Exportação",
-        export_desc: "MILSONCAR habilitada no RADAR/Siscomex para exportação de veículos e autopeças (INCOTERMS FOB/CIF).",
-        btn_open_contract: "ABRIR CONTRATO & SIMULAR",
-        contract_heading: "Cláusulas Oficiais de Exportação Internacional — MILSONCAR",
-        contract_li1: "Habilitação Aduaneira: Registro ativo no RADAR/Siscomex com emissão de DU-E, Invoice Comercial, Packing List e Certificado de Origem.",
-        contract_li2: "Modalidades INCOTERMS: Operação FOB (Porto de Santos/Paranaguá) ou CIF (entrega segurada até Miami, Xangai ou porto de destino).",
-        contract_li3: "Garantia & Inspeção: Laudo cautelar pré-embarque, número de chassi (VIN) conferido e rastreamento marítimo em tempo real.",
-        contract_sign_title: "Solicitar Minuta / Autorização de Exportação",
-        btn_sign_contract: "GERAR PROTOCOLO DE EXPORTAÇÃO",
-        modal_go_contract: "IR PARA CONTRATO DE EXPORTAÇÃO",
-        modal_close: "FECHAR",
-        footer_about: "Concessionária internacional de veículos periciados, autopeças de alta performance e exportação autorizada FOB/CIF.",
-        footer_nav_title: "Navegação",
-        footer_units_title: "Unidades Globais",
-        footer_units: "Brasil (SP, PR, MG, DF, PE) • EUA (Miami, FL) • China (Xangai)",
-        footer_copy: "© 2026 MILSONCAR — Todos os direitos reservados • Habilitação RADAR/Siscomex."
-      },
-      en: {
-        nav_vehicles: "VEHICLES",
-        nav_parts: "AUTO PARTS",
-        nav_dealers: "DEALERSHIPS",
-        nav_reviews: "REVIEWS",
-        nav_export: "EXPORT CONTRACT",
-        btn_login: "SIGN IN",
-        btn_libras: "Libras (Sign)",
-        hero_badge: "BRAZIL • USA • CHINA • RADAR/SISCOMEX • LIBRAS",
-        hero_title: "MILSONCAR — International Dealership & Auto Parts",
-        hero_desc: "Domestic purchase in BRL or authorized FOB/CIF export in USD, available in Portuguese, English, and Brazilian Sign Language (Libras).",
-        hero_cta: "VIEW FULL CATALOG",
-        sec_cars_title: "Brazilian & Sports Cars",
-        sec_cars_sub: "Inspected vehicles with domestic and FOB/CIF international export pricing.",
-        fusca_specs: "211 hp • 6-Speed DSG • 2 Doors • Certified Inspection • HS Code 8703.23.10",
-        fusca_classic_specs: "Iconic classic styling • TSI engine • Full inspection • HS Code 8703.23.10",
-        car2_title: "2.0 Turbo Automatic Sports Coupe",
-        car2_specs: "258 hp • Rear-Wheel Drive • Export Ready • HS Code 8703.23.10",
-        label_national: "DOMESTIC (BRL)",
-        label_export: "FOB EXPORT",
-        btn_buy: "BUY NOW",
-        sec_parts_title: "Auto Parts & Mechanical Kits",
-        sec_parts_sub: "Ignition parts, heavy-duty suspension, and maintenance kits shipped to Brazil, USA, and China.",
-        tag_ignition: "IGNITION",
-        tag_suspension: "SUSPENSION",
-        part1_title: "Set of 4 Individual Ignition Coils + Iridium Spark Plugs",
-        part1_specs: "High spark efficiency, iridium electrode, and HS Code 8511.30.20 traceability.",
-        part2_title: "Heavy-Duty Suspension Kit: 4 Shock Absorbers + Control Arms/Links",
-        part2_specs: "Reinforced front and rear assembly for maximum stability • HS Code 8708.80.00.",
-        btn_quote: "ORDER PART",
-        dealers_title: "We Also Have Dealerships in China and the USA",
-        dealers_desc: "Brazil: São Paulo, Curitiba, Belo Horizonte, Brasília, and Recife • International: Miami (USA) and Shanghai (China).",
-        btn_open_dealers: "VIEW LOCATIONS & ADDRESSES",
-        dealer_br_info: "Full showrooms, specialized service centers, and customs dispatch yards.",
-        dealer_us_info: "Direct FOB/CIF import, port clearance, and nationwide delivery across the US.",
-        dealer_cn_info: "Auto parts and special vehicles logistics hub with pre-shipment inspection.",
-        reviews_title: "Customer Reviews (0 to 5 Stars)",
-        reviews_desc: "Current rating: 4.9 / 5.0 stars — Verified clients in Brazil, USA, and China.",
-        btn_open_reviews: "RATE NOW (0 TO 5 ⭐)",
-        rev1_text: "Bought the Fusca 2.0 TSI with full inspection report and fast delivery. Flawless service.",
-        rev2_text: "FOB export arrived on schedule in Miami with all customs paperwork ready.",
-        rev3_text: "Heavy-duty suspension kits and ignition coils of top quality for our fleet.",
-        form_rev_title: "Leave your review (0 to 5 stars)",
-        btn_send_rev: "PUBLISH REVIEW",
-        export_title: "Authorized Export Contract",
-        export_desc: "MILSONCAR certified under RADAR/Siscomex for vehicle and auto parts export (FOB/CIF INCOTERMS).",
-        btn_open_contract: "OPEN CONTRACT & SIMULATE",
-        contract_heading: "Official International Export Clauses — MILSONCAR",
-        contract_li1: "Customs Clearance: Active RADAR/Siscomex registration with Commercial Invoice, Packing List, and Certificate of Origin.",
-        contract_li2: "INCOTERMS Options: FOB (Port of Santos/Paranaguá) or CIF (insured delivery to Miami, Shanghai, or destination port).",
-        contract_li3: "Warranty & Inspection: Pre-shipment inspection certificate, verified VIN, and real-time maritime tracking.",
-        contract_sign_title: "Request Export Draft / Authorization",
-        btn_sign_contract: "GENERATE EXPORT PROTOCOL",
-        modal_go_contract: "GO TO EXPORT CONTRACT",
-        modal_close: "CLOSE",
-        footer_about: "International dealership of inspected vehicles, high-performance auto parts, and authorized FOB/CIF export.",
-        footer_nav_title: "Navigation",
-        footer_units_title: "Global Locations",
-        footer_units: "Brazil (SP, PR, MG, DF, PE) • USA (Miami, FL) • China (Shanghai)",
-        footer_copy: "© 2026 MILSONCAR — All rights reserved • RADAR/Siscomex Certified."
-      }
-    };
+<section class="story" id="empresa">
+ <div class="container story-grid">
+  <div class="story-photo" role="img" aria-label="Automóvel em estrada"></div>
+  <div class="story-copy"><div class="eyebrow">Nossa trajetória</div><h2>Uma marca criada para aproximar caminhos.</h2>
+   <p>A Milsoncar nasceu de uma ideia simples: tornar a busca por veículos e componentes automotivos mais clara, acessível e confiável. O projeto começou com a paixão pelo universo automotivo e evoluiu para uma proposta que conecta compradores, fornecedores e oportunidades.</p>
+   <p>Com foco no atendimento transparente, a empresa organiza informações de veículos, peças e documentação para apoiar negociações no Brasil e consultas de exportação. Cada operação deve ser confirmada conforme disponibilidade, legislação e exigências do país envolvido.</p>
+   <div class="pillars"><div class="pillar"><b>01</b>Transparência</div><div class="pillar"><b>02</b>Conexão global</div><div class="pillar"><b>03</b>Compromisso</div></div>
+  </div>
+ </div>
+</section>
 
-    const librasScripts = {
-      hero: {
-        topic: "Apresentação MILSONCAR",
-        steps: [
-          { hand: "🤟", gloss: "OLÁ • BEM-VINDO MILSONCAR", text: "Olá! Bem-vindo à MILSONCAR: concessionária nacional e exportação FOB/CIF." },
-          { hand: "🌍", gloss: "BRASIL • EUA • CHINA", text: "Atendimento em Português, Inglês e Libras no Brasil, EUA e China." }
-        ]
-      },
-      fusca: {
-        topic: "Volkswagen Fusca 2.0 TSI",
-        steps: [
-          { hand: "🚗", gloss: "CARRO • FUSCA 2.0 TSI", text: "Volkswagen Fusca 2.0 TSI 16V Gasolina, 2 portas, câmbio automático DSG." },
-          { hand: "💲", gloss: "PREÇO BRASIL E EXPORTAÇÃO", text: "Nacional R$ 138.900 ou Exportação FOB US$ 21.800." }
-        ]
-      },
-      concessionarias: {
-        topic: "Concessionárias Globais",
-        steps: [
-          { hand: "🏢", gloss: "LOJAS • BRASIL, EUA, CHINA", text: "São Paulo, Curitiba, Belo Horizonte, Brasília, Recife, Miami e Xangai." }
-        ]
-      },
-      exportacao: {
-        topic: "Contrato de Exportação",
-        steps: [
-          { hand: "🚢", gloss: "CONTRATO FOB / CIF RADAR", text: "Exportação autorizada pelo RADAR/Siscomex com emissão de protocolo imediato." }
-        ]
-      }
-    };
+<section class="export" id="exportacao">
+ <div class="container export-grid">
+  <div><div class="eyebrow">Negócios além das fronteiras</div><h2>Exportação com informação em cada etapa.</h2>
+   <p>Solicite uma cotação internacional informando veículo ou peça, país de destino e quantidade. A equipe poderá avaliar disponibilidade, classificação fiscal, documentação, Incoterm, frete, seguro, tributos e requisitos de importação do destino.</p>
+   <p><strong>Importante:</strong> preço internacional não é fixo. A cotação final depende da moeda, câmbio, Incoterm, logística, tributos, homologações e documentação. Não publicamos um valor em USD sem proposta comercial validada.</p>
+  </div>
+  <form class="export-box" id="quoteForm"><h3>Solicitar cotação</h3>
+   <label>Nome / Empresa</label><input required id="qname" placeholder="Seu nome ou empresa">
+   <label>E-mail</label><input required type="email" id="qemail" placeholder="contato@empresa.com">
+   <label>País de destino</label><input required id="qcountry" placeholder="Ex.: Portugal">
+   <label>Produto de interesse</label><select id="qproduct"><option>Veículo</option><option>Autopeças</option><option>Veículo + autopeças</option></select>
+   <label>Detalhes da solicitação</label><textarea id="qdetails" placeholder="Modelo, quantidade, ano, código da peça..."></textarea>
+   <button class="btn" type="submit" style="margin-top:15px;width:100%">Preparar solicitação</button>
+   <small style="display:block;color:#bfc6cd;margin-top:10px">A solicitação será preparada para copiar. Para envio automático, configure seu WhatsApp ou e-mail comercial no início do JavaScript.</small>
+  </form>
+ </div>
+</section>
 
-    let signTimer = null;
+<section class="codes">
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow">Classificação e rastreabilidade</div><h2>Informações técnicas</h2></div><p>Os códigos abaixo foram organizados a partir das referências fornecidas. A classificação final deve ser confirmada por despachante aduaneiro/contador conforme produto e operação.</p></div>
+  <h3>Veículos — NCM / SH</h3>
+  <table class="code-table"><thead><tr><th>NCM</th><th>Aplicação resumida</th><th>SH</th></tr></thead><tbody>
+  <tr><td><code>8703.21.00</code></td><td>Automóveis até 1.000 cm³</td><td>8703.21</td></tr>
+  <tr><td><code>8703.22.10</code></td><td>Automóveis acima de 1.000 até 1.500 cm³, conforme subposição</td><td>8703.22</td></tr>
+  <tr><td><code>8703.23.10</code></td><td>Automóveis acima de 1.500 até 3.000 cm³, conforme subposição</td><td>8703.23</td></tr>
+  <tr><td><code>8703.40.00 / 8703.60.00</code></td><td>Veículos híbridos, conforme arquitetura e recarga</td><td>8703.40 / 8703.60</td></tr>
+  <tr><td><code>8703.80.00</code></td><td>Veículos exclusivamente elétricos</td><td>8703.80</td></tr>
+  <tr><td><code>8704.31.90</code></td><td>Veículos para transporte de mercadorias, conforme características técnicas</td><td>8704.31</td></tr>
+  </tbody></table>
+  <h3 style="margin-top:30px">Autopeças — NCM / CEST</h3>
+  <table class="code-table"><thead><tr><th>Produto</th><th>NCM</th><th>CEST informado</th><th>Referência</th></tr></thead><tbody>
+  <tr><td>Filtro de óleo</td><td><code>8421.23.00</code></td><td>01.037.00</td><td>PSL146 / W712/52</td></tr>
+  <tr><td>Pastilha de freio</td><td><code>8708.30.19</code></td><td>01.075.00</td><td>N-250 / PD/83</td></tr>
+  <tr><td>Amortecedor</td><td><code>8708.80.00</code></td><td>01.075.00</td><td>GP33202 / HG33054</td></tr>
+  <tr><td>Vela de ignição</td><td><code>8511.10.00</code></td><td>01.054.00</td><td>BKR6E / IK20TT</td></tr>
+  <tr><td>Bateria chumbo-ácido</td><td><code>8507.10.90</code></td><td>01.053.00</td><td>M60GD / HEL60DD</td></tr>
+  </tbody></table>
+  <p class="meta" style="margin-top:14px">SH corresponde aos seis primeiros dígitos da NCM. Prefixos VIN e códigos FIPE variam conforme fabricante, modelo e versão; valide antes de emitir documentos ou publicar anúncios.</p>
+ </div>
+</section>
 
-    function setLanguage(lang) {
-      const dict = translations[lang] || translations.pt;
-      document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
+<section id="avaliacoes" class="reviews">
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow">Experiência de atendimento</div><h2>O que dizem sobre a Milsoncar</h2></div><p>Os comentários abaixo são exemplos fictícios para demonstrar o layout. Não são avaliações reais de clientes.</p></div>
+  <div class="review-summary"><div class="score" id="score">4,8</div><div><div class="stars">★★★★★</div><div class="meta" id="reviewCount">Avaliações demonstrativas</div></div></div>
+  <div class="review-grid" id="reviewList">
+   <article class="review"><div class="stars">★★★★★</div><p>“Achei fácil localizar as informações dos veículos e entender como funciona a consulta de exportação.”</p><b>Marcos A.</b><br><small>Comentário fictício • demonstração</small></article>
+   <article class="review"><div class="stars">★★★★★</div><p>“A área de peças ajuda a identificar os códigos e pedir uma cotação com mais clareza.”</p><b>Fernanda R.</b><br><small>Comentário fictício • demonstração</small></article>
+   <article class="review"><div class="stars">★★★★☆</div><p>“Site organizado, com boa apresentação dos modelos e informações técnicas.”</p><b>Lucas M.</b><br><small>Comentário fictício • demonstração</small></article>
+  </div>
+  <form class="review-form" id="reviewForm"><h3>Deixe sua avaliação demonstrativa</h3><label>Escolha uma nota:</label><div class="star-picker" id="starPicker" aria-label="Escolha de zero a cinco estrelas"><span data-star="1">★</span><span data-star="2">★</span><span data-star="3">★</span><span data-star="4">★</span><span data-star="5">★</span></div><input required id="reviewName" placeholder="Seu nome"><textarea required id="reviewText" placeholder="Conte como foi sua experiência"></textarea><button class="btn" type="submit">Publicar comentário de demonstração</button><p class="meta">As avaliações enviadas neste navegador ficam salvas localmente neste dispositivo. As avaliações iniciais são fictícias e estão identificadas como demonstração.</p></form>
+ </div>
+</section>
 
-      document.querySelectorAll("[data-i18n]").forEach((el) => {
-        const key = el.getAttribute("data-i18n");
-        if (dict[key]) {
-          el.textContent = dict[key];
-        }
-      });
+<section class="legal" id="documentos">
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow">Transparência documental</div><h2>Modelo demonstrativo de documento</h2></div><p>Área de exemplo para apresentar quais documentos uma operação regular pode exigir.</p></div>
+  <div class="document">
+   <div class="watermark">FICTÍCIO • SEM VALIDADE</div>
+   <h3>DECLARAÇÃO INSTITUCIONAL — MODELO ILUSTRATIVO</h3>
+   <p><strong>Empresa:</strong> MILSONCAR — cadastro demonstrativo, dados empresariais não informados.</p>
+   <p><strong>Finalidade:</strong> Exemplo visual de uma declaração de apresentação institucional para um projeto de website.</p>
+   <p>Este documento não certifica a existência de licenças, autorizações, habilitações no Siscomex, registros, certificações ou poderes para realizar comércio exterior. Nenhuma autorização governamental está sendo alegada por meio deste modelo.</p>
+   <p><strong>Documentos que devem ser obtidos e validados antes de uma operação real:</strong></p>
+   <ul><li>Comprovante de inscrição e situação cadastral no CNPJ;</li><li>Habilitação aplicável para operar no comércio exterior (quando exigida);</li><li>Licenças e anuências específicas do produto e do país de destino;</li><li>Nota fiscal, fatura comercial, packing list e documentos de transporte;</li><li>Declaração aduaneira e demais documentos conforme a operação e o Incoterm.</li></ul>
+   <p><strong>Status:</strong> DOCUMENTO DE DEMONSTRAÇÃO — NÃO É CERTIFICADO, LICENÇA OU COMPROVANTE LEGAL.</p>
+  </div>
+ </div>
+</section>
 
-      document.querySelectorAll(".lang-btn").forEach((btn) => {
-        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
-      });
+<section id="contato">
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow">Vamos conversar</div><h2>Fale com a Milsoncar</h2></div><p>Use os canais abaixo como modelo. Substitua e-mail, telefone e endereço pelos dados oficiais da empresa antes de colocar o site no ar.</p></div>
+  <div class="export-grid">
+   <div><h3>Atendimento comercial</h3><p class="meta">Veículos • Autopeças • Exportação</p><p><b>E-mail:</b> cadastrar e-mail comercial oficial</p><p><b>WhatsApp:</b> cadastrar número oficial com DDI e DDD</p><button class="btn" type="button" onclick="contactTeam()">Preparar contato</button></div>
+   <div class="document"><h3>Conheça nosso endereço digital</h3><div class="qr-row"><img alt="QR Code para o domínio proposto Milsoncar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAATgAAAE4CAIAAABAHXg9AAAGVUlEQVR4nO3dMWptNxRA0ThkEIE0mf+o0gQyi5cmrQj66CDt77Vqc+/zszcqDpK+Pp/PL8Dbfr39AYD/J1QIECoECBUChAoBQoUAoUKAUCFAqBAgVAgQKgQIFQKECgFChQChQoBQIUCoECBUCBAqBAgVAoQKAUKFAKFCwG+nHvT7H3+eetSof/7+a/T5q+9h97273+ep56+eM/3zu77b/5sVFQKECgFChQChQoBQIUCoECBUCDg2R12Znluu7M7ZTs39dueK077bPLPy/7bLigoBQoUAoUKAUCFAqBAgVAgQKgSMz1FXTs2dXttfeuv3em1uPP3eXZX/txUrKgQIFQKECgFChQChQoBQIUCoEHBtjlpxam42vf+z8nx+jBUVAoQKAUKFAKFCgFAhQKgQIFQIMEf9z886J5y+Z3XXrftU66yoECBUCBAqBAgVAoQKAUKFAKFCwLU5amU+Vrn/c3peOn0u7q35bYUVFQKECgFChQChQoBQIUCoECBUCBifo742h1w5dQ/qrZ9fee35K6c+T+X/bZcVFQKECgFChQChQoBQIUCoECBUCDg2R63v99t1an54ymv7OV/7PHVWVAgQKgQIFQKECgFChQChQoBQIeDYHPW1+y3r+xun57TTf5db3/9r5xWfYkWFAKFCgFAhQKgQIFQIECoECBUCvj6fz5EH3Zp3vbYvcfp72H1v5T7VW3PdXdPnJK9YUSFAqBAgVAgQKgQIFQKECgFChYDx+1FPzZFu7c/cnY9Nf87p/bG35q4r0+/d/X1v7U+2okKAUCFAqBAgVAgQKgQIFQKECgHjc9RdlXNWp/cfTj9/el56a769+97Xft8VKyoECBUChAoBQoUAoUKAUCFAqBBw7VzflVP7QqfPud116727Xvuclbn0NCsqBAgVAoQKAUKFAKFCgFAhQKgQcG0/6vT86rX56q05cOV7njZ9v+up965YUSFAqBAgVAgQKgQIFQKECgFChYBj+1FXvts+z9fmiq/NA2/9P6y89v2sWFEhQKgQIFQIECoECBUChAoBQoWA8XN9K+emrtTPK145dS/ortd+39f+LitWVAgQKgQIFQKECgFChQChQoBQIeDaub4rr80J6+fivnaO8bTd9752P+2KFRUChAoBQoUAoUKAUCFAqBAgVAgYn6OemmdOP8fc8uzzb/0dp+ftt/ZdW1EhQKgQIFQIECoECBUChAoBQoWAa/tRX9uHeeo50+fE7jo136vc4/raPbTO9YVvRKgQIFQIECoECBUChAoBQoWAY/ej1tXv7Zx2617QW/tOd9mPCggVCoQKAUKFAKFCgFAhQKgQcGyOOj2HvDUHe21/7GvPP+XW93Br/+ouKyoECBUChAoBQoUAoUKAUCFAqBCQOdd39zkr9fs5X5u7VubkdVZUCBAqBAgVAoQKAUKFAKFCgFAhILMfdfe9u27t23xtrnhrvr3y2j7YW/tXragQIFQIECoECBUChAoBQoUAoULAtf2oK7fmdSuvnZdbee/0ftRTz9n9nLfO+7WiQoBQIUCoECBUCBAqBAgVAoQKAeP7UVdem6ed8tp+2sp+zjr7UQGhQoFQIUCoECBUCBAqBAgVAo7NUeumzxmePt9416357a3v4bXPs8uKCgFChQChQoBQIUCoECBUCBAqBBw717eyz3D3vNZT577eug929/mvnd976r2n3DqH2YoKAUKFAKFCgFAhQKgQIFQIECoEjN+Pemv/3vRc99Y88NZ5yK/dF1q5J/YUKyoECBUChAoBQoUAoUKAUCFAqBAwPkddmT5Xdtr0HG96vleZA792z639qMCSUCFAqBAgVAgQKgQIFQKECgHX5qg/q1vnAN+au06f37tya1/u7nNOsaJCgFAhQKgQIFQIECoECBUChAoB5qiXTd/zeWu/7q5b89hTpv+OVlQIECoECBUChAoBQoUAoUKAUCHg2hy1Mt9b2Z3vnZqznXrvNL/XWVZUCBAqBAgVAoQKAUKFAKFCgFAh4Ovz+Rx5UGXf4PS+x1vPP2V6X+WteXL972JFhQChQoBQIUCoECBUCBAqBAgVAo7NUYE5VlQIECoECBUChAoBQoUAoUKAUCFAqBAgVAgQKgQIFQKECgFChQChQoBQIUCoECBUCBAqBAgVAoQKAUKFAKFCgFAh4F/e5ump4u8nKAAAAABJRU5ErkJggg=="><div><b>Escaneie para acessar</b><p class="meta">QR Code configurado para o domínio proposto:</p><code>https://milsoncar.com.br</code><p class="meta">O endereço só abrirá o site depois que o domínio for registrado e o site for publicado nessa URL.</p></div></div></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="footer-grid"><div><a class="brand" href="#inicio">MILSON<span>CAR</span></a><p>Veículos e autopeças. Informação clara para negócios no Brasil e além das fronteiras.</p></div><div><b>Navegação</b><p><a href="#veiculos">Veículos</a><br><a href="#pecas">Autopeças</a><br><a href="#empresa">Nossa história</a></p></div><div><b>Atendimento</b><p><a href="#exportacao">Exportação</a><br><a href="#avaliacoes">Avaliações</a><br><a href="#contato">Contato</a></p></div></div><div class="copyright">© 2026 Milsoncar — Protótipo de website. Preços e avaliações devem ser validados antes da publicação comercial.</div></footer>
+<div class="toast" id="toast"></div>
 
-      localStorage.setItem("milsoncar_lang", lang);
-    }
+<script src="script.js" defer></script>
 
-    function togglePanel(panelId) {
-      const panel = document.getElementById(panelId);
-      if (panel) {
-        panel.classList.toggle("open");
-      }
-    }
-
-    function toggleLogin(forceOpen) {
-      const modal = document.getElementById("loginModal");
-      const shouldOpen = typeof forceOpen === "boolean" ? forceOpen : !modal.classList.contains("open");
-      modal.classList.toggle("open", shouldOpen);
-      if (shouldOpen) {
-        window.setTimeout(() => document.getElementById("loginEmail").focus(), 40);
-      }
-    }
-
-    function submitLogin(event) {
-      event.preventDefault();
-      document.getElementById("loginFeedback").textContent =
-        "A tela de login está pronta. Para validar o acesso, é necessário conectar um serviço de autenticação ao site.";
-    }
-
-    function openVehicleModal(key) {
-      const item = catalogItems[key] || catalogItems.fusca;
-      document.getElementById("modalTitle").textContent = item.title;
-      document.getElementById("modalDesc").textContent = item.desc;
-      document.getElementById("modalBrPrice").textContent = item.br;
-      document.getElementById("modalUsdPrice").textContent = item.usd;
-      document.getElementById("orderModal").classList.add("open");
-    }
-
-    function closeVehicleModal() {
-      document.getElementById("orderModal").classList.remove("open");
-    }
-
-    function submitReview(event) {
-      event.preventDefault();
-      const name = document.getElementById("revName").value.trim();
-      const stars = Number(document.getElementById("revStars").value);
-      const comment = document.getElementById("revComment").value.trim();
-      if (!name || !comment) return;
-
-      const fullStars = "★".repeat(stars) + "☆".repeat(5 - stars);
-      const item = document.createElement("div");
-      item.className = "review-item";
-      item.innerHTML = `<strong>${name} ${fullStars} (${stars}.0)</strong><p>${comment}</p>`;
-      document.getElementById("reviewList").prepend(item);
-
-      event.target.reset();
-    }
-
-    function signExportContract(event) {
-      event.preventDefault();
-      const client = document.getElementById("expClient").value.trim();
-      const dest = document.getElementById("expDestination").value;
-      const protocol = "MC-" + Math.floor(100000 + Math.random() * 900000);
-      document.getElementById("contractFeedback").textContent =
-        `Protocolo ${protocol} gerado para ${client} (${dest}). Nossa mesa internacional entrará em contato.`;
-    }
-
-    function toggleLibras(forceOpen) {
-      const widget = document.getElementById("librasWidget");
-      const btn = document.getElementById("librasBtn");
-      const shouldOpen = typeof forceOpen === "boolean" ? forceOpen : !widget.classList.contains("open");
-
-      widget.classList.toggle("open", shouldOpen);
-      btn.setAttribute("aria-expanded", String(shouldOpen));
-    }
-
-    function speakInLibras(key) {
-      const entry = librasScripts[key] || librasScripts.hero;
-      toggleLibras(true);
-
-      const topicEl = document.getElementById("librasTopic");
-      const handEl = document.getElementById("signGesture");
-      const glossEl = document.getElementById("signGloss");
-      const captionEl = document.getElementById("librasCaption");
-
-      topicEl.textContent = entry.topic;
-
-      if (signTimer) {
-        clearInterval(signTimer);
-        signTimer = null;
-      }
-
-      let idx = 0;
-      function renderStep(step) {
-        handEl.textContent = step.hand;
-        glossEl.textContent = step.gloss;
-        captionEl.textContent = step.text;
-        handEl.classList.remove("pulse");
-        void handEl.offsetWidth;
-        handEl.classList.add("pulse");
-      }
-
-      renderStep(entry.steps[0]);
-
-      if (entry.steps.length > 1) {
-        signTimer = setInterval(() => {
-          idx = (idx + 1) % entry.steps.length;
-          renderStep(entry.steps[idx]);
-        }, 3200);
-      }
-    }
-
-    document.addEventListener("DOMContentLoaded", () => {
-      const savedLang = localStorage.getItem("milsoncar_lang") || "pt";
-      setLanguage(savedLang);
-
-      document.getElementById("loginModal").addEventListener("click", (event) => {
-        if (event.target.id === "loginModal") toggleLogin(false);
-      });
-      document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape") toggleLogin(false);
-      });
-    });
-  </script>
-</body>
-</html>
+<script>
+// Fallback visual if an external image host is temporarily unavailable.
+document.querySelectorAll('img[src^="http"]').forEach((img)=>{
+  img.addEventListener('error',()=>{
+    if(img.dataset.fallbackApplied) return;
+    img.dataset.fallbackApplied='1';
+    img.alt = (img.alt || 'Imagem') + ' — imagem indisponível no momento';
+    img.style.background='#dfe3e6';
+    img.style.objectFit='contain';
+  },{once:true});
+});
+</script>
+</body></html>
